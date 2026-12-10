@@ -1,7 +1,7 @@
 {
   "totalAccessoryVariants": 3105,
-  "completed": 85,
-  "remaining": 3020,
+  "completed": 87,
+  "remaining": 3018,
   "sourceLinked": 3083,
   "sourceSharedReferences": 2589,
   "missing": [
@@ -18512,20 +18512,6 @@
       "variantId": "12183645",
       "variantName": "Presentación única",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3499b182536c9dd3ddc8714fa7ee395f68be5f1aaf5e537cd95ce28a492cceba99432.jpeg"
-    },
-    {
-      "productSlug": "tapa-flip-top-r20",
-      "productName": "Tapa Flip Top R.20",
-      "variantId": "12182735",
-      "variantName": "Negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3d275f1de0f3bb6d1ecc570b76eedc1dc46f0bef41d3b8ad3f5c4c796b0a6ed599432.jpg"
-    },
-    {
-      "productSlug": "tapa-flip-top-r20",
-      "productName": "Tapa Flip Top R.20",
-      "variantId": "12182739",
-      "variantName": "Blanca",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3d275f1de0f3bb6d1ecc570b76eedc1dc46f0bef41d3b8ad3f5c4c796b0a6ed599432.jpg"
     },
     {
       "productSlug": "tapa-flip-top-r20",
