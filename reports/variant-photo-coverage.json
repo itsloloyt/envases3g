@@ -1,7 +1,7 @@
 {
   "totalAccessoryVariants": 3105,
-  "completed": 87,
-  "remaining": 3018,
+  "completed": 89,
+  "remaining": 3016,
   "sourceLinked": 3083,
   "sourceSharedReferences": 2589,
   "missing": [
@@ -18519,20 +18519,6 @@
       "variantId": "26079003",
       "variantName": "Natural",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3d275f1de0f3bb6d1ecc570b76eedc1dc46f0bef41d3b8ad3f5c4c796b0a6ed599432.jpg"
-    },
-    {
-      "productSlug": "tapa-flip-top-rosca-24",
-      "productName": "Tapa Flip Top Rosca 24",
-      "variantId": "25341837",
-      "variantName": "Negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/6efd13117a797a0c08ef88532b80c804ddc25d1cfbe844c4ced1157cc2fe4e7e99432.jpg"
-    },
-    {
-      "productSlug": "tapa-flip-top-rosca-24",
-      "productName": "Tapa Flip Top Rosca 24",
-      "variantId": "25341838",
-      "variantName": "Natural",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/6efd13117a797a0c08ef88532b80c804ddc25d1cfbe844c4ced1157cc2fe4e7e99432.jpg"
     },
     {
       "productSlug": "tapa-flip-top-rosca-24",
