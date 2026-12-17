@@ -1,7 +1,7 @@
 {
   "totalAccessoryVariants": 3105,
-  "completed": 89,
-  "remaining": 3016,
+  "completed": 95,
+  "remaining": 3010,
   "sourceLinked": 3083,
   "sourceSharedReferences": 2589,
   "missing": [
@@ -6614,53 +6614,11 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/797ece3a32376696e8f398aee6a715378a9563e7c1c170de8bd3cc04f727146599432.jpeg"
     },
     {
-      "productSlug": "frasco-vidrio-vial-100cc",
-      "productName": "Frasco vidrio Vial 100cc",
-      "variantId": "23994476",
-      "variantName": "Corcho",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/0d847937bf02c85f8a31ecb0595283df7c0dfce0d07e0602cb5ba949b7abd61899432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-vial-100cc",
-      "productName": "Frasco vidrio Vial 100cc",
-      "variantId": "23994477",
-      "variantName": "Tapon de goma negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/0d847937bf02c85f8a31ecb0595283df7c0dfce0d07e0602cb5ba949b7abd61899432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-vial-30-cc",
-      "productName": "Frasco vidrio Vial 30 cc",
-      "variantId": "23995994",
-      "variantName": "Corcho",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/0717023d6c310fd94b0ca695530aabcf03187798bae098d6b6a86b8c7bc0f00499432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-vial-30-cc",
-      "productName": "Frasco vidrio Vial 30 cc",
-      "variantId": "23995995",
-      "variantName": "Tapón de goma negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/0717023d6c310fd94b0ca695530aabcf03187798bae098d6b6a86b8c7bc0f00499432.jpg"
-    },
-    {
       "productSlug": "frasco-vidrio-vial-30-cc-difusor-con-corcho",
       "productName": "Frasco vidrio Vial 30 cc difusor con corcho",
       "variantId": "28000346",
       "variantName": "Presentación única",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/1722203f05acaf41c5c8d164bd10f1288c3fa881b749ed7f49465d355355016e99432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-vial-50-cc",
-      "productName": "Frasco vidrio Vial 50 cc",
-      "variantId": "23996396",
-      "variantName": "Corcho",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/993c6399ba276404e18d0430555feea2d1e79aba53d2bfb1b50812a6e39cf96499432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-vial-50-cc",
-      "productName": "Frasco vidrio Vial 50 cc",
-      "variantId": "23996397",
-      "variantName": "Tapón de goma negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/993c6399ba276404e18d0430555feea2d1e79aba53d2bfb1b50812a6e39cf96499432.jpg"
     },
     {
       "productSlug": "frasco-vidrio-vial-50cc-difusor-con-corcho",
