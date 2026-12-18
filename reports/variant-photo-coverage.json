@@ -1,7 +1,7 @@
 {
   "totalAccessoryVariants": 3105,
-  "completed": 98,
-  "remaining": 3007,
+  "completed": 107,
+  "remaining": 2998,
   "sourceLinked": 3083,
   "sourceSharedReferences": 2589,
   "missing": [
@@ -6745,69 +6745,6 @@
       "variantId": "43818307",
       "variantName": "Con inserto gotero y tapa",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/c6bbea6de435c037288599f51ba7414ea71dcd1c4ea55a9623e7f4a688fcea9499432.jpeg"
-    },
-    {
-      "productSlug": "gotero-colirio-vidrio-20-cc",
-      "productName": "Gotero colirio vidrio 20 cc",
-      "variantId": "11742048",
-      "variantName": "Con pipeta c/precinto",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/26489cc02739118b8c8cf555d8b3620ba473b52f910ad40c62f5413c77053ff799432.jpg"
-    },
-    {
-      "productSlug": "gotero-colirio-vidrio-20-cc",
-      "productName": "Gotero colirio vidrio 20 cc",
-      "variantId": "14436359",
-      "variantName": "Con tapa c/precinto",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/26489cc02739118b8c8cf555d8b3620ba473b52f910ad40c62f5413c77053ff799432.jpg"
-    },
-    {
-      "productSlug": "gotero-colirio-vidrio-20-cc",
-      "productName": "Gotero colirio vidrio 20 cc",
-      "variantId": "14436360",
-      "variantName": "Con inserto gotero y tapa",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/26489cc02739118b8c8cf555d8b3620ba473b52f910ad40c62f5413c77053ff799432.jpg"
-    },
-    {
-      "productSlug": "gotero-colirio-vidrio-30cc",
-      "productName": "Gotero colirio vidrio 30cc",
-      "variantId": "21914916",
-      "variantName": "Con pipeta c/prec. rosa",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/697f14dca0a941cf323cd6144e106b1add9c0aacda034c91f9bf0ebb34ed21b499432.jpg"
-    },
-    {
-      "productSlug": "gotero-colirio-vidrio-30cc",
-      "productName": "Gotero colirio vidrio 30cc",
-      "variantId": "21914917",
-      "variantName": "Con tapa plastica",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/697f14dca0a941cf323cd6144e106b1add9c0aacda034c91f9bf0ebb34ed21b499432.jpg"
-    },
-    {
-      "productSlug": "gotero-colirio-vidrio-30cc",
-      "productName": "Gotero colirio vidrio 30cc",
-      "variantId": "21914918",
-      "variantName": "Con inserto gotero y tapa",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/697f14dca0a941cf323cd6144e106b1add9c0aacda034c91f9bf0ebb34ed21b499432.jpg"
-    },
-    {
-      "productSlug": "gotero-colirio-vidrio-60cc",
-      "productName": "Gotero colirio vidrio 60cc",
-      "variantId": "18153642",
-      "variantName": "Pipeta c/precinto rosa",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/9bf738244c174a5e077dad83527c9fbc9da8092d75ed253ed8a268901a901af999432.jpeg"
-    },
-    {
-      "productSlug": "gotero-colirio-vidrio-60cc",
-      "productName": "Gotero colirio vidrio 60cc",
-      "variantId": "18153643",
-      "variantName": "Inserto gotero y tapa",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/9bf738244c174a5e077dad83527c9fbc9da8092d75ed253ed8a268901a901af999432.jpeg"
-    },
-    {
-      "productSlug": "gotero-colirio-vidrio-60cc",
-      "productName": "Gotero colirio vidrio 60cc",
-      "variantId": "18153644",
-      "variantName": "Tapa plastica",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/9bf738244c174a5e077dad83527c9fbc9da8092d75ed253ed8a268901a901af999432.jpeg"
     },
     {
       "productSlug": "gotero-colirio-vidrio-premium-ambar",
