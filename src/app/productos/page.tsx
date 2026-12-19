@@ -23,7 +23,7 @@ export default async function ProductosPage({ searchParams }: PageProps<"/produc
       products={products.map(toCard)}
       rubros={categories.map(({ slug, name }) => ({ slug, name }))}
       subcategories={subcategories}
-      initial={{ rubro, cat: one(sp.cat), q: one(sp.q), sort: one(sp.orden) }}
+      initial={{ rubro, cat: one(sp.cat), q: one(sp.q), sort: one(sp.orden), cap: one(sp.capacidad) }}
     />
   );
 }

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { ContactForm } from "@/components/ContactForm";
-import { SplitHeading, Reveal } from "@/components/Reveal";
 import { InstagramIcon, WhatsAppIcon } from "@/components/icons";
 import { site, waLink } from "@/lib/site";
 
@@ -21,25 +20,23 @@ export default async function ContactoPage({ searchParams }: PageProps<"/contact
   ];
 
   return (
-    <div className="relative overflow-hidden pb-24 pt-32">
-      <div aria-hidden className="pointer-events-none absolute -left-40 top-20 -z-10 size-[520px] rounded-full bg-teal/25 blur-[120px]" />
-      <div className="mx-auto grid max-w-7xl gap-14 px-4 sm:px-6 lg:grid-cols-12">
+    <div className="relative overflow-hidden pb-24 pt-10">
+      <div className="grid gap-14 px-4 sm:px-6 lg:px-10 lg:grid-cols-12">
         <div className="lg:col-span-5">
-          <p className="text-xs uppercase tracking-[0.2em] text-teal-deep">Contacto</p>
-          <SplitHeading as="h1" text="Hablemos de tu próximo envase" className="mt-3 font-display text-5xl font-extrabold leading-[1] sm:text-6xl" />
-          <Reveal delay={0.2}>
+          <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">Contacto</h1>
+          <div>
             <p className="mt-6 max-w-md text-ink-2">
               ¿Necesitás una cotización mayorista, saber si hay stock o encontrar la tapa compatible? Escribinos y te respondemos a la brevedad.
             </p>
-          </Reveal>
+          </div>
           <div className="mt-10 grid gap-3 sm:grid-cols-2">
-            {channels.map(({ Icon, label, value, href }, i) => (
-              <Reveal key={label} delay={0.1 + i * 0.06}>
+            {channels.map(({ Icon, label, value, href }) => (
+              <div key={label}>
                 <a
                   href={href}
                   target={href.startsWith("http") ? "_blank" : undefined}
                   rel="noopener noreferrer"
-                  className="group flex h-full items-center gap-4 rounded-2xl border border-line bg-white/60 p-4 transition-colors duration-200 hover:border-ink"
+                  className="group flex h-full items-center gap-4 rounded-2xl border border-line bg-white p-4 transition-colors duration-200 hover:border-ink"
                 >
                   <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-paper-2 transition-colors group-hover:bg-ink group-hover:text-white">
                     <Icon className="size-5" />
@@ -49,10 +46,10 @@ export default async function ContactoPage({ searchParams }: PageProps<"/contact
                     <span className="block truncate text-sm font-medium">{value}</span>
                   </span>
                 </a>
-              </Reveal>
+              </div>
             ))}
           </div>
-          <Reveal delay={0.3} className="mt-6 rounded-2xl bg-paper-2 p-5 text-sm">
+          <div className="mt-6 rounded-2xl bg-paper-2 p-5 text-sm">
             <p className="flex items-center gap-2 font-medium">
               <MapPin className="size-4 text-teal-deep" /> {site.address}, {site.city}
             </p>
@@ -67,11 +64,11 @@ export default async function ContactoPage({ searchParams }: PageProps<"/contact
                 ))}
               </div>
             </div>
-          </Reveal>
+          </div>
         </div>
-        <Reveal delay={0.15} className="lg:col-span-7">
+        <div className="lg:col-span-7">
           <ContactForm initialType={tipo} />
-        </Reveal>
+        </div>
       </div>
     </div>
   );

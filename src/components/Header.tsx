@@ -23,21 +23,11 @@ const useHydrated = () => useSyncExternalStore(noop, () => true, () => false);
 
 export function Header() {
   const pathname = usePathname();
-  const [scrolled, setScrolled] = useState(false);
   const [menu, setMenu] = useState(false);
   const [search, setSearch] = useState(false);
   const items = useCart((s) => s.items);
   const setOpen = useCart((s) => s.setOpen);
   const count = useHydrated() ? cartCount(items) : 0;
-  // Sobre la portada oscura del inicio el header va en claro.
-  const dark = pathname === "/" && !scrolled && !menu;
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 40);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
 
   useEffect(() => lockScroll(menu), [menu]);
 
@@ -61,23 +51,18 @@ export function Header() {
   if (pathname.startsWith("/administracion")) return <AdminBar />;
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50">
-      <motion.div animate={{ height: scrolled ? 0 : "auto", opacity: scrolled ? 0 : 1 }} transition={{ duration: 0.3 }} className="overflow-hidden">
-        <AnnouncementBar />
-      </motion.div>
-      <div className="px-3 pt-3 sm:px-5">
-      <div
-        className={`mx-auto flex max-w-7xl items-center justify-between gap-4 rounded-full py-2 pl-2 pr-2 transition-all duration-500 ${
-          scrolled || menu ? "glass" : "border border-transparent"
-        } ${dark ? "text-white" : "text-ink"}`}
-      >
+    <>
+      <AnnouncementBar />
+    <header className="sticky top-0 z-50">
+      <div className="border-b border-ink bg-teal text-ink">
+      <div className="flex h-[60px] items-center gap-4 px-4 sm:px-6 lg:gap-8 lg:px-10">
         <Link href="/" className="group flex items-center gap-3" aria-label="Envases 3G — inicio" onClick={() => setMenu(false)}>
           <motion.span whileHover={{ rotate: -12, scale: 1.05 }} transition={{ type: "spring", stiffness: 300, damping: 15 }} className="block">
-            <Logo priority className="size-11 shadow-[0_6px_18px_-6px_rgb(10_118_130/0.6)] sm:size-12" />
+            <Logo priority className="size-11 " />
           </motion.span>
           <span className="leading-none">
-            <span className="block font-display text-[17px] font-extrabold tracking-tight">Envases 3G</span>
-            <span className={`mt-1 block text-[11px] ${dark ? "text-white/65" : "text-muted"}`}>Mar del Plata</span>
+            <span className="block font-display text-[17px] ">Envases 3G</span>
+            <span className="mt-1 block text-xs">Mar del Plata</span>
           </span>
         </Link>
 
@@ -89,14 +74,14 @@ export function Header() {
                 <li key={n.href}>
                   <Link
                     href={n.href}
-                    className={`relative isolate rounded-full px-4 py-2.5 text-sm font-medium transition-colors duration-200 ${
-                      dark ? "text-white/80 hover:text-white" : active ? "text-ink" : "text-ink-2 hover:text-ink"
+                    className={`relative isolate rounded-none px-4 py-2.5 text-sm font-medium transition-colors duration-200 ${
+                      active ? "text-ink" : "hover:underline"
                     }`}
                   >
                     {active && (
                       <motion.span
                         layoutId="nav-pill"
-                        className={`absolute inset-0 -z-10 rounded-full ${dark ? "bg-white/12" : "bg-teal/12"}`}
+                        className={`absolute inset-x-4 bottom-0.5 -z-10 h-0.5 bg-ink`}
                         transition={{ duration: 0.4, ease }}
                       />
                     )}
@@ -108,20 +93,22 @@ export function Header() {
           </ul>
         </nav>
 
-        <div className="flex items-center gap-1.5">
-          <button
-            type="button"
-            onClick={() => setSearch(true)}
-            className={`grid size-11 place-items-center rounded-full transition-colors duration-200 ${dark ? "hover:bg-white/10" : "hover:bg-ink/[0.06]"}`}
-            aria-label="Buscar productos (Ctrl + K)"
-          >
+        <button
+          type="button"
+          onClick={() => setSearch(true)}
+          className={`hidden h-10 flex-1 items-center gap-3 border border-ink bg-white px-4 text-left text-sm text-muted ${pathname === "/productos" ? "" : "lg:flex"}`}
+        >
+          <Search className="size-4" /> Buscar gotero, 250 cc, rosca 24…
+        </button>
+        <div className="ml-auto flex items-center gap-1">
+          <button type="button" onClick={() => setSearch(true)} className="grid size-11 place-items-center lg:hidden" aria-label="Buscar productos">
             <Search className="size-5" strokeWidth={1.8} />
           </button>
           <button
             type="button"
             onClick={() => setOpen(true)}
             data-cart-target="header"
-            className={`relative grid size-11 place-items-center rounded-full transition-colors duration-200 ${dark ? "hover:bg-white/10" : "hover:bg-ink/[0.06]"}`}
+            className={`relative grid size-11 place-items-center rounded-none transition-colors duration-200 hover:bg-white/30`}
             aria-label={`Abrir carrito, ${count} ${count === 1 ? "producto" : "productos"}`}
           >
             <ShoppingBag className="size-5" strokeWidth={1.8} />
@@ -133,7 +120,7 @@ export function Header() {
                   animate={{ scale: 1, opacity: 1 }}
                   exit={{ scale: 0.4, opacity: 0 }}
                   transition={{ type: "spring", stiffness: 500, damping: 22 }}
-                  className="absolute right-0.5 top-0.5 grid h-5 min-w-5 place-items-center rounded-full bg-sun px-1 text-[11px] font-bold text-ink"
+                  className="absolute right-0.5 top-0.5 grid h-5 min-w-5 place-items-center rounded-none bg-sun px-1 text-[11px] font-bold text-ink"
                 >
                   {count}
                 </motion.span>
@@ -142,7 +129,7 @@ export function Header() {
           </button>
           <button
             type="button"
-            className={`grid size-11 place-items-center rounded-full transition-colors duration-200 lg:hidden ${dark ? "hover:bg-white/10" : "hover:bg-ink/[0.06]"}`}
+            className={`grid size-11 place-items-center rounded-none transition-colors duration-200 lg:hidden hover:bg-white/30`}
             onClick={() => setMenu((m) => !m)}
             aria-expanded={menu}
             aria-controls="mobile-menu"
@@ -164,7 +151,7 @@ export function Header() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -8, transition: { duration: 0.2 } }}
             transition={{ duration: 0.4, ease }}
-            className="glass mx-3 mt-2 rounded-3xl p-3 sm:mx-5 lg:hidden"
+            className="absolute inset-x-0 border-b border-ink bg-white lg:hidden"
           >
             <ul>
               {nav.map((n, i) => (
@@ -172,7 +159,7 @@ export function Header() {
                   <Link
                     href={n.href}
                     onClick={() => setMenu(false)}
-                    className="flex items-center justify-between rounded-2xl px-4 py-3.5 font-display text-2xl hover:bg-teal/10"
+                    className="flex items-center justify-between rounded-2xl border-b border-line px-4 py-4 text-lg font-medium hover:bg-paper-2"
                   >
                     {n.label}
                   </Link>
@@ -183,6 +170,7 @@ export function Header() {
         )}
       </AnimatePresence>
     </header>
+    </>
   );
 }
 
@@ -193,7 +181,7 @@ function AdminBar() {
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
         <a href="/" className="flex items-center gap-3">
           <Logo className="size-9" />
-          <span className="font-display text-base font-extrabold">Envases 3G · Administración</span>
+          <span className="font-display text-base">Envases 3G · Administración</span>
         </a>
         <nav className="flex gap-1 text-sm">
           {[
@@ -201,7 +189,7 @@ function AdminBar() {
             ["/administracion/catalogo", "Catálogo"],
             ["/administracion/importar", "Importar precios"],
           ].map(([href, label]) => (
-            <a key={href} href={href} className="rounded-full px-3 py-2 hover:bg-teal/10">
+            <a key={href} href={href} className="rounded-none px-3 py-2 hover:bg-teal/10">
               {label}
             </a>
           ))}

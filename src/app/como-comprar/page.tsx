@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function ComoComprar() {
   return (
-    <div className="pt-16">
+    <div>
       <HowToBuy />
       <Discounts />
     </div>

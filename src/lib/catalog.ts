@@ -80,6 +80,7 @@ export const currency = (n: number) =>
     currency: "ARS",
     minimumFractionDigits: 2,
     maximumFractionDigits: 2,
+    trailingZeroDisplay: "stripIfInteger",
   }).format(n);
 export const whatsapp = "https://wa.me/5492235984362";
 export const categoryName = (slug: string) =>

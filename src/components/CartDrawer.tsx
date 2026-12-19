@@ -119,7 +119,7 @@ export function CartDrawer() {
         <div className="fixed inset-0 z-[70]" role="dialog" aria-modal="true" aria-label="Carrito de compras">
           <motion.button
             aria-label="Cerrar carrito"
-            className="absolute inset-0 bg-night/45 backdrop-blur-[3px]"
+            className="absolute inset-0 bg-night/45"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -136,14 +136,14 @@ export function CartDrawer() {
             <div className="flex items-center justify-between border-b border-line px-5 py-4">
               <div className="flex items-center gap-2">
                 {step === "checkout" && (
-                  <button onClick={() => setStep("cart")} className="-ml-2 grid size-10 place-items-center rounded-full hover:bg-ink/5" aria-label="Volver al carrito">
+                  <button onClick={() => setStep("cart")} className="-ml-2 grid size-10 place-items-center rounded-none hover:bg-ink/5" aria-label="Volver al carrito">
                     <ArrowLeft className="size-5" />
                   </button>
                 )}
                 <h2 className="font-display text-2xl">{step === "checkout" ? "Datos y envío" : "Tu pedido"}</h2>
-                {step === "cart" && count > 0 && <span className="rounded-full bg-teal/12 px-2.5 py-0.5 text-xs font-medium text-teal-deep">{count} u.</span>}
+                {step === "cart" && count > 0 && <span className="rounded-none bg-teal/12 px-2.5 py-0.5 text-xs font-medium text-teal-deep">{count} u.</span>}
               </div>
-              <button onClick={() => setOpen(false)} className="grid size-11 place-items-center rounded-full hover:bg-ink/5" aria-label="Cerrar">
+              <button onClick={() => setOpen(false)} className="grid size-11 place-items-center rounded-none hover:bg-ink/5" aria-label="Cerrar">
                 <X className="size-5" />
               </button>
             </div>
@@ -154,12 +154,12 @@ export function CartDrawer() {
                   {items.length === 0 ? (
                     <div className="grid flex-1 place-items-center px-8 text-center">
                       <div>
-                        <div className="mx-auto mb-5 grid size-16 place-items-center rounded-full bg-paper-2">
+                        <div className="mx-auto mb-5 grid size-16 place-items-center rounded-none bg-paper-2">
                           <ShoppingBag className="size-7 text-teal-deep" strokeWidth={1.5} />
                         </div>
                         <p className="font-display text-2xl">Tu carrito está vacío</p>
                         <p className="mt-2 text-sm text-muted">Explorá más de 400 envases, tapas y accesorios.</p>
-                        <Link href="/productos" onClick={() => setOpen(false)} className="mt-6 inline-flex rounded-full bg-ink px-6 py-3 text-sm font-semibold text-white hover:bg-teal-deep">
+                        <Link href="/productos" onClick={() => setOpen(false)} className="mt-6 inline-flex rounded-none bg-ink px-6 py-3 text-sm font-semibold text-white hover:bg-teal-deep">
                           Ir al catálogo
                         </Link>
                       </div>
@@ -184,19 +184,19 @@ export function CartDrawer() {
                                 <p className="line-clamp-2 text-sm font-medium leading-snug">{i.name}</p>
                                 {i.variantName !== "Presentación única" && <p className="mt-0.5 truncate text-xs text-muted">{i.variantName}</p>}
                                 <div className="mt-auto flex items-center justify-between pt-2">
-                                  <div className="flex items-center rounded-full border border-line">
-                                    <button onClick={() => setQuantity(i.slug, i.variantId, i.quantity - 1)} className="grid size-8 place-items-center rounded-full hover:bg-ink/5" aria-label={`Restar una unidad de ${i.name}`}>
+                                  <div className="flex items-center rounded-none border border-line">
+                                    <button onClick={() => setQuantity(i.slug, i.variantId, i.quantity - 1)} className="grid size-8 place-items-center rounded-none hover:bg-ink/5" aria-label={`Restar una unidad de ${i.name}`}>
                                       <Minus className="size-3.5" />
                                     </button>
                                     <span className="w-8 text-center text-sm tabular-nums">{i.quantity}</span>
-                                    <button onClick={() => setQuantity(i.slug, i.variantId, i.quantity + 1)} className="grid size-8 place-items-center rounded-full hover:bg-ink/5" aria-label={`Sumar una unidad de ${i.name}`}>
+                                    <button onClick={() => setQuantity(i.slug, i.variantId, i.quantity + 1)} className="grid size-8 place-items-center rounded-none hover:bg-ink/5" aria-label={`Sumar una unidad de ${i.name}`}>
                                       <Plus className="size-3.5" />
                                     </button>
                                   </div>
                                   <span className="text-sm font-semibold tabular-nums">{currency(i.price * i.quantity)}</span>
                                 </div>
                               </div>
-                              <button onClick={() => remove(i.slug, i.variantId)} className="grid size-8 shrink-0 place-items-center self-start rounded-full text-muted hover:bg-ink/5 hover:text-ink" aria-label={`Quitar ${i.name}`}>
+                              <button onClick={() => remove(i.slug, i.variantId)} className="grid size-8 shrink-0 place-items-center self-start rounded-none text-muted hover:bg-ink/5 hover:text-ink" aria-label={`Quitar ${i.name}`}>
                                 <Trash2 className="size-4" />
                               </button>
                             </motion.li>
@@ -219,12 +219,12 @@ export function CartDrawer() {
                             <p className="text-xs text-muted">
                               Sumá <strong className="text-ink">{next.missing} u.</strong> más y obtenés <strong className="text-teal-deep">{next.percent}% OFF</strong> pagando en efectivo (retiro en el local)
                             </p>
-                            <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-line">
-                              <motion.div className="h-full rounded-full bg-gradient-to-r from-teal to-sun" initial={false} animate={{ width: `${Math.min(100, (count / (count + next.missing)) * 100)}%` }} transition={{ type: "spring", stiffness: 120, damping: 20 }} />
+                            <div className="mt-1.5 h-1.5 overflow-hidden rounded-none bg-line">
+                              <motion.div className="h-full rounded-none bg-teal" initial={false} animate={{ width: `${Math.min(100, (count / (count + next.missing)) * 100)}%` }} transition={{ type: "spring", stiffness: 120, damping: 20 }} />
                             </div>
                           </div>
                         )}
-                        <button onClick={() => setStep("checkout")} className="mt-4 w-full rounded-full bg-ink py-4 text-sm font-semibold text-white transition-colors duration-200 hover:bg-teal-deep">
+                        <button onClick={() => setStep("checkout")} className="mt-4 w-full rounded-none bg-ink py-4 text-sm font-semibold text-white transition-colors duration-200 hover:bg-teal-deep">
                           Continuar pedido
                         </button>
                       </div>
@@ -259,7 +259,7 @@ export function CartDrawer() {
                       {method === "envio" && (
                         <div className="mt-3 grid grid-cols-[1fr_7rem] gap-2">
                           <input name="address" required autoComplete="street-address" placeholder="Calle, número, ciudad" className="w-full rounded-xl border border-line px-3 py-2.5 text-base outline-none focus:border-teal-deep" />
-                          <input value={postcode} onChange={(e) => setPostcode(e.target.value.replace(/D/g, "").slice(0, 4))} required inputMode="numeric" autoComplete="postal-code" placeholder="CP" className="w-full rounded-xl border border-line px-3 py-2.5 text-base outline-none focus:border-teal-deep" />
+                          <input value={postcode} onChange={(e) => setPostcode(e.target.value.replace(/\D/g, "").slice(0, 4))} required inputMode="numeric" autoComplete="postal-code" placeholder="CP" className="w-full rounded-xl border border-line px-3 py-2.5 text-base outline-none focus:border-teal-deep" />
                         </div>
                       )}
                     </fieldset>
@@ -301,7 +301,7 @@ export function CartDrawer() {
                     <div className="mb-3 flex items-center gap-2 text-xs text-muted">
                       <ShieldCheck className="size-4 text-teal-deep" /> No pagás nada ahora: registramos tu orden y la confirmamos por WhatsApp.
                     </div>
-                    <button disabled={busy} className="flex w-full items-center justify-center gap-2 rounded-full bg-ink py-4 text-sm font-semibold text-white transition-colors duration-200 hover:bg-teal-deep disabled:opacity-60">
+                    <button disabled={busy} className="flex w-full items-center justify-center gap-2 rounded-none bg-ink py-4 text-sm font-semibold text-white transition-colors duration-200 hover:bg-teal-deep disabled:opacity-60">
                       {busy ? "Guardando tu pedido…" : `Confirmar pedido · ${currency(total - disc.amount)}`}
                     </button>
                   </div>

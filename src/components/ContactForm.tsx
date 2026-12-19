@@ -48,17 +48,17 @@ export function ContactForm({ initialType = "consulta" }: { initialType?: string
   }
 
   return (
-    <div className="glass relative overflow-hidden rounded-[32px] p-6 sm:p-10">
+    <div className="relative overflow-hidden rounded-3xl bg-paper-2 p-6 sm:p-10">
       <AnimatePresence mode="wait">
         {status === "ok" ? (
           <motion.div key="ok" initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.4, ease }} className="grid min-h-[480px] place-items-center text-center">
             <div>
-              <motion.span initial={{ scale: 0 }} animate={{ scale: 1 }} transition={{ type: "spring", stiffness: 260, damping: 16, delay: 0.1 }} className="mx-auto grid size-20 place-items-center rounded-full bg-teal text-night">
+              <motion.span initial={{ scale: 0 }} animate={{ scale: 1 }} transition={{ type: "spring", stiffness: 260, damping: 16, delay: 0.1 }} className="mx-auto grid size-20 place-items-center rounded-none bg-teal text-night">
                 <Check className="size-9" />
               </motion.span>
-              <p className="mt-6 font-display text-4xl font-extrabold">¡Mensaje enviado!</p>
+              <p className="mt-6 font-display text-4xl">¡Mensaje enviado!</p>
               <p className="mt-2 text-muted">Te respondemos lo antes posible.</p>
-              <button onClick={() => setStatus("idle")} className="mt-8 rounded-full border border-ink px-6 py-3 text-sm font-semibold hover:bg-ink hover:text-white">
+              <button onClick={() => setStatus("idle")} className="mt-8 rounded-none border border-ink px-6 py-3 text-sm font-semibold hover:bg-ink hover:text-white">
                 Enviar otro mensaje
               </button>
             </div>
@@ -74,7 +74,7 @@ export function ContactForm({ initialType = "consulta" }: { initialType?: string
                     key={t.value}
                     onClick={() => setType(t.value)}
                     aria-pressed={type === t.value}
-                    className={`min-h-10 rounded-full border px-4 text-sm transition-colors duration-200 ${type === t.value ? "border-ink bg-ink text-white" : "border-line bg-white/60 hover:border-ink/40"}`}
+                    className={`min-h-10 rounded-none border px-4 text-sm transition-colors duration-200 ${type === t.value ? "border-ink bg-ink text-white" : "border-line bg-white/60 hover:border-ink/40"}`}
                   >
                     {t.label}
                   </button>
@@ -125,7 +125,7 @@ export function ContactForm({ initialType = "consulta" }: { initialType?: string
             )}
             <button
               disabled={status === "sending"}
-              className="group flex w-full items-center justify-center gap-2 rounded-full bg-ink py-4 text-sm font-semibold text-white transition-colors duration-200 hover:bg-teal-deep disabled:opacity-60 sm:w-auto sm:px-10"
+              className="group flex w-full items-center justify-center gap-2 rounded-none bg-ink py-4 text-sm font-semibold text-white transition-colors duration-200 hover:bg-teal-deep disabled:opacity-60 sm:w-auto sm:px-10"
             >
               {status === "sending" ? "Enviando…" : "Enviar mensaje"}
               <Send className="size-4 transition-transform duration-300 group-hover:translate-x-1" />
