@@ -32,8 +32,8 @@ export function RecentlyViewed({ exclude }: { exclude: string }) {
   if (!items.length) return null;
   return (
     <section className="mt-24">
-      <h2 className="font-display text-3xl font-extrabold sm:text-4xl">
-        Vistos <span className="font-accent font-normal text-teal-deep">recientemente</span>
+      <h2 className="text-2xl font-semibold tracking-tight">
+        Vistos recientemente
       </h2>
       <div className="no-scrollbar -mx-4 mt-8 flex gap-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:px-0" data-lenis-prevent-horizontal>
         {items.map((it, i) => (

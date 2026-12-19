@@ -71,7 +71,7 @@ export function SearchPalette({ open, onClose }: { open: boolean; onClose: () =>
     <AnimatePresence>
       {open && (
         <div className="fixed inset-0 z-[90] flex items-start justify-center px-3 pt-[12vh]" role="dialog" aria-modal="true" aria-label="Buscar productos">
-          <motion.button aria-label="Cerrar búsqueda" className="absolute inset-0 bg-night/50 backdrop-blur-sm" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={onClose} />
+          <motion.button aria-label="Cerrar búsqueda" className="absolute inset-0 bg-night/50" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={onClose} />
           <motion.div
             initial={{ opacity: 0, y: -16, scale: 0.97 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
@@ -94,17 +94,17 @@ export function SearchPalette({ open, onClose }: { open: boolean; onClose: () =>
                 className="h-16 w-full bg-transparent text-lg outline-none placeholder:text-muted/60"
                 aria-label="Buscar"
               />
-              <button onClick={onClose} className="grid size-9 shrink-0 place-items-center rounded-full hover:bg-ink/5" aria-label="Cerrar">
+              <button onClick={onClose} className="grid size-9 shrink-0 place-items-center rounded-none hover:bg-ink/5" aria-label="Cerrar">
                 <X className="size-4" />
               </button>
             </div>
 
             {!terms.length ? (
               <div className="p-5">
-                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-muted">Búsquedas frecuentes</p>
+                <p className="text-sm font-medium text-muted">Búsquedas frecuentes</p>
                 <div className="mt-3 flex flex-wrap gap-2">
                   {SUGGESTIONS.map((s) => (
-                    <button key={s} onClick={() => setQ(s)} className="rounded-full border border-line bg-white px-3.5 py-1.5 text-sm hover:border-teal-deep hover:text-teal-deep">
+                    <button key={s} onClick={() => setQ(s)} className="rounded-none border border-line bg-white px-3.5 py-1.5 text-sm hover:border-teal-deep hover:text-teal-deep">
                       {s}
                     </button>
                   ))}

@@ -5,7 +5,8 @@ import { ChevronDown, Search, SlidersHorizontal, X } from "lucide-react";
 import type { Card, Subcategory } from "@/lib/shop";
 import { fixName } from "@/lib/shop";
 import { ProductCard } from "../ProductCard";
-import { SplitHeading, ease } from "../Reveal";
+import { ease } from "../Reveal";
+import { CAPACITIES, inCapacity } from "@/lib/capacity";
 
 const PAGE = 24;
 const norm = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -17,7 +18,7 @@ const SORTS = [
   { value: "nombre", label: "Nombre A–Z" },
 ];
 
-type Initial = { rubro: string; cat: string; q: string; sort: string };
+type Initial = { rubro: string; cat: string; q: string; sort: string; cap: string };
 
 type Rubro = { slug: string; name: string };
 
@@ -26,6 +27,7 @@ export function CatalogClient({ products, rubros: roots, subcategories, initial 
   const [cat, setCat] = useState(initial.cat);
   const [q, setQ] = useState(initial.q);
   const [sort, setSort] = useState(initial.sort);
+  const [cap, setCap] = useState(initial.cap);
   const [onlyStock, setOnlyStock] = useState(false);
   const [limit, setLimit] = useState(PAGE);
   const dq = useDeferredValue(q);
@@ -44,11 +46,12 @@ export function CatalogClient({ products, rubros: roots, subcategories, initial 
     const sp = new URLSearchParams();
     if (rubro) sp.set("rubro", rubro);
     if (cat) sp.set("cat", cat);
+    if (cap) sp.set("capacidad", cap);
     if (dq) sp.set("q", dq);
     if (sort) sp.set("orden", sort);
     const qs = sp.toString();
     window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
-  }, [rubro, cat, dq, sort]);
+  }, [rubro, cat, cap, dq, sort]);
 
   const rubroId = rubroCat?.slug;
   const subId = subCat?.slug;
@@ -58,6 +61,7 @@ export function CatalogClient({ products, rubros: roots, subcategories, initial 
     const list = products.filter((p) => {
       if (rubroId && p.category !== rubroId) return false;
       if (subId && p.subcategory !== subId) return false;
+      if (cap && !inCapacity(p.name, cap)) return false;
       if (onlyStock && !p.available) return false;
       if (terms.length) {
         const hay = norm(`${p.name} ${p.subcategoryName}`);
@@ -76,6 +80,7 @@ export function CatalogClient({ products, rubros: roots, subcategories, initial 
   const reset = () => {
     setRubro("");
     setCat("");
+    setCap("");
     setQ("");
     setSort("");
     setOnlyStock(false);
@@ -87,15 +92,13 @@ export function CatalogClient({ products, rubros: roots, subcategories, initial 
   };
 
   return (
-    <div className="relative overflow-x-clip pb-24 pt-32">
-      <div aria-hidden className="pointer-events-none absolute -right-40 -top-20 -z-10 size-[520px] rounded-full bg-teal/20 blur-[120px]" />
-      <div className="mx-auto max-w-7xl px-4 sm:px-6">
+    <div className="relative overflow-x-clip pb-24 pt-8">
+      <div className="px-4 sm:px-6 lg:px-10">
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <div>
-            <p className="text-xs uppercase tracking-[0.2em] text-teal-deep">Catálogo</p>
-            <SplitHeading as="h1" text={rubroCat ? rubroCat.name : "Todos los productos"} className="mt-3 font-display text-5xl font-extrabold leading-[1] sm:text-7xl" />
+            <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">{rubroCat ? rubroCat.name : "Todos los productos"}</h1>
           </div>
-          <label className="glass flex w-full items-center gap-3 rounded-full px-5 py-1 transition-shadow focus-within:ring-2 focus-within:ring-teal/40 lg:max-w-md">
+          <label className="flex w-full border border-ink/40 bg-white items-center gap-3 rounded-none px-5 py-1 transition-shadow focus-within:ring-2 focus-within:ring-teal lg:max-w-md">
             <Search className="size-5 shrink-0 text-muted" />
             <span className="sr-only">Buscar productos</span>
             <input
@@ -109,7 +112,7 @@ export function CatalogClient({ products, rubros: roots, subcategories, initial 
               className="h-12 w-full bg-transparent text-base outline-none placeholder:text-muted/70 focus-visible:outline-none [&::-webkit-search-cancel-button]:appearance-none"
             />
             {q && (
-              <button onClick={() => setQ("")} className="grid size-9 place-items-center rounded-full hover:bg-ink/5" aria-label="Borrar búsqueda">
+              <button onClick={() => setQ("")} className="grid size-9 place-items-center rounded-none hover:bg-ink/5" aria-label="Borrar búsqueda">
                 <X className="size-4" />
               </button>
             )}
@@ -117,7 +120,7 @@ export function CatalogClient({ products, rubros: roots, subcategories, initial 
         </div>
 
         {/* Rubros */}
-        <div className="no-scrollbar -mx-4 mt-10 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0" role="toolbar" aria-label="Filtrar por rubro" data-lenis-prevent-horizontal>
+        <div className="no-scrollbar -mx-4 mt-6 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0" role="toolbar" aria-label="Filtrar por rubro" data-lenis-prevent-horizontal>
           <Chip active={!rubro} onClick={() => selectRubro("")}>
             Todos <span className="opacity-60">{products.length}</span>
           </Chip>
@@ -148,7 +151,7 @@ export function CatalogClient({ products, rubros: roots, subcategories, initial 
                       setLimit(PAGE);
                     }}
                     aria-pressed={cat === s.slug}
-                    className={`min-h-10 shrink-0 rounded-full border px-4 text-sm transition-colors duration-200 ${
+                    className={`min-h-10 shrink-0 rounded-none border px-4 text-sm transition-colors duration-200 ${
                       cat === s.slug ? "border-teal-deep bg-teal/10 text-teal-deep" : "border-line text-ink-2 hover:border-ink/40"
                     }`}
                   >
@@ -161,17 +164,36 @@ export function CatalogClient({ products, rubros: roots, subcategories, initial 
         </AnimatePresence>
 
         {/* Barra de resultados */}
-        <div className="mt-8 flex flex-wrap items-center justify-between gap-3 border-b border-line pb-4">
+        <div className="mt-8 flex flex-wrap items-center justify-between gap-3 pb-4">
           <p className="text-sm text-muted" aria-live="polite">
             <span className="font-semibold text-ink">{filtered.length}</span> {filtered.length === 1 ? "producto" : "productos"}
             {subCat && <> en {fixName(subCat.name)}</>}
           </p>
-          <div className="flex items-center gap-2">
-            <label className="flex min-h-10 cursor-pointer items-center gap-2 rounded-full border border-line px-4 text-sm">
+          <div className="flex flex-wrap items-center gap-2">
+            <label className="relative flex min-h-10 items-center rounded-none border border-line pl-4 pr-9 text-sm">
+              <span className="sr-only">Capacidad</span>
+              <select
+                value={cap}
+                onChange={(e) => {
+                  setCap(e.target.value);
+                  setLimit(PAGE);
+                }}
+                className="appearance-none bg-transparent py-2 outline-none"
+              >
+                <option value="">Todas las capacidades</option>
+                {CAPACITIES.map((c) => (
+                  <option key={c.id} value={c.id}>
+                    {c.label}
+                  </option>
+                ))}
+              </select>
+              <ChevronDown className="pointer-events-none absolute right-3 size-4 text-muted" />
+            </label>
+            <label className="flex min-h-10 cursor-pointer items-center gap-2 rounded-none border border-line px-4 text-sm">
               <input type="checkbox" checked={onlyStock} onChange={(e) => setOnlyStock(e.target.checked)} className="size-4 accent-[var(--teal-deep)]" />
               Con stock
             </label>
-            <label className="relative flex min-h-10 items-center rounded-full border border-line pl-4 pr-9 text-sm">
+            <label className="relative flex min-h-10 items-center rounded-none border border-line pl-4 pr-9 text-sm">
               <SlidersHorizontal className="mr-2 size-4 text-muted" />
               <span className="sr-only">Ordenar por</span>
               <select value={sort} onChange={(e) => setSort(e.target.value)} className="appearance-none bg-transparent py-2 outline-none">
@@ -191,12 +213,12 @@ export function CatalogClient({ products, rubros: roots, subcategories, initial 
           <div className="py-24 text-center">
             <p className="font-display text-3xl">No encontramos productos</p>
             <p className="mt-2 text-muted">Probá con otra palabra o quitá los filtros.</p>
-            <button onClick={reset} className="mt-6 rounded-full bg-ink px-6 py-3 text-sm font-medium text-white hover:bg-teal-deep">
+            <button onClick={reset} className="mt-6 rounded-none bg-ink px-6 py-3 text-sm font-medium text-white hover:bg-teal-deep">
               Limpiar filtros
             </button>
           </div>
         ) : (
-          <motion.div layout className="mt-8 grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-5 md:grid-cols-3 lg:grid-cols-4">
+          <motion.div layout className="-mx-4 grid grid-cols-2 gap-px border-y border-ink bg-line sm:-mx-6 md:grid-cols-3 lg:-mx-10 lg:grid-cols-4 xl:grid-cols-5">
             <AnimatePresence mode="popLayout">
               {visible.map((p, i) => (
                 <ProductCard key={p.slug} p={p} priority={i < 8} />
@@ -210,10 +232,10 @@ export function CatalogClient({ products, rubros: roots, subcategories, initial 
             <p className="text-sm text-muted">
               Mostrando {visible.length} de {filtered.length}
             </p>
-            <div className="h-1 w-48 overflow-hidden rounded-full bg-line">
-              <div className="h-full bg-ink transition-all duration-500" style={{ width: `${(visible.length / filtered.length) * 100}%` }} />
+            <div className="h-1 w-48 overflow-hidden rounded-none bg-line">
+              <div className="h-full bg-ink transition-[width] duration-500" style={{ width: `${(visible.length / filtered.length) * 100}%` }} />
             </div>
-            <button onClick={() => setLimit((l) => l + PAGE)} className="mt-2 rounded-full border border-ink px-8 py-3.5 text-sm font-medium transition-colors duration-200 hover:bg-ink hover:text-white">
+            <button onClick={() => setLimit((l) => l + PAGE)} className="mt-2 rounded-none border border-ink px-8 py-3.5 text-sm font-medium transition-colors duration-200 hover:bg-ink hover:text-white">
               Cargar más productos
             </button>
           </div>
@@ -228,9 +250,9 @@ function Chip({ active, children, onClick }: { active: boolean; children: React.
     <button
       onClick={onClick}
       aria-pressed={active}
-      className={`relative isolate min-h-11 shrink-0 rounded-full px-5 text-sm font-medium transition-colors duration-200 ${active ? "text-white" : "text-ink-2 hover:bg-ink/[0.05]"}`}
+      className={`relative isolate min-h-11 shrink-0 rounded-none px-5 text-sm font-medium transition-colors duration-200 ${active ? "text-white" : "text-ink-2 hover:bg-ink/[0.05]"}`}
     >
-      {active && <motion.span layoutId="rubro-chip" className="absolute inset-0 -z-10 rounded-full bg-ink" transition={{ duration: 0.45, ease }} />}
+      {active && <motion.span layoutId="rubro-chip" className="absolute inset-0 -z-10 rounded-none bg-ink" transition={{ duration: 0.45, ease }} />}
       <span className="relative flex items-center gap-2">{children}</span>
     </button>
   );

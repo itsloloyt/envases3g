@@ -24,8 +24,8 @@ export function OrderView({ number }: { number: string }) {
   const pickup = order.shipping.method === "retiro";
 
   return (
-    <div className="relative overflow-x-clip pb-24 pt-28 sm:pt-32 print:pt-6">
-      <div aria-hidden className="pointer-events-none absolute -right-40 top-0 -z-10 size-[520px] rounded-full bg-teal/20 blur-[120px] print:hidden" />
+    <div className="relative overflow-x-clip pb-24 pt-10 print:pt-6">
+      <div aria-hidden className="pointer-events-none absolute -right-40 top-0 -z-10 size-[520px] rounded-none bg-teal/20 blur-[120px] print:hidden" />
       <div className="mx-auto max-w-4xl px-4 sm:px-6">
         {/* Encabezado */}
         <div className="flex flex-col items-center text-center">
@@ -33,24 +33,24 @@ export function OrderView({ number }: { number: string }) {
             initial={reduce ? false : { scale: 0, rotate: -40 }}
             animate={{ scale: 1, rotate: 0 }}
             transition={{ type: "spring", stiffness: 240, damping: 14, delay: 0.1 }}
-            className="relative grid size-20 place-items-center rounded-full bg-teal text-night shadow-[0_20px_40px_-15px_rgb(34_181_193/0.7)]"
+            className="relative grid size-20 place-items-center rounded-none bg-teal text-night shadow-[0_20px_40px_-15px_rgb(34_181_193/0.7)]"
           >
             <Check className="size-10" strokeWidth={2.6} />
             {!reduce &&
               Array.from({ length: 10 }).map((_, i) => (
                 <motion.span
                   key={i}
-                  className={`absolute size-2 rounded-full ${i % 2 ? "bg-sun" : "bg-teal"}`}
+                  className={`absolute size-2 rounded-none ${i % 2 ? "bg-sun" : "bg-teal"}`}
                   initial={{ x: 0, y: 0, opacity: 1 }}
                   animate={{ x: Math.cos((i / 10) * Math.PI * 2) * 70, y: Math.sin((i / 10) * Math.PI * 2) * 70, opacity: 0 }}
                   transition={{ duration: 0.9, delay: 0.35, ease: "easeOut" }}
                 />
               ))}
           </motion.span>
-          <motion.p initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.3, duration: 0.5, ease }} className="mt-6 text-xs font-semibold uppercase tracking-[0.2em] text-teal-deep">
+          <motion.p initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.3, duration: 0.5, ease }} className="mt-6 text-sm text-muted">
             Pedido registrado
           </motion.p>
-          <motion.h1 initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.4, duration: 0.6, ease }} className="mt-2 font-display text-5xl font-extrabold sm:text-6xl">
+          <motion.h1 initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.4, duration: 0.6, ease }} className="mt-2 font-display text-5xl sm:text-6xl">
             Orden {order.number}
           </motion.h1>
           <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.55 }} className="mt-3 text-muted">
@@ -66,10 +66,10 @@ export function OrderView({ number }: { number: string }) {
           className="mt-10 flex flex-col items-center justify-between gap-4 rounded-3xl bg-night p-6 text-white sm:flex-row sm:p-7 print:hidden"
         >
           <div>
-            <p className="font-display text-xl font-extrabold">Último paso: confirmalo por WhatsApp</p>
+            <p className="font-display text-xl">Último paso: confirmalo por WhatsApp</p>
             <p className="mt-1 text-sm text-white/70">Te respondemos con disponibilidad, forma de pago y {pickup ? "horario de retiro" : "fecha de envío"}.</p>
           </div>
-          <a href={order.whatsapp} target="_blank" rel="noopener noreferrer" className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#25D366] px-6 py-3.5 text-sm font-bold text-white transition-transform hover:scale-[1.03]">
+          <a href={order.whatsapp} target="_blank" rel="noopener noreferrer" className="inline-flex shrink-0 items-center gap-2 rounded-none bg-[#25D366] px-6 py-3.5 text-sm font-bold text-white transition-transform hover:scale-[1.03]">
             <WhatsAppIcon className="size-5" /> Enviar pedido
           </a>
         </motion.div>
@@ -101,7 +101,7 @@ export function OrderView({ number }: { number: string }) {
                     <p className="font-medium">{it.name}</p>
                   )}
                   {it.variant !== "Presentación única" && (
-                    <p className="mt-0.5 inline-flex rounded-full bg-teal/10 px-2.5 py-0.5 text-xs font-medium text-teal-deep">Con {it.variant.toLowerCase()}</p>
+                    <p className="mt-0.5 inline-flex rounded-none bg-teal/10 px-2.5 py-0.5 text-xs font-medium text-teal-deep">Con {it.variant.toLowerCase()}</p>
                   )}
                   <p className="mt-1 text-sm text-muted">
                     {it.quantity} × {currency(it.unitPrice)}
@@ -131,7 +131,7 @@ export function OrderView({ number }: { number: string }) {
             </div>
             <div className="flex items-baseline justify-between border-t border-line pt-3">
               <dt className="font-semibold">Total</dt>
-              <dd className="font-display text-3xl font-extrabold tabular-nums">{currency(order.total)}</dd>
+              <dd className="font-display text-3xl tabular-nums">{currency(order.total)}</dd>
             </div>
             {order.shipping.price > 0 && <p className="text-xs text-muted">El costo de envío es estimado y se confirma al despachar.</p>}
           </dl>
@@ -156,7 +156,7 @@ export function OrderView({ number }: { number: string }) {
               { Icon: PackageCheck, text: pickup ? "Listo para retirar" : "Despachado", done: false },
             ].map(({ Icon, text, done }, i) => (
               <li key={text} className="flex items-center gap-3 py-1.5">
-                <span className={`grid size-7 place-items-center rounded-full ${done ? "bg-teal text-night" : "bg-paper-2 text-muted"}`}>
+                <span className={`grid size-7 place-items-center rounded-none ${done ? "bg-teal text-night" : "bg-paper-2 text-muted"}`}>
                   <Icon className="size-3.5" />
                 </span>
                 <span className={done ? "font-medium" : "text-muted"}>
@@ -168,10 +168,10 @@ export function OrderView({ number }: { number: string }) {
         </div>
 
         <div className="mt-8 flex flex-wrap justify-center gap-3 print:hidden">
-          <button onClick={() => window.print()} className="inline-flex items-center gap-2 rounded-full border border-line px-6 py-3 text-sm font-medium hover:border-ink">
+          <button onClick={() => window.print()} className="inline-flex items-center gap-2 rounded-none border border-line px-6 py-3 text-sm font-medium hover:border-ink">
             <Printer className="size-4" /> Imprimir / guardar PDF
           </button>
-          <Link href="/productos" className="inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 text-sm font-semibold text-white hover:bg-teal-deep">
+          <Link href="/productos" className="inline-flex items-center gap-2 rounded-none bg-ink px-6 py-3 text-sm font-semibold text-white hover:bg-teal-deep">
             Seguir comprando
           </Link>
         </div>
@@ -191,10 +191,10 @@ function NotFound({ number }: { number: string }) {
   return (
     <div className="grid min-h-[75dvh] place-items-center px-4 pt-24 text-center">
       <div>
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-teal-deep">Pedido</p>
-        <h1 className="mt-2 font-display text-4xl font-extrabold">Orden {number}</h1>
+        <p className="text-sm text-muted">Pedido</p>
+        <h1 className="mt-2 font-display text-4xl">Orden {number}</h1>
         <p className="mx-auto mt-3 max-w-sm text-muted">No encontramos el detalle en este dispositivo. Si hiciste el pedido desde otro, escribinos y te lo confirmamos.</p>
-        <a href={waLink(`Hola! Quería consultar por mi pedido ${number}.`)} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-bold text-white">
+        <a href={waLink(`Hola! Quería consultar por mi pedido ${number}.`)} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 rounded-none bg-[#25D366] px-6 py-3 text-sm font-bold text-white">
           <WhatsAppIcon className="size-5" /> Consultar por WhatsApp
         </a>
       </div>

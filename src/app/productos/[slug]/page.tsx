@@ -53,10 +53,10 @@ export default async function ProductPage({ params }: PageProps<"/productos/[slu
   };
 
   return (
-    <div className="pb-24 pt-28 sm:pt-32">
+    <div className="pb-24 pt-6">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <div className="mx-auto max-w-7xl px-4 sm:px-6">
-        <nav aria-label="Migas de pan" className="mb-8 text-sm text-muted">
+      <div className="px-4 sm:px-6 lg:px-10">
+        <nav aria-label="Migas de pan" className="mb-5 text-sm text-muted">
           <ol className="flex flex-wrap items-center gap-1.5">
             <li>
               <Link href="/productos" className="hover:text-ink">
@@ -87,11 +87,11 @@ export default async function ProductPage({ params }: PageProps<"/productos/[slu
         {related.length > 0 && (
           <section className="mt-28">
             <Reveal>
-              <h2 className="font-display text-4xl font-extrabold sm:text-5xl">
-                También te puede <span className="font-accent font-normal text-teal-deep">servir</span>
+              <h2 className="text-2xl font-semibold tracking-tight">
+                También te puede servir
               </h2>
             </Reveal>
-            <div className="mt-10 grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-5 lg:grid-cols-4">
+            <div className="mt-5 grid grid-cols-2 gap-px border border-line bg-line lg:grid-cols-4">
               {related.map((p) => (
                 <ProductCard key={p.slug} p={toCard(p)} />
               ))}

@@ -75,17 +75,17 @@ export function ProductView({ product, categoryName }: { product: Product; categ
     <div className="grid gap-10 pb-24 lg:grid-cols-12 lg:gap-14 lg:pb-0">
       {/* Visor: foto del envase; al elegir un accesorio cambia con un fundido suave */}
       <div className="min-w-0 lg:col-span-7">
-        <div className="lg:sticky lg:top-28">
-          <div ref={stage} className="relative aspect-[3/4] w-full overflow-hidden rounded-[32px] bg-[#efe8dd]">
+        <div className="lg:sticky lg:top-20">
+          <div ref={stage} className="relative aspect-[3/4] w-full overflow-hidden rounded-3xl bg-photo">
             <AnimatePresence initial={false}>
               <motion.img
                 key={shown}
                 src={shown}
                 alt={`${product.name}${hasVariants ? ` — ${variant.name}` : ""}`}
-                initial={{ opacity: 0, scale: 1.04, filter: "blur(8px)" }}
-                animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
-                transition={{ duration: 0.7, ease }}
+                transition={{ duration: 0.35, ease }}
                 className="absolute inset-0 size-full object-cover"
               />
             </AnimatePresence>
@@ -114,12 +114,12 @@ export function ProductView({ product, categoryName }: { product: Product; categ
       <div className="min-w-0 lg:col-span-5">
         <div className="lg:sticky lg:top-28">
           <div className="flex items-center justify-between gap-3">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-teal-deep">{categoryName}</p>
-            <button onClick={share} className="inline-flex items-center gap-1.5 rounded-full border border-line px-3 py-1.5 text-xs font-medium transition-colors hover:border-teal-deep hover:text-teal-deep" aria-label="Compartir producto">
+            <p className="text-sm text-muted">{categoryName}</p>
+            <button onClick={share} className="inline-flex items-center gap-1.5 rounded-none border border-line px-3 py-1.5 text-xs font-medium transition-colors hover:border-teal-deep hover:text-teal-deep" aria-label="Compartir producto">
               {shared ? <Link2 className="size-3.5" /> : <Share2 className="size-3.5" />} {shared ? "¡Link copiado!" : "Compartir"}
             </button>
           </div>
-          <h1 className="mt-3 font-display text-4xl font-extrabold leading-[1.02] sm:text-5xl">{product.name}</h1>
+          <h1 className="mt-3 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">{product.name}</h1>
 
           <div className="mt-6 flex items-baseline gap-3">
             <AnimatePresence mode="wait">
@@ -129,7 +129,7 @@ export function ProductView({ product, categoryName }: { product: Product; categ
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -8 }}
                 transition={{ duration: 0.25 }}
-                className="font-display text-4xl font-extrabold tabular-nums"
+                className="font-display text-4xl tabular-nums"
               >
                 {currency(variant.price)}
               </motion.span>
@@ -137,8 +137,8 @@ export function ProductView({ product, categoryName }: { product: Product; categ
             <span className="text-sm text-muted">por unidad</span>
           </div>
           <p className={`mt-2 inline-flex items-center gap-1.5 text-sm ${variant.available ? "text-teal-deep" : "text-muted"}`}>
-            <span className={`size-2 rounded-full ${variant.available ? "bg-teal" : "bg-muted"}`} />
-            {variant.available ? "Disponible" : "Sin stock — consultanos"}
+            <span className={`size-2 rounded-none ${variant.available ? "bg-teal" : "bg-muted"}`} />
+            {variant.available ? "Disponible" : "Sin stock, consultanos"}
             {variant.minQuantity > 1 && <span className="text-muted"> · mínimo {variant.minQuantity} u.</span>}
           </p>
 
@@ -184,8 +184,8 @@ export function ProductView({ product, categoryName }: { product: Product; categ
           )}
 
           <div className="mt-8 flex gap-3">
-            <div className="flex items-center rounded-full border border-line bg-white">
-              <button onClick={() => setQty((q) => Math.max(variant.minQuantity, q - 1))} className="grid size-12 place-items-center rounded-full hover:bg-ink/5" aria-label="Restar cantidad">
+            <div className="flex items-center rounded-none border border-line bg-white">
+              <button onClick={() => setQty((q) => Math.max(variant.minQuantity, q - 1))} className="grid size-12 place-items-center rounded-none hover:bg-ink/5" aria-label="Restar cantidad">
                 <Minus className="size-4" />
               </button>
               <label className="sr-only" htmlFor="qty">
@@ -201,14 +201,14 @@ export function ProductView({ product, categoryName }: { product: Product; categ
                 }}
                 className="w-14 bg-transparent text-center text-base tabular-nums outline-none"
               />
-              <button onClick={() => setQty((q) => Math.min(9999, q + 1))} className="grid size-12 place-items-center rounded-full hover:bg-ink/5" aria-label="Sumar cantidad">
+              <button onClick={() => setQty((q) => Math.min(9999, q + 1))} className="grid size-12 place-items-center rounded-none hover:bg-ink/5" aria-label="Sumar cantidad">
                 <Plus className="size-4" />
               </button>
             </div>
             <button
               onClick={addToCart}
               disabled={!variant.available}
-              className="relative flex flex-1 items-center justify-center gap-2 overflow-hidden rounded-full bg-ink py-4 text-sm font-semibold text-white transition-colors duration-200 hover:bg-teal-deep disabled:cursor-not-allowed disabled:opacity-50"
+              className="relative flex flex-1 items-center justify-center gap-2 overflow-hidden rounded-none bg-ink py-4 text-sm font-semibold text-white transition-colors duration-200 hover:bg-teal-deep disabled:cursor-not-allowed disabled:opacity-50"
             >
               <AnimatePresence mode="wait" initial={false}>
                 {added ? (
@@ -226,11 +226,11 @@ export function ProductView({ product, categoryName }: { product: Product; categ
 
           {/* Descuentos vigentes por cantidad (pagando en efectivo) */}
           <div className="mt-4 overflow-hidden rounded-2xl border border-line bg-white">
-            <div className="flex items-center justify-between gap-3 bg-sun/35 px-4 py-2.5">
+            <div className="flex items-center justify-between gap-3 bg-sun px-4 py-2.5">
               <p className="text-sm font-semibold">Descuentos pagando en efectivo</p>
               <AnimatePresence mode="wait">
                 {cashPercent(qty) > 0 && (
-                  <motion.span key={cashPercent(qty)} initial={{ scale: 0.6, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.6, opacity: 0 }} className="rounded-full bg-night px-2.5 py-0.5 text-xs font-bold text-sun">
+                  <motion.span key={cashPercent(qty)} initial={{ scale: 0.6, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.6, opacity: 0 }} className="rounded-none bg-ink px-2.5 py-0.5 text-xs font-bold text-white">
                     {cashPercent(qty)}% aplicado
                   </motion.span>
                 )}
@@ -242,7 +242,7 @@ export function ProductView({ product, categoryName }: { product: Product; categ
                 return (
                   <button key={t.minUnits} type="button" onClick={() => setQty(Math.max(qty, t.minUnits))} className={`px-2 py-3 transition-colors ${on ? "bg-teal/10" : "hover:bg-paper-2"}`}>
                     <span className="block text-xs text-muted">desde {t.minUnits} u.</span>
-                    <span className={`block font-display text-xl font-extrabold ${on ? "text-teal-deep" : ""}`}>{t.percent}% OFF</span>
+                    <span className={`block font-display text-xl ${on ? "text-teal-deep" : ""}`}>{t.percent}% OFF</span>
                     <span className="block text-xs tabular-nums text-muted">{currency(variant.price * (1 - t.percent / 100))} c/u</span>
                   </button>
                 );
@@ -260,7 +260,7 @@ export function ProductView({ product, categoryName }: { product: Product; categ
             href={waLink(`Hola! Quería consultar por: ${product.name}${hasVariants ? ` (${variant.name})` : ""}. ¿Tienen stock para ${qty} ${qty === 1 ? "unidad" : "unidades"}?`)}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-3 flex w-full items-center justify-center gap-2 rounded-full border border-line py-4 text-sm font-medium transition-colors duration-200 hover:border-[#25D366] hover:text-[#128C4B]"
+            className="mt-3 flex w-full items-center justify-center gap-2 rounded-none border border-line py-4 text-sm font-medium transition-colors duration-200 hover:border-[#25D366] hover:text-[#128C4B]"
           >
             <WhatsAppIcon className="size-4" /> Consultar por WhatsApp
           </a>
@@ -280,17 +280,17 @@ export function ProductView({ product, categoryName }: { product: Product; categ
               <Truck className="size-5 text-teal-deep" strokeWidth={1.6} /> Envíos a coordinar
             </li>
             <li className="flex items-center gap-3">
-              <ShoppingBag className="size-5 text-teal-deep" strokeWidth={1.6} /> Precio mayorista por cantidad — consultanos
+              <ShoppingBag className="size-5 text-teal-deep" strokeWidth={1.6} /> Precio mayorista por cantidad: consultanos
             </li>
           </ul>
         </div>
       </div>
       {/* Barra de compra fija en celular */}
       <div className="fixed inset-x-3 bottom-[84px] z-30 lg:hidden">
-        <div className="glass flex items-center gap-3 rounded-2xl p-2 pl-4">
+        <div className="surface flex items-center gap-3 rounded-2xl p-2 pl-4">
           <div className="min-w-0 flex-1">
             <p className="truncate text-xs text-muted">{hasVariants ? variant.name : product.name}</p>
-            <p className="font-display text-lg font-extrabold tabular-nums leading-tight">{currency(variant.price * qty)}</p>
+            <p className="font-display text-lg tabular-nums leading-tight">{currency(variant.price * qty)}</p>
           </div>
           <motion.button whileTap={{ scale: 0.94 }} onClick={addToCart} disabled={!variant.available} className="flex items-center gap-2 rounded-xl bg-ink px-5 py-3 text-sm font-semibold text-white disabled:opacity-50">
             {added ? <Check className="size-4" /> : <ShoppingBag className="size-4" />} {added ? "Agregado" : "Agregar"}
