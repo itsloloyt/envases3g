@@ -1,7 +1,7 @@
 {
   "totalAccessoryVariants": 3105,
-  "completed": 107,
-  "remaining": 2998,
+  "completed": 115,
+  "remaining": 2990,
   "sourceLinked": 3083,
   "sourceSharedReferences": 2589,
   "missing": [
@@ -18166,20 +18166,6 @@
     {
       "productSlug": "tapa-axial-48mm",
       "productName": "Tapa Axial 48mm",
-      "variantId": "24813316",
-      "variantName": "Dorada",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/d0f1dd000c79278e4919e2eaf020d8d6e19db36a3231c0598b5bbe56a9e5517c99432.jpg"
-    },
-    {
-      "productSlug": "tapa-axial-48mm",
-      "productName": "Tapa Axial 48mm",
-      "variantId": "24813317",
-      "variantName": "Blanca",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/d0f1dd000c79278e4919e2eaf020d8d6e19db36a3231c0598b5bbe56a9e5517c99432.jpg"
-    },
-    {
-      "productSlug": "tapa-axial-48mm",
-      "productName": "Tapa Axial 48mm",
       "variantId": "58126011",
       "variantName": "Negra",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/d0f1dd000c79278e4919e2eaf020d8d6e19db36a3231c0598b5bbe56a9e5517c99432.jpg"
@@ -18225,34 +18211,6 @@
       "variantId": "24813656",
       "variantName": "Presentación única",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/d03583e5242e071c596ff5a542c4dde4edff38cfe400a9cd3da8368223e3a0e899432.jpg"
-    },
-    {
-      "productSlug": "tapa-ciega-28",
-      "productName": "Tapa ciega 28",
-      "variantId": "12183742",
-      "variantName": "Negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a2813b201564ea73d990f756d2ecbb206ff5491a4736f1bcb9621e0cf0c53c3199432.jpg"
-    },
-    {
-      "productSlug": "tapa-ciega-28",
-      "productName": "Tapa ciega 28",
-      "variantId": "12183743",
-      "variantName": "Blanca",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a2813b201564ea73d990f756d2ecbb206ff5491a4736f1bcb9621e0cf0c53c3199432.jpg"
-    },
-    {
-      "productSlug": "tapa-ciega-28",
-      "productName": "Tapa ciega 28",
-      "variantId": "23452973",
-      "variantName": "Roja",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a2813b201564ea73d990f756d2ecbb206ff5491a4736f1bcb9621e0cf0c53c3199432.jpg"
-    },
-    {
-      "productSlug": "tapa-ciega-28",
-      "productName": "Tapa ciega 28",
-      "variantId": "23452974",
-      "variantName": "Azul",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a2813b201564ea73d990f756d2ecbb206ff5491a4736f1bcb9621e0cf0c53c3199432.jpg"
     },
     {
       "productSlug": "tapa-ciega-aluminio-r-28",
@@ -20976,20 +20934,6 @@
       "variantId": "43496175",
       "variantName": "Negra",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/f9f9a5370e98550081b633ae83749e778413e855400c4cedb3cfba255f7c4ca199432.jpg"
-    },
-    {
-      "productSlug": "vip-60cc-vidrio-con-valvula-spray",
-      "productName": "Vip 60cc vidrio con válvula spray",
-      "variantId": "43496129",
-      "variantName": "Blanca",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/5214f5bb198b17f41e74d855bae03034c19645525a6fbe9d5435ce1dc9b5650999432.jpg"
-    },
-    {
-      "productSlug": "vip-60cc-vidrio-con-valvula-spray",
-      "productName": "Vip 60cc vidrio con válvula spray",
-      "variantId": "43496130",
-      "variantName": "Negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/5214f5bb198b17f41e74d855bae03034c19645525a6fbe9d5435ce1dc9b5650999432.jpg"
     }
   ]
 }
