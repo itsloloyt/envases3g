@@ -1,4 +1,5 @@
 "use client";
+import { ViewTransition } from "react";
 import Link from "next/link";
 import { motion } from "motion/react";
 import { Plus } from "lucide-react";
@@ -21,15 +22,17 @@ export function ProductCard({ p, priority = false }: { p: Card; priority?: boole
       className="group relative flex flex-col bg-white"
     >
       <Link href={`/productos/${p.slug}`} tabIndex={-1} aria-hidden className="relative block aspect-[3/4] overflow-hidden rounded-2xl bg-photo">
+        <ViewTransition name={`foto-${p.slug}`} share="foto" default="none">
         <img
           src={p.image}
           alt=""
           width={600}
           height={800}
           loading={priority ? "eager" : "lazy"}
-          decoding="async"
-          className="entra size-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+          decoding={priority ? "sync" : "auto"}
+          className={`${priority ? "" : "entra "}size-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]`}
         />
+        </ViewTransition>
         {!p.available && <span className="absolute left-3 top-3 rounded-md bg-ink px-2.5 py-1 text-xs font-medium text-white">Sin stock</span>}
       </Link>
       <div className="flex items-start justify-between gap-3 flex-1 px-4 pb-5 pt-3.5">

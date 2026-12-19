@@ -117,3 +117,44 @@ button {
     scale: 1;
   }
 }
+
+/* La foto de la tarjeta viaja hasta la ficha del producto. */
+::view-transition-group(.foto) {
+  animation-duration: 420ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 200ms;
+}
+
+/* Línea que se dibuja al entrar en pantalla. */
+.traza::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  background: var(--color-ink);
+  transform-origin: left;
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .traza::before {
+      animation: traza linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 220%;
+    }
+  }
+}
+@keyframes traza {
+  from {
+    scale: 0 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

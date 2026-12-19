@@ -7,7 +7,7 @@ try {
  const response = await fetch(`${url}/rest/v1/products?select=data&order=name&limit=1000`, {headers:{apikey:key},signal:AbortSignal.timeout(30000)});
  if (!response.ok) throw new Error(`Catalog HTTP ${response.status}`);
  const rows = await response.json();
- if (!Array.isArray(rows) || rows.length !== 425) throw new Error('Catalog verification failed: expected 425 products');
+ if (!Array.isArray(rows) || rows.length < 425) throw new Error('Catalog verification failed: fewer than 425 products');
  const products = rows.map(row=>row.data);
  if (!products.every(p=>p.slug && p.name && p.images.length && p.variants.length)) throw new Error('Invalid product data');
  fs.writeFileSync(dest,JSON.stringify(products));

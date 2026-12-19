@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, ViewTransition } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { useReducedMotion } from "@/lib/reduced-motion";
 import { Check, Link2, Minus, Plus, Share2, ShoppingBag, Store, Truck } from "lucide-react";
@@ -76,6 +76,7 @@ export function ProductView({ product, categoryName }: { product: Product; categ
       {/* Visor: foto del envase; al elegir un accesorio cambia con un fundido suave */}
       <div className="min-w-0 lg:col-span-7">
         <div className="lg:sticky lg:top-20">
+          <ViewTransition name={`foto-${product.slug}`} share="foto" default="none">
           <div ref={stage} className="relative aspect-[3/4] w-full overflow-hidden rounded-3xl bg-photo">
             <AnimatePresence initial={false}>
               <motion.img
@@ -107,6 +108,7 @@ export function ProductView({ product, categoryName }: { product: Product; categ
               )}
             </AnimatePresence>
           </div>
+          </ViewTransition>
         </div>
       </div>
 

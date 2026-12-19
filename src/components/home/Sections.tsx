@@ -18,7 +18,7 @@ export function Rubros({ rubros }: { rubros: Rubro[] }) {
       {rubros.map((r) => (
         <div key={r.slug} className="-mb-px -mr-px flex flex-col border-b border-r border-ink">
           <Link href={`/productos?rubro=${r.slug}`} className="group flex items-center gap-4 p-4 outline-offset-[-4px] transition-colors hover:bg-sun sm:px-6">
-            <img src={r.image} alt="" width={64} height={80} loading="lazy" className="h-20 w-16 shrink-0 bg-photo object-cover" />
+            <img src={r.image} alt="" width={64} height={80} loading="lazy" className="h-20 w-16 shrink-0 bg-photo object-cover transition-transform duration-300 ease-out group-hover:-rotate-3 group-hover:scale-110" />
             <h2 className="text-xl font-semibold leading-tight tracking-tight">{r.name}</h2>
             <span className="ml-auto tabular-nums">{r.count}</span>
           </Link>
@@ -90,7 +90,7 @@ export function HowToBuy() {
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">Cómo comprar</h1>
         <ol className="mt-10 grid gap-8 md:grid-cols-3">
           {steps.map(({ title, text }, i) => (
-            <li key={title} className="border-t border-ink pt-4">
+            <li key={title} className="traza relative pt-4">
               <h2 className="text-xl font-semibold">
                 {i + 1}. {title}
               </h2>
