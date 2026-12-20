@@ -1,7 +1,7 @@
 {
   "totalAccessoryVariants": 3105,
-  "completed": 115,
-  "remaining": 2990,
+  "completed": 125,
+  "remaining": 2980,
   "sourceLinked": 3083,
   "sourceSharedReferences": 2589,
   "missing": [
@@ -2071,20 +2071,6 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/574aae35e8f82bc69e208184d0074a92c2d7a6c008cd77b948a7a437108d5ad199432.jpeg"
     },
     {
-      "productSlug": "botella-leve-pet-ambar-100-cc-con-tapa-difusora-de-aluminio",
-      "productName": "Botella Leve Pet Ambar 100 cc con tapa difusora de aluminio",
-      "variantId": "16457745",
-      "variantName": "Con tapa difusora plata",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/468231c7a7939c9f5287a66e567b143e3166414d4c962862de98c8fdae5b9e8b99432.jpeg"
-    },
-    {
-      "productSlug": "botella-leve-pet-ambar-100-cc-con-tapa-difusora-de-aluminio",
-      "productName": "Botella Leve Pet Ambar 100 cc con tapa difusora de aluminio",
-      "variantId": "16457746",
-      "variantName": "Con tapa difusora oro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/468231c7a7939c9f5287a66e567b143e3166414d4c962862de98c8fdae5b9e8b99432.jpeg"
-    },
-    {
       "productSlug": "botella-leve-pet-ambar-250-cc",
       "productName": "Botella Leve Pet Ambar 250 cc",
       "variantId": "20730614",
@@ -3009,20 +2995,6 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/226fb91314119c31aea16b9275a678f7eb31d0b0ca7a8f3a938874c03872fe8199432.jpeg"
     },
     {
-      "productSlug": "cuadrado-100-cc-ambar-con-tapa-difusora-aluminio",
-      "productName": "Cuadrado 100 cc ambar con tapa difusora aluminio",
-      "variantId": "18475080",
-      "variantName": "Difusora aluminio oro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/451a675c80843a47e5cf923f92bb9c8fdcba8aa5c031f6840c9feedeb765dba599432.jpeg"
-    },
-    {
-      "productSlug": "cuadrado-100-cc-ambar-con-tapa-difusora-aluminio",
-      "productName": "Cuadrado 100 cc ambar con tapa difusora aluminio",
-      "variantId": "18475081",
-      "variantName": "Difusora aluminio plata",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/451a675c80843a47e5cf923f92bb9c8fdcba8aa5c031f6840c9feedeb765dba599432.jpeg"
-    },
-    {
       "productSlug": "cuadrado-100-cc-cristal",
       "productName": "Cuadrado 100 cc Cristal",
       "variantId": "11177933",
@@ -3107,20 +3079,6 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a845a19e07c53a2697aa3830017555f893f589b8748270ed1f12fc42f57b077399432.jpeg"
     },
     {
-      "productSlug": "cuadrado-100-cc-cristal-con-tapa-difusora-aluminio",
-      "productName": "Cuadrado 100 cc cristal con tapa difusora aluminio",
-      "variantId": "18475143",
-      "variantName": "Difusora aluminio oro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/01edeffc72f2715d85ad46c419967e87029fb1b22af96a40febc4497d24f028a99432.jpeg"
-    },
-    {
-      "productSlug": "cuadrado-100-cc-cristal-con-tapa-difusora-aluminio",
-      "productName": "Cuadrado 100 cc cristal con tapa difusora aluminio",
-      "variantId": "18475144",
-      "variantName": "Difusora aluminio plata",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/01edeffc72f2715d85ad46c419967e87029fb1b22af96a40febc4497d24f028a99432.jpeg"
-    },
-    {
       "productSlug": "cuadrado-150-cc-ambar",
       "productName": "Cuadrado 150 cc Ámbar",
       "variantId": "11177781",
@@ -3196,20 +3154,6 @@
       "variantId": "20498115",
       "variantName": "Tapa ciega aluminio",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/21fa4b0377a608e9be1ffc33ce3e010e502d914ad6ec954f20e9fa363c20617099432.jpeg"
-    },
-    {
-      "productSlug": "cuadrado-150-cc-ambar-con-tapa-difusora-de-aluminio",
-      "productName": "Cuadrado 150 cc Ámbar con tapa difusora de aluminio",
-      "variantId": "18475158",
-      "variantName": "Difusora aluminio plata",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/5a9c20c130a555d61d67b55a76576ab07955f2764bf279b3948b91b18dbb7a0299432.jpeg"
-    },
-    {
-      "productSlug": "cuadrado-150-cc-ambar-con-tapa-difusora-de-aluminio",
-      "productName": "Cuadrado 150 cc Ámbar con tapa difusora de aluminio",
-      "variantId": "18475159",
-      "variantName": "Difusora aluminio oro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/5a9c20c130a555d61d67b55a76576ab07955f2764bf279b3948b91b18dbb7a0299432.jpeg"
     },
     {
       "productSlug": "cuadrado-150-cc-cristal",
@@ -3301,20 +3245,6 @@
       "variantId": "20498098",
       "variantName": "Tapa ciega aluminio",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a3dd61ecee16e2c32988c5aacc320710f623ff04d5c2f0a3f0d349525168cf6d99432.jpeg"
-    },
-    {
-      "productSlug": "cuadrado-150-cc-cristal-con-tapa-difusora-de-alumnio",
-      "productName": "Cuadrado 150 cc cristal con tapa difusora de alumnio",
-      "variantId": "18475166",
-      "variantName": "Difusora aluminio plata",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a688eba34524fa102830a41d61834dc7400914a6b9f11f2a9c05958873935b4b99432.jpeg"
-    },
-    {
-      "productSlug": "cuadrado-150-cc-cristal-con-tapa-difusora-de-alumnio",
-      "productName": "Cuadrado 150 cc cristal con tapa difusora de alumnio",
-      "variantId": "18475167",
-      "variantName": "Difusora aluminio oro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a688eba34524fa102830a41d61834dc7400914a6b9f11f2a9c05958873935b4b99432.jpeg"
     },
     {
       "productSlug": "difusor-aromatico-125cc-con-fragancia",
