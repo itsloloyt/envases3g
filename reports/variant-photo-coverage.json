@@ -1,8 +1,8 @@
 {
-  "totalAccessoryVariants": 3105,
-  "completed": 125,
-  "remaining": 2980,
-  "sourceLinked": 3083,
+  "totalAccessoryVariants": 3361,
+  "completed": 129,
+  "remaining": 3232,
+  "sourceLinked": 3081,
   "sourceSharedReferences": 2589,
   "missing": [
     {
@@ -426,6 +426,34 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/68e3ab0a244de0e84f93df8cb2121e2f67ca98ed86dbab723f0598c4ebb8169c99432.jpg"
     },
     {
+      "productSlug": "aceite-aromatico-premium-puro",
+      "productName": "Aceite aromático premium PURO",
+      "variantId": "o38759098",
+      "variantName": "10ml / DIA 65",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/68e3ab0a244de0e84f93df8cb2121e2f67ca98ed86dbab723f0598c4ebb8169c99432.jpg"
+    },
+    {
+      "productSlug": "aceite-aromatico-premium-puro",
+      "productName": "Aceite aromático premium PURO",
+      "variantId": "o38759099",
+      "variantName": "10ml / BERGAMOTA",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/68e3ab0a244de0e84f93df8cb2121e2f67ca98ed86dbab723f0598c4ebb8169c99432.jpg"
+    },
+    {
+      "productSlug": "aceite-aromatico-premium-puro",
+      "productName": "Aceite aromático premium PURO",
+      "variantId": "68972903",
+      "variantName": "30ml / DIA 65",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/68e3ab0a244de0e84f93df8cb2121e2f67ca98ed86dbab723f0598c4ebb8169c99432.jpg"
+    },
+    {
+      "productSlug": "aceite-aromatico-premium-puro",
+      "productName": "Aceite aromático premium PURO",
+      "variantId": "68972904",
+      "variantName": "30ml / BERGAMOTA",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/68e3ab0a244de0e84f93df8cb2121e2f67ca98ed86dbab723f0598c4ebb8169c99432.jpg"
+    },
+    {
       "productSlug": "acqua-200-ml-pet-cristal",
       "productName": "Acqua 200 ml PET cristal",
       "variantId": "40874290",
@@ -606,6 +634,223 @@
       "variantId": "12853510",
       "variantName": "Presentación única",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/946c873b5835982e0a624b0b32a8149aad7d831b672f69d8d50ed1b18e98aaa199432.jpeg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67501369",
+      "variantName": "Flip Top negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67501370",
+      "variantName": "Crema blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67501371",
+      "variantName": "Gatillo mini negro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67501372",
+      "variantName": "Tapa ciega negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67501373",
+      "variantName": "Spray negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67501374",
+      "variantName": "Spray blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67501375",
+      "variantName": "Flip Top natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67501376",
+      "variantName": "Crema negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67501377",
+      "variantName": "Tapa ciega blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67501378",
+      "variantName": "Tapa ciega natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67501379",
+      "variantName": "Crema Oro pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67501380",
+      "variantName": "Crema Plata pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67501381",
+      "variantName": "Spray Oro pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67501382",
+      "variantName": "Spray Plata pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67501383",
+      "variantName": "Disk Top negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67501384",
+      "variantName": "Gatillo mini natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67501385",
+      "variantName": "Spray natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67501386",
+      "variantName": "Tapa ciega aluminio",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67501387",
+      "variantName": "Gatillo mini blanco",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67502633",
+      "variantName": "Crema natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67502634",
+      "variantName": "Flip Top blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-cc-soap-pet-ambar",
+      "productName": "Apollo 250 cc Soap PET Ambar",
+      "variantId": "67502635",
+      "variantName": "Disk Top natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7b6672ca997d6035a40ca02ed3d129ae831a64a008a23cb993f3df52e44ee80999432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-ml-soap-pet-ambar-con-tapa-difusora",
+      "productName": "Apollo 250 ml Soap PET Ambar con tapa difusora",
+      "variantId": "67540948",
+      "variantName": "Difusora aluminio plata",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/55dc98409462d74b9d9bd66009b5c6ec2bda0a3590bf583bb44656b6c8d32cea99432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-ml-soap-pet-ambar-con-tapa-difusora",
+      "productName": "Apollo 250 ml Soap PET Ambar con tapa difusora",
+      "variantId": "67540949",
+      "variantName": "Difusora plastica gris",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/55dc98409462d74b9d9bd66009b5c6ec2bda0a3590bf583bb44656b6c8d32cea99432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-ml-soap-pet-ambar-con-tapa-difusora",
+      "productName": "Apollo 250 ml Soap PET Ambar con tapa difusora",
+      "variantId": "67540950",
+      "variantName": "Difusora plastica negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/55dc98409462d74b9d9bd66009b5c6ec2bda0a3590bf583bb44656b6c8d32cea99432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-ml-soap-pet-ambar-con-tapa-difusora",
+      "productName": "Apollo 250 ml Soap PET Ambar con tapa difusora",
+      "variantId": "67540951",
+      "variantName": "Difusora plastica marfil",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/55dc98409462d74b9d9bd66009b5c6ec2bda0a3590bf583bb44656b6c8d32cea99432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-ml-soap-pet-ambar-con-tapa-difusora",
+      "productName": "Apollo 250 ml Soap PET Ambar con tapa difusora",
+      "variantId": "67540952",
+      "variantName": "Difusora premium oro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/55dc98409462d74b9d9bd66009b5c6ec2bda0a3590bf583bb44656b6c8d32cea99432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-ml-soap-pet-ambar-con-tapa-difusora",
+      "productName": "Apollo 250 ml Soap PET Ambar con tapa difusora",
+      "variantId": "67540953",
+      "variantName": "Difusora premium plata",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/55dc98409462d74b9d9bd66009b5c6ec2bda0a3590bf583bb44656b6c8d32cea99432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-ml-soap-pet-ambar-con-tapa-difusora",
+      "productName": "Apollo 250 ml Soap PET Ambar con tapa difusora",
+      "variantId": "67540954",
+      "variantName": "Difusora plastica bronce",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/55dc98409462d74b9d9bd66009b5c6ec2bda0a3590bf583bb44656b6c8d32cea99432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-ml-soap-pet-ambar-con-tapa-difusora",
+      "productName": "Apollo 250 ml Soap PET Ambar con tapa difusora",
+      "variantId": "67540955",
+      "variantName": "Difusora aluminio oro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/55dc98409462d74b9d9bd66009b5c6ec2bda0a3590bf583bb44656b6c8d32cea99432.jpg"
+    },
+    {
+      "productSlug": "apollo-250-ml-soap-pet-ambar-con-tapa-difusora",
+      "productName": "Apollo 250 ml Soap PET Ambar con tapa difusora",
+      "variantId": "67540956",
+      "variantName": "Madera cónica",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/55dc98409462d74b9d9bd66009b5c6ec2bda0a3590bf583bb44656b6c8d32cea99432.jpg"
     },
     {
       "productSlug": "bandeja-chica-yeso",
@@ -1784,11 +2029,53 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/254edde0357cfa9e7d6f6ab713fd55541f23100197511b0e60f9c8e4ea1596b199432.jpeg"
     },
     {
+      "productSlug": "botella-agropecuario-500-ml-vidrio-ambar",
+      "productName": "Botella Agropecuario 500 ml Vidrio Ambar",
+      "variantId": "67460344",
+      "variantName": "Botella sola",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7266b86c6ed19b9bfa95eeceaca35761504e3000a823f61158079b8eeef3420f99432.jpg"
+    },
+    {
+      "productSlug": "botella-agropecuario-500-ml-vidrio-ambar",
+      "productName": "Botella Agropecuario 500 ml Vidrio Ambar",
+      "variantId": "67460345",
+      "variantName": "Tapon sintético",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7266b86c6ed19b9bfa95eeceaca35761504e3000a823f61158079b8eeef3420f99432.jpg"
+    },
+    {
+      "productSlug": "botella-agropecuario-500-ml-vidrio-ambar",
+      "productName": "Botella Agropecuario 500 ml Vidrio Ambar",
+      "variantId": "67460346",
+      "variantName": "Corcho",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7266b86c6ed19b9bfa95eeceaca35761504e3000a823f61158079b8eeef3420f99432.jpg"
+    },
+    {
       "productSlug": "botella-agropecuario-500-ml-vidrio-ambar-con-tapon",
       "productName": "Botella Agropecuario 500 ml Vidrio Ambar con Tapón",
       "variantId": "30259832",
       "variantName": "Presentación única",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7266b86c6ed19b9bfa95eeceaca35761504e3000a823f61158079b8eeef3420f99432.jpg"
+    },
+    {
+      "productSlug": "botella-agropecuario-500-ml-vidrio-cristal",
+      "productName": "Botella Agropecuario 500 ml Vidrio Cristal",
+      "variantId": "67460219",
+      "variantName": "Botella sola",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/1818e702e878c81e9fd88c626a3e539ac8cb309f74cfd8763dea5c6b3a0c511699432.jpg"
+    },
+    {
+      "productSlug": "botella-agropecuario-500-ml-vidrio-cristal",
+      "productName": "Botella Agropecuario 500 ml Vidrio Cristal",
+      "variantId": "67460220",
+      "variantName": "Tapon sintético",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/1818e702e878c81e9fd88c626a3e539ac8cb309f74cfd8763dea5c6b3a0c511699432.jpg"
+    },
+    {
+      "productSlug": "botella-agropecuario-500-ml-vidrio-cristal",
+      "productName": "Botella Agropecuario 500 ml Vidrio Cristal",
+      "variantId": "67460221",
+      "variantName": "Corcho",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/1818e702e878c81e9fd88c626a3e539ac8cb309f74cfd8763dea5c6b3a0c511699432.jpg"
     },
     {
       "productSlug": "botella-agropecuario-500-ml-vidrio-cristal-con-tapon",
@@ -1933,44 +2220,37 @@
     {
       "productSlug": "botella-leve-pet-30-ml-cristal",
       "productName": "Botella Leve PET 30 ml cristal",
-      "variantId": "61916338",
-      "variantName": "Sin tapa",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/d44d7767e000ab127bd710b7ed7c3d6c58fc4fbed5a1bc86bb7e67d6cdca4c8499432.jpg"
-    },
-    {
-      "productSlug": "botella-leve-pet-30-ml-cristal",
-      "productName": "Botella Leve PET 30 ml cristal",
       "variantId": "61916339",
-      "variantName": "Blanca",
+      "variantName": "Tapa blanca",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/d44d7767e000ab127bd710b7ed7c3d6c58fc4fbed5a1bc86bb7e67d6cdca4c8499432.jpg"
     },
     {
       "productSlug": "botella-leve-pet-30-ml-cristal",
       "productName": "Botella Leve PET 30 ml cristal",
       "variantId": "61916340",
-      "variantName": "Rojo",
+      "variantName": "Tapa roja",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/d44d7767e000ab127bd710b7ed7c3d6c58fc4fbed5a1bc86bb7e67d6cdca4c8499432.jpg"
     },
     {
       "productSlug": "botella-leve-pet-30-ml-cristal",
       "productName": "Botella Leve PET 30 ml cristal",
       "variantId": "61916341",
-      "variantName": "Azul",
+      "variantName": "Tapa azul",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/d44d7767e000ab127bd710b7ed7c3d6c58fc4fbed5a1bc86bb7e67d6cdca4c8499432.jpg"
     },
     {
       "productSlug": "botella-leve-pet-30-ml-cristal",
       "productName": "Botella Leve PET 30 ml cristal",
       "variantId": "61916569",
-      "variantName": "Negra",
+      "variantName": "Tapa negra",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/d44d7767e000ab127bd710b7ed7c3d6c58fc4fbed5a1bc86bb7e67d6cdca4c8499432.jpg"
     },
     {
-      "productSlug": "botella-leve-pet-50-ml-cristal",
-      "productName": "Botella Leve PET 50 ml cristal",
-      "variantId": "62431790",
-      "variantName": "Sin tapa",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3c80486df5c946c311d847bc20d6551fc3c4b25e862d3744284f294e894b5c7f99432.jpg"
+      "productSlug": "botella-leve-pet-30-ml-cristal",
+      "productName": "Botella Leve PET 30 ml cristal",
+      "variantId": "68234344",
+      "variantName": "Tapa aluminio",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/d44d7767e000ab127bd710b7ed7c3d6c58fc4fbed5a1bc86bb7e67d6cdca4c8499432.jpg"
     },
     {
       "productSlug": "botella-leve-pet-50-ml-cristal",
@@ -3247,6 +3527,139 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a3dd61ecee16e2c32988c5aacc320710f623ff04d5c2f0a3f0d349525168cf6d99432.jpeg"
     },
     {
+      "productSlug": "cuadrado-250-cc-cristal",
+      "productName": "Cuadrado 250 cc Cristal",
+      "variantId": "67756760",
+      "variantName": "Flip Top negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e7b7644a7ccd0c08567edec56b1090d44841d8a33a960d536ed34ab9b76475d499432.jpg"
+    },
+    {
+      "productSlug": "cuadrado-250-cc-cristal",
+      "productName": "Cuadrado 250 cc Cristal",
+      "variantId": "67756761",
+      "variantName": "Gatillo mini negro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e7b7644a7ccd0c08567edec56b1090d44841d8a33a960d536ed34ab9b76475d499432.jpg"
+    },
+    {
+      "productSlug": "cuadrado-250-cc-cristal",
+      "productName": "Cuadrado 250 cc Cristal",
+      "variantId": "67756762",
+      "variantName": "Spray natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e7b7644a7ccd0c08567edec56b1090d44841d8a33a960d536ed34ab9b76475d499432.jpg"
+    },
+    {
+      "productSlug": "cuadrado-250-cc-cristal",
+      "productName": "Cuadrado 250 cc Cristal",
+      "variantId": "67756763",
+      "variantName": "Tapa ciega negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e7b7644a7ccd0c08567edec56b1090d44841d8a33a960d536ed34ab9b76475d499432.jpg"
+    },
+    {
+      "productSlug": "cuadrado-250-cc-cristal",
+      "productName": "Cuadrado 250 cc Cristal",
+      "variantId": "67756764",
+      "variantName": "Crema negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e7b7644a7ccd0c08567edec56b1090d44841d8a33a960d536ed34ab9b76475d499432.jpg"
+    },
+    {
+      "productSlug": "cuadrado-250-cc-cristal",
+      "productName": "Cuadrado 250 cc Cristal",
+      "variantId": "67756765",
+      "variantName": "Flip Top natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e7b7644a7ccd0c08567edec56b1090d44841d8a33a960d536ed34ab9b76475d499432.jpg"
+    },
+    {
+      "productSlug": "cuadrado-250-cc-cristal",
+      "productName": "Cuadrado 250 cc Cristal",
+      "variantId": "67756766",
+      "variantName": "Spray blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e7b7644a7ccd0c08567edec56b1090d44841d8a33a960d536ed34ab9b76475d499432.jpg"
+    },
+    {
+      "productSlug": "cuadrado-250-cc-cristal",
+      "productName": "Cuadrado 250 cc Cristal",
+      "variantId": "67756767",
+      "variantName": "Spray negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e7b7644a7ccd0c08567edec56b1090d44841d8a33a960d536ed34ab9b76475d499432.jpg"
+    },
+    {
+      "productSlug": "cuadrado-250-cc-cristal",
+      "productName": "Cuadrado 250 cc Cristal",
+      "variantId": "67756768",
+      "variantName": "Tapa ciega blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e7b7644a7ccd0c08567edec56b1090d44841d8a33a960d536ed34ab9b76475d499432.jpg"
+    },
+    {
+      "productSlug": "cuadrado-250-cc-cristal",
+      "productName": "Cuadrado 250 cc Cristal",
+      "variantId": "67756769",
+      "variantName": "Tapa ciega natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e7b7644a7ccd0c08567edec56b1090d44841d8a33a960d536ed34ab9b76475d499432.jpg"
+    },
+    {
+      "productSlug": "cuadrado-250-cc-cristal",
+      "productName": "Cuadrado 250 cc Cristal",
+      "variantId": "67756770",
+      "variantName": "Crema Oro pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e7b7644a7ccd0c08567edec56b1090d44841d8a33a960d536ed34ab9b76475d499432.jpg"
+    },
+    {
+      "productSlug": "cuadrado-250-cc-cristal",
+      "productName": "Cuadrado 250 cc Cristal",
+      "variantId": "67756771",
+      "variantName": "Crema Plata pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e7b7644a7ccd0c08567edec56b1090d44841d8a33a960d536ed34ab9b76475d499432.jpg"
+    },
+    {
+      "productSlug": "cuadrado-250-cc-cristal",
+      "productName": "Cuadrado 250 cc Cristal",
+      "variantId": "67756772",
+      "variantName": "Spray Oro pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e7b7644a7ccd0c08567edec56b1090d44841d8a33a960d536ed34ab9b76475d499432.jpg"
+    },
+    {
+      "productSlug": "cuadrado-250-cc-cristal",
+      "productName": "Cuadrado 250 cc Cristal",
+      "variantId": "67756773",
+      "variantName": "Spray Plata pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e7b7644a7ccd0c08567edec56b1090d44841d8a33a960d536ed34ab9b76475d499432.jpg"
+    },
+    {
+      "productSlug": "cuadrado-250-cc-cristal",
+      "productName": "Cuadrado 250 cc Cristal",
+      "variantId": "67756774",
+      "variantName": "Gatillo mini natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e7b7644a7ccd0c08567edec56b1090d44841d8a33a960d536ed34ab9b76475d499432.jpg"
+    },
+    {
+      "productSlug": "cuadrado-250-cc-cristal",
+      "productName": "Cuadrado 250 cc Cristal",
+      "variantId": "67756775",
+      "variantName": "Crema blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e7b7644a7ccd0c08567edec56b1090d44841d8a33a960d536ed34ab9b76475d499432.jpg"
+    },
+    {
+      "productSlug": "cuadrado-250-cc-cristal",
+      "productName": "Cuadrado 250 cc Cristal",
+      "variantId": "67756776",
+      "variantName": "Tapa ciega aluminio",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e7b7644a7ccd0c08567edec56b1090d44841d8a33a960d536ed34ab9b76475d499432.jpg"
+    },
+    {
+      "productSlug": "cuadrado-250-cc-cristal",
+      "productName": "Cuadrado 250 cc Cristal",
+      "variantId": "67756777",
+      "variantName": "Disk top negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e7b7644a7ccd0c08567edec56b1090d44841d8a33a960d536ed34ab9b76475d499432.jpg"
+    },
+    {
+      "productSlug": "cuadrado-250-cc-cristal",
+      "productName": "Cuadrado 250 cc Cristal",
+      "variantId": "67756778",
+      "variantName": "Disk top natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e7b7644a7ccd0c08567edec56b1090d44841d8a33a960d536ed34ab9b76475d499432.jpg"
+    },
+    {
       "productSlug": "difusor-aromatico-125cc-con-fragancia",
       "productName": "Difusor aromatico 125cc con fragancia",
       "variantId": "13745015",
@@ -4276,6 +4689,48 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/09ba4dc81bbaedc36ee9cf27f47858affc210137ec144f66a99d4f63ba9cd45899432.jpg"
     },
     {
+      "productSlug": "esencias-para-difusor",
+      "productName": "Esencias para difusor",
+      "variantId": "o64594744",
+      "variantName": "Vainilla Coco / 250cc",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/09ba4dc81bbaedc36ee9cf27f47858affc210137ec144f66a99d4f63ba9cd45899432.jpg"
+    },
+    {
+      "productSlug": "esencias-para-difusor",
+      "productName": "Esencias para difusor",
+      "variantId": "o64594745",
+      "variantName": "Vainilla Coco / 500cc",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/09ba4dc81bbaedc36ee9cf27f47858affc210137ec144f66a99d4f63ba9cd45899432.jpg"
+    },
+    {
+      "productSlug": "esencias-para-difusor",
+      "productName": "Esencias para difusor",
+      "variantId": "66911785",
+      "variantName": "Conkista / 250cc",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/09ba4dc81bbaedc36ee9cf27f47858affc210137ec144f66a99d4f63ba9cd45899432.jpg"
+    },
+    {
+      "productSlug": "esencias-para-difusor",
+      "productName": "Esencias para difusor",
+      "variantId": "66911786",
+      "variantName": "Conkista / 500cc",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/09ba4dc81bbaedc36ee9cf27f47858affc210137ec144f66a99d4f63ba9cd45899432.jpg"
+    },
+    {
+      "productSlug": "esencias-para-difusor",
+      "productName": "Esencias para difusor",
+      "variantId": "68936542",
+      "variantName": "Bergamota / 250cc",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/09ba4dc81bbaedc36ee9cf27f47858affc210137ec144f66a99d4f63ba9cd45899432.jpg"
+    },
+    {
+      "productSlug": "esencias-para-difusor",
+      "productName": "Esencias para difusor",
+      "variantId": "68936543",
+      "variantName": "Bergamota / 500cc",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/09ba4dc81bbaedc36ee9cf27f47858affc210137ec144f66a99d4f63ba9cd45899432.jpg"
+    },
+    {
       "productSlug": "esencias-para-humificador-por-250-cc",
       "productName": "Esencias para humificador por 250 cc",
       "variantId": "47633926",
@@ -4365,6 +4820,27 @@
       "variantId": "18127447",
       "variantName": "Tapa amarilla",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/ccd97c9d80fefb5e56d65032ac6c68cd8689d24898bd640f653373df006badac99432.jpeg"
+    },
+    {
+      "productSlug": "florencia-70-ml-con-tapa-difusora",
+      "productName": "Florencia 70 ml con tapa difusora",
+      "variantId": "68687860",
+      "variantName": "Difusora negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/c23e57f9501573f566981455563f2a71877aa66e08175adbd2aaa0f622d9929799432.jpg"
+    },
+    {
+      "productSlug": "florencia-70-ml-con-tapa-difusora",
+      "productName": "Florencia 70 ml con tapa difusora",
+      "variantId": "68687861",
+      "variantName": "Difusora roja",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/c23e57f9501573f566981455563f2a71877aa66e08175adbd2aaa0f622d9929799432.jpg"
+    },
+    {
+      "productSlug": "florencia-70-ml-con-tapa-difusora",
+      "productName": "Florencia 70 ml con tapa difusora",
+      "variantId": "68687862",
+      "variantName": "Difusora verde",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/c23e57f9501573f566981455563f2a71877aa66e08175adbd2aaa0f622d9929799432.jpg"
     },
     {
       "productSlug": "florencia-queen-125-cc-cristal-con-tapa-difusora",
@@ -4591,6 +5067,111 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/fc1a5485ef44da2182a8f7534c780bc6b663e8463b05ee5ceae6c492fdbc06ec99432.jpg"
     },
     {
+      "productSlug": "florencia-queen-70-cc-cristal",
+      "productName": "Florencia Queen 70 cc Cristal",
+      "variantId": "67112929",
+      "variantName": "Spray blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/263919d055cf26d58ac964e51843215598e31fa3f17ee10a625f855ab80115a899432.jpg"
+    },
+    {
+      "productSlug": "florencia-queen-70-cc-cristal",
+      "productName": "Florencia Queen 70 cc Cristal",
+      "variantId": "67112930",
+      "variantName": "Spray brillo oro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/263919d055cf26d58ac964e51843215598e31fa3f17ee10a625f855ab80115a899432.jpg"
+    },
+    {
+      "productSlug": "florencia-queen-70-cc-cristal",
+      "productName": "Florencia Queen 70 cc Cristal",
+      "variantId": "67112931",
+      "variantName": "Spray brillo plata",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/263919d055cf26d58ac964e51843215598e31fa3f17ee10a625f855ab80115a899432.jpg"
+    },
+    {
+      "productSlug": "florencia-queen-70-cc-cristal",
+      "productName": "Florencia Queen 70 cc Cristal",
+      "variantId": "67112932",
+      "variantName": "Tapa ciega blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/263919d055cf26d58ac964e51843215598e31fa3f17ee10a625f855ab80115a899432.jpg"
+    },
+    {
+      "productSlug": "florencia-queen-70-cc-cristal",
+      "productName": "Florencia Queen 70 cc Cristal",
+      "variantId": "67112933",
+      "variantName": "Flip Top blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/263919d055cf26d58ac964e51843215598e31fa3f17ee10a625f855ab80115a899432.jpg"
+    },
+    {
+      "productSlug": "florencia-queen-70-cc-cristal",
+      "productName": "Florencia Queen 70 cc Cristal",
+      "variantId": "67112934",
+      "variantName": "Spray negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/263919d055cf26d58ac964e51843215598e31fa3f17ee10a625f855ab80115a899432.jpg"
+    },
+    {
+      "productSlug": "florencia-queen-70-cc-cristal",
+      "productName": "Florencia Queen 70 cc Cristal",
+      "variantId": "67112935",
+      "variantName": "Flip Top negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/263919d055cf26d58ac964e51843215598e31fa3f17ee10a625f855ab80115a899432.jpg"
+    },
+    {
+      "productSlug": "florencia-queen-70-cc-cristal",
+      "productName": "Florencia Queen 70 cc Cristal",
+      "variantId": "67112936",
+      "variantName": "Spray natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/263919d055cf26d58ac964e51843215598e31fa3f17ee10a625f855ab80115a899432.jpg"
+    },
+    {
+      "productSlug": "florencia-queen-70-cc-cristal",
+      "productName": "Florencia Queen 70 cc Cristal",
+      "variantId": "67112937",
+      "variantName": "Gota Gota Blanca lisa",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/263919d055cf26d58ac964e51843215598e31fa3f17ee10a625f855ab80115a899432.jpg"
+    },
+    {
+      "productSlug": "florencia-queen-70-cc-cristal",
+      "productName": "Florencia Queen 70 cc Cristal",
+      "variantId": "67112938",
+      "variantName": "Gota Gota Negra lisa",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/263919d055cf26d58ac964e51843215598e31fa3f17ee10a625f855ab80115a899432.jpg"
+    },
+    {
+      "productSlug": "florencia-queen-70-cc-cristal",
+      "productName": "Florencia Queen 70 cc Cristal",
+      "variantId": "67112939",
+      "variantName": "Gota gota oro brillo",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/263919d055cf26d58ac964e51843215598e31fa3f17ee10a625f855ab80115a899432.jpg"
+    },
+    {
+      "productSlug": "florencia-queen-70-cc-cristal",
+      "productName": "Florencia Queen 70 cc Cristal",
+      "variantId": "67112940",
+      "variantName": "Gota gota plata brillo",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/263919d055cf26d58ac964e51843215598e31fa3f17ee10a625f855ab80115a899432.jpg"
+    },
+    {
+      "productSlug": "florencia-queen-70-cc-cristal",
+      "productName": "Florencia Queen 70 cc Cristal",
+      "variantId": "67112941",
+      "variantName": "Flip top natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/263919d055cf26d58ac964e51843215598e31fa3f17ee10a625f855ab80115a899432.jpg"
+    },
+    {
+      "productSlug": "florencia-queen-70-cc-cristal",
+      "productName": "Florencia Queen 70 cc Cristal",
+      "variantId": "67112942",
+      "variantName": "Tapa ciega negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/263919d055cf26d58ac964e51843215598e31fa3f17ee10a625f855ab80115a899432.jpg"
+    },
+    {
+      "productSlug": "florencia-queen-70-cc-cristal",
+      "productName": "Florencia Queen 70 cc Cristal",
+      "variantId": "67112943",
+      "variantName": "Tapa ciega natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/263919d055cf26d58ac964e51843215598e31fa3f17ee10a625f855ab80115a899432.jpg"
+    },
+    {
       "productSlug": "formador-de-espuma-foamer-60-cc-blanco",
       "productName": "Formador de espuma - FOAMER 60 cc Blanco",
       "variantId": "36744942",
@@ -4599,80 +5180,164 @@
     },
     {
       "productSlug": "frasco-apollo-125-ml-ambar",
-      "productName": "Frasco Apollo 125 ml ambar",
+      "productName": "Frasco Apollo 125 ml vidrio ambar",
       "variantId": "54205156",
       "variantName": "Frasco Solo",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7afbef88c3635f338117b5534cf0ea4b6135ddab6610134e4fadcfa28bc53e2999432.jpg"
     },
     {
       "productSlug": "frasco-apollo-125-ml-cristal",
-      "productName": "Frasco Apollo 125 ml cristal",
+      "productName": "Frasco Apollo 125 ml vidrio cristal",
       "variantId": "62837410",
       "variantName": "Frasco Solo",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e1f142215671d341ea0aff248c36404ca7abd43b769b91a7a20d1e477c631bfc99432.jpg"
     },
     {
       "productSlug": "frasco-apollo-125-ml-cristal",
-      "productName": "Frasco Apollo 125 ml cristal",
+      "productName": "Frasco Apollo 125 ml vidrio cristal",
       "variantId": "62837411",
       "variantName": "Crema negra",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e1f142215671d341ea0aff248c36404ca7abd43b769b91a7a20d1e477c631bfc99432.jpg"
     },
     {
       "productSlug": "frasco-apollo-125-ml-cristal",
-      "productName": "Frasco Apollo 125 ml cristal",
+      "productName": "Frasco Apollo 125 ml vidrio cristal",
       "variantId": "62837412",
       "variantName": "Crema natural",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e1f142215671d341ea0aff248c36404ca7abd43b769b91a7a20d1e477c631bfc99432.jpg"
     },
     {
       "productSlug": "frasco-apollo-125-ml-cristal",
-      "productName": "Frasco Apollo 125 ml cristal",
+      "productName": "Frasco Apollo 125 ml vidrio cristal",
       "variantId": "62837413",
       "variantName": "Spray negro",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e1f142215671d341ea0aff248c36404ca7abd43b769b91a7a20d1e477c631bfc99432.jpg"
     },
     {
       "productSlug": "frasco-apollo-125-ml-cristal",
-      "productName": "Frasco Apollo 125 ml cristal",
+      "productName": "Frasco Apollo 125 ml vidrio cristal",
       "variantId": "62837414",
       "variantName": "Spray natural",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e1f142215671d341ea0aff248c36404ca7abd43b769b91a7a20d1e477c631bfc99432.jpg"
     },
     {
       "productSlug": "frasco-apollo-125-ml-satinado",
-      "productName": "Frasco Apollo 125 ml Satinado",
+      "productName": "Frasco Apollo 125 ml vidrio Satinado",
       "variantId": "54205371",
       "variantName": "Frasco Solo",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/ec5c9c01efeb8d6f98071c8e948bc5c5783eba4f42ffa3af2a44e05bb68aa15199432.jpg"
     },
     {
       "productSlug": "frasco-apollo-125-ml-satinado",
-      "productName": "Frasco Apollo 125 ml Satinado",
+      "productName": "Frasco Apollo 125 ml vidrio Satinado",
       "variantId": "54205372",
       "variantName": "Crema negra",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/ec5c9c01efeb8d6f98071c8e948bc5c5783eba4f42ffa3af2a44e05bb68aa15199432.jpg"
     },
     {
       "productSlug": "frasco-apollo-125-ml-satinado",
-      "productName": "Frasco Apollo 125 ml Satinado",
+      "productName": "Frasco Apollo 125 ml vidrio Satinado",
       "variantId": "54205373",
       "variantName": "Crema natural",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/ec5c9c01efeb8d6f98071c8e948bc5c5783eba4f42ffa3af2a44e05bb68aa15199432.jpg"
     },
     {
       "productSlug": "frasco-apollo-125-ml-satinado",
-      "productName": "Frasco Apollo 125 ml Satinado",
+      "productName": "Frasco Apollo 125 ml vidrio Satinado",
       "variantId": "54205374",
       "variantName": "Spray negro",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/ec5c9c01efeb8d6f98071c8e948bc5c5783eba4f42ffa3af2a44e05bb68aa15199432.jpg"
     },
     {
       "productSlug": "frasco-apollo-125-ml-satinado",
-      "productName": "Frasco Apollo 125 ml Satinado",
+      "productName": "Frasco Apollo 125 ml vidrio Satinado",
       "variantId": "54205375",
       "variantName": "Spray natural",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/ec5c9c01efeb8d6f98071c8e948bc5c5783eba4f42ffa3af2a44e05bb68aa15199432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-200-ml-vidrio-ambar",
+      "productName": "Frasco Apollo 200 ml vidrio ambar",
+      "variantId": "67851119",
+      "variantName": "Frasco Solo",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/860f3e312871c801cadd5db4136a0b0e701b7611f9751fd6fa750b5e4b28722b99432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-200-ml-vidrio-ambar",
+      "productName": "Frasco Apollo 200 ml vidrio ambar",
+      "variantId": "67851120",
+      "variantName": "Crema negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/860f3e312871c801cadd5db4136a0b0e701b7611f9751fd6fa750b5e4b28722b99432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-200-ml-vidrio-ambar",
+      "productName": "Frasco Apollo 200 ml vidrio ambar",
+      "variantId": "67851121",
+      "variantName": "Crema natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/860f3e312871c801cadd5db4136a0b0e701b7611f9751fd6fa750b5e4b28722b99432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-200-ml-vidrio-ambar",
+      "productName": "Frasco Apollo 200 ml vidrio ambar",
+      "variantId": "67851122",
+      "variantName": "Spray negro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/860f3e312871c801cadd5db4136a0b0e701b7611f9751fd6fa750b5e4b28722b99432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-200-ml-vidrio-ambar",
+      "productName": "Frasco Apollo 200 ml vidrio ambar",
+      "variantId": "67851123",
+      "variantName": "Spray natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/860f3e312871c801cadd5db4136a0b0e701b7611f9751fd6fa750b5e4b28722b99432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-200-ml-vidrio-ambar",
+      "productName": "Frasco Apollo 200 ml vidrio ambar",
+      "variantId": "67851325",
+      "variantName": "Gatillo mini negro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/860f3e312871c801cadd5db4136a0b0e701b7611f9751fd6fa750b5e4b28722b99432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-200-ml-vidrio-satinado",
+      "productName": "Frasco Apollo 200 ml vidrio Satinado",
+      "variantId": "67910070",
+      "variantName": "Frasco Solo",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3c79d7e143f527a6f4972c98ea7169182d9ab17d091571abe9834df24310232899432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-200-ml-vidrio-satinado",
+      "productName": "Frasco Apollo 200 ml vidrio Satinado",
+      "variantId": "67910071",
+      "variantName": "Crema negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3c79d7e143f527a6f4972c98ea7169182d9ab17d091571abe9834df24310232899432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-200-ml-vidrio-satinado",
+      "productName": "Frasco Apollo 200 ml vidrio Satinado",
+      "variantId": "67910072",
+      "variantName": "Crema natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3c79d7e143f527a6f4972c98ea7169182d9ab17d091571abe9834df24310232899432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-200-ml-vidrio-satinado",
+      "productName": "Frasco Apollo 200 ml vidrio Satinado",
+      "variantId": "67910073",
+      "variantName": "Spray negro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3c79d7e143f527a6f4972c98ea7169182d9ab17d091571abe9834df24310232899432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-200-ml-vidrio-satinado",
+      "productName": "Frasco Apollo 200 ml vidrio Satinado",
+      "variantId": "67910074",
+      "variantName": "Spray natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3c79d7e143f527a6f4972c98ea7169182d9ab17d091571abe9834df24310232899432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-200-ml-vidrio-satinado",
+      "productName": "Frasco Apollo 200 ml vidrio Satinado",
+      "variantId": "67910075",
+      "variantName": "Gatillo mini negro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3c79d7e143f527a6f4972c98ea7169182d9ab17d091571abe9834df24310232899432.jpg"
     },
     {
       "productSlug": "frasco-apollo-vidrio-125-ml-cristal-con-tapa-difusora",
@@ -4757,6 +5422,104 @@
       "variantId": "58625324",
       "variantName": "Madera cónica",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/b54bd81775eddb64070fc8a25dbb8c860c360fe06fc56715cc530936fe669b2c99432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-vidrio-200-ml-ambar-con-tapa-difusora",
+      "productName": "Frasco Apollo Vidrio 200 ml Ambar Con tapa difusora",
+      "variantId": "68166549",
+      "variantName": "Aluminio oro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/1ae0c7af184fdafa5c127999a5747603fb17eef9d8ecd9087b49dcc4f744f2b299432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-vidrio-200-ml-ambar-con-tapa-difusora",
+      "productName": "Frasco Apollo Vidrio 200 ml Ambar Con tapa difusora",
+      "variantId": "68166550",
+      "variantName": "Aluminio plata",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/1ae0c7af184fdafa5c127999a5747603fb17eef9d8ecd9087b49dcc4f744f2b299432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-vidrio-200-ml-ambar-con-tapa-difusora",
+      "productName": "Frasco Apollo Vidrio 200 ml Ambar Con tapa difusora",
+      "variantId": "68166551",
+      "variantName": "Brillo negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/1ae0c7af184fdafa5c127999a5747603fb17eef9d8ecd9087b49dcc4f744f2b299432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-vidrio-200-ml-ambar-con-tapa-difusora",
+      "productName": "Frasco Apollo Vidrio 200 ml Ambar Con tapa difusora",
+      "variantId": "68166552",
+      "variantName": "Brillo plata",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/1ae0c7af184fdafa5c127999a5747603fb17eef9d8ecd9087b49dcc4f744f2b299432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-vidrio-200-ml-ambar-con-tapa-difusora",
+      "productName": "Frasco Apollo Vidrio 200 ml Ambar Con tapa difusora",
+      "variantId": "68166553",
+      "variantName": "Brillo oro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/1ae0c7af184fdafa5c127999a5747603fb17eef9d8ecd9087b49dcc4f744f2b299432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-vidrio-200-ml-ambar-con-tapa-difusora",
+      "productName": "Frasco Apollo Vidrio 200 ml Ambar Con tapa difusora",
+      "variantId": "68166554",
+      "variantName": "Capuchon madera cónica",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/1ae0c7af184fdafa5c127999a5747603fb17eef9d8ecd9087b49dcc4f744f2b299432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-vidrio-200-ml-ambar-con-tapa-difusora",
+      "productName": "Frasco Apollo Vidrio 200 ml Ambar Con tapa difusora",
+      "variantId": "68166739",
+      "variantName": "Capuchon madera alta",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/1ae0c7af184fdafa5c127999a5747603fb17eef9d8ecd9087b49dcc4f744f2b299432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-vidrio-200-ml-satinado-con-tapa-difusora",
+      "productName": "Frasco Apollo Vidrio 200 ml Satinado Con tapa difusora",
+      "variantId": "68167261",
+      "variantName": "Aluminio oro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a931ba5a0e50fc7d7d0ceb0ddd530433bcfe9872328c4f5ba288c58b587cb81e99432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-vidrio-200-ml-satinado-con-tapa-difusora",
+      "productName": "Frasco Apollo Vidrio 200 ml Satinado Con tapa difusora",
+      "variantId": "68167262",
+      "variantName": "Aluminio plata",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a931ba5a0e50fc7d7d0ceb0ddd530433bcfe9872328c4f5ba288c58b587cb81e99432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-vidrio-200-ml-satinado-con-tapa-difusora",
+      "productName": "Frasco Apollo Vidrio 200 ml Satinado Con tapa difusora",
+      "variantId": "68167263",
+      "variantName": "Brillo negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a931ba5a0e50fc7d7d0ceb0ddd530433bcfe9872328c4f5ba288c58b587cb81e99432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-vidrio-200-ml-satinado-con-tapa-difusora",
+      "productName": "Frasco Apollo Vidrio 200 ml Satinado Con tapa difusora",
+      "variantId": "68167264",
+      "variantName": "Brillo plata",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a931ba5a0e50fc7d7d0ceb0ddd530433bcfe9872328c4f5ba288c58b587cb81e99432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-vidrio-200-ml-satinado-con-tapa-difusora",
+      "productName": "Frasco Apollo Vidrio 200 ml Satinado Con tapa difusora",
+      "variantId": "68167265",
+      "variantName": "Brillo oro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a931ba5a0e50fc7d7d0ceb0ddd530433bcfe9872328c4f5ba288c58b587cb81e99432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-vidrio-200-ml-satinado-con-tapa-difusora",
+      "productName": "Frasco Apollo Vidrio 200 ml Satinado Con tapa difusora",
+      "variantId": "68167266",
+      "variantName": "Capuchon madera cónica",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a931ba5a0e50fc7d7d0ceb0ddd530433bcfe9872328c4f5ba288c58b587cb81e99432.jpg"
+    },
+    {
+      "productSlug": "frasco-apollo-vidrio-200-ml-satinado-con-tapa-difusora",
+      "productName": "Frasco Apollo Vidrio 200 ml Satinado Con tapa difusora",
+      "variantId": "68167267",
+      "variantName": "Capuchon madera alta",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a931ba5a0e50fc7d7d0ceb0ddd530433bcfe9872328c4f5ba288c58b587cb81e99432.jpg"
     },
     {
       "productSlug": "frasco-boticario-vidrio-10cc-20cc-30cc-50cc-con-gota-gota",
@@ -6222,20 +6985,6 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/70b24b652f97aa8c4bee839a344278c50ccc6dce247c460b69a49d25d6880c2199432.jpg"
     },
     {
-      "productSlug": "frasco-vidrio-estrella-660cc",
-      "productName": "Frasco vidrio Estrella 660cc",
-      "variantId": "11741421",
-      "variantName": "Sin tapa",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/566cfcb2df13c9b30b0f8e5ec97a5cc9048f02666e58de152c51afa567d4e19099432.jpeg"
-    },
-    {
-      "productSlug": "frasco-vidrio-estrella-660cc",
-      "productName": "Frasco vidrio Estrella 660cc",
-      "variantId": "11741422",
-      "variantName": "Tapa axial 82 dorada",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/566cfcb2df13c9b30b0f8e5ec97a5cc9048f02666e58de152c51afa567d4e19099432.jpeg"
-    },
-    {
       "productSlug": "frasco-vidrio-gigante-1500cc",
       "productName": "Frasco vidrio Gigante 1500cc",
       "variantId": "11741361",
@@ -6332,20 +7081,6 @@
       "variantId": "20440746",
       "variantName": "Tapa axial 63 negra",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/f89c53d3028c2fde22f0c3110ddfba8acc8f58d1e9da2109d6ca3c2409294b7299432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-hexagonal-360cc",
-      "productName": "Frasco vidrio Hexagonal 360cc",
-      "variantId": "11741476",
-      "variantName": "Sin tapa",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/399027e0736b74cb7c5373a9994bf8356b8858cc0e05068146e1569afe99f3e199432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-hexagonal-360cc",
-      "productName": "Frasco vidrio Hexagonal 360cc",
-      "variantId": "11741477",
-      "variantName": "Tapa axial 70 dorada",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/399027e0736b74cb7c5373a9994bf8356b8858cc0e05068146e1569afe99f3e199432.jpg"
     },
     {
       "productSlug": "frasco-vidrio-jarabe-100cc-ambar",
@@ -8278,6 +9013,139 @@
       "variantId": "39925893",
       "variantName": "Difusora bordo",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/bd35d1b5a46dbef7fe623f403e2117ca49778ce87ca13e9a72e7036e51d2dbd399432.jpg"
+    },
+    {
+      "productSlug": "heaven-50-cc-ambar-pet",
+      "productName": "Heaven 50 cc Ambar PET",
+      "variantId": "67583525",
+      "variantName": "Crema premium blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a471adfc37ac517490da5b4242cc585dcc1c146f7aed18e0a137a3ca89b7da3799432.jpg"
+    },
+    {
+      "productSlug": "heaven-50-cc-ambar-pet",
+      "productName": "Heaven 50 cc Ambar PET",
+      "variantId": "67583526",
+      "variantName": "Spray blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a471adfc37ac517490da5b4242cc585dcc1c146f7aed18e0a137a3ca89b7da3799432.jpg"
+    },
+    {
+      "productSlug": "heaven-50-cc-ambar-pet",
+      "productName": "Heaven 50 cc Ambar PET",
+      "variantId": "67583527",
+      "variantName": "Spray plata brillo",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a471adfc37ac517490da5b4242cc585dcc1c146f7aed18e0a137a3ca89b7da3799432.jpg"
+    },
+    {
+      "productSlug": "heaven-50-cc-ambar-pet",
+      "productName": "Heaven 50 cc Ambar PET",
+      "variantId": "67583528",
+      "variantName": "Spray oro brillo",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a471adfc37ac517490da5b4242cc585dcc1c146f7aed18e0a137a3ca89b7da3799432.jpg"
+    },
+    {
+      "productSlug": "heaven-50-cc-ambar-pet",
+      "productName": "Heaven 50 cc Ambar PET",
+      "variantId": "67583529",
+      "variantName": "Tapa ciega blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a471adfc37ac517490da5b4242cc585dcc1c146f7aed18e0a137a3ca89b7da3799432.jpg"
+    },
+    {
+      "productSlug": "heaven-50-cc-ambar-pet",
+      "productName": "Heaven 50 cc Ambar PET",
+      "variantId": "67583530",
+      "variantName": "Flip Top blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a471adfc37ac517490da5b4242cc585dcc1c146f7aed18e0a137a3ca89b7da3799432.jpg"
+    },
+    {
+      "productSlug": "heaven-50-cc-ambar-pet",
+      "productName": "Heaven 50 cc Ambar PET",
+      "variantId": "67583531",
+      "variantName": "Crema premium negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a471adfc37ac517490da5b4242cc585dcc1c146f7aed18e0a137a3ca89b7da3799432.jpg"
+    },
+    {
+      "productSlug": "heaven-50-cc-ambar-pet",
+      "productName": "Heaven 50 cc Ambar PET",
+      "variantId": "67583532",
+      "variantName": "Spray negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a471adfc37ac517490da5b4242cc585dcc1c146f7aed18e0a137a3ca89b7da3799432.jpg"
+    },
+    {
+      "productSlug": "heaven-50-cc-ambar-pet",
+      "productName": "Heaven 50 cc Ambar PET",
+      "variantId": "67583533",
+      "variantName": "Flip Top negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a471adfc37ac517490da5b4242cc585dcc1c146f7aed18e0a137a3ca89b7da3799432.jpg"
+    },
+    {
+      "productSlug": "heaven-50-cc-ambar-pet",
+      "productName": "Heaven 50 cc Ambar PET",
+      "variantId": "67583534",
+      "variantName": "Gota Gota negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a471adfc37ac517490da5b4242cc585dcc1c146f7aed18e0a137a3ca89b7da3799432.jpg"
+    },
+    {
+      "productSlug": "heaven-50-cc-ambar-pet",
+      "productName": "Heaven 50 cc Ambar PET",
+      "variantId": "67583535",
+      "variantName": "Spray natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a471adfc37ac517490da5b4242cc585dcc1c146f7aed18e0a137a3ca89b7da3799432.jpg"
+    },
+    {
+      "productSlug": "heaven-50-cc-ambar-pet",
+      "productName": "Heaven 50 cc Ambar PET",
+      "variantId": "67583536",
+      "variantName": "Gota Gota Blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a471adfc37ac517490da5b4242cc585dcc1c146f7aed18e0a137a3ca89b7da3799432.jpg"
+    },
+    {
+      "productSlug": "heaven-50-cc-ambar-pet",
+      "productName": "Heaven 50 cc Ambar PET",
+      "variantId": "67583537",
+      "variantName": "Flip top natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a471adfc37ac517490da5b4242cc585dcc1c146f7aed18e0a137a3ca89b7da3799432.jpg"
+    },
+    {
+      "productSlug": "heaven-50-cc-ambar-pet",
+      "productName": "Heaven 50 cc Ambar PET",
+      "variantId": "67583538",
+      "variantName": "Gota gota oro brillo",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a471adfc37ac517490da5b4242cc585dcc1c146f7aed18e0a137a3ca89b7da3799432.jpg"
+    },
+    {
+      "productSlug": "heaven-50-cc-ambar-pet",
+      "productName": "Heaven 50 cc Ambar PET",
+      "variantId": "67583539",
+      "variantName": "Gota gota plata brillo",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a471adfc37ac517490da5b4242cc585dcc1c146f7aed18e0a137a3ca89b7da3799432.jpg"
+    },
+    {
+      "productSlug": "heaven-50-cc-ambar-pet",
+      "productName": "Heaven 50 cc Ambar PET",
+      "variantId": "67583540",
+      "variantName": "Tapa ciega negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a471adfc37ac517490da5b4242cc585dcc1c146f7aed18e0a137a3ca89b7da3799432.jpg"
+    },
+    {
+      "productSlug": "heaven-50-cc-ambar-pet",
+      "productName": "Heaven 50 cc Ambar PET",
+      "variantId": "67583541",
+      "variantName": "Tapa ciega natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a471adfc37ac517490da5b4242cc585dcc1c146f7aed18e0a137a3ca89b7da3799432.jpg"
+    },
+    {
+      "productSlug": "heaven-50-cc-ambar-pet",
+      "productName": "Heaven 50 cc Ambar PET",
+      "variantId": "67583542",
+      "variantName": "Spray premium blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a471adfc37ac517490da5b4242cc585dcc1c146f7aed18e0a137a3ca89b7da3799432.jpg"
+    },
+    {
+      "productSlug": "heaven-50-cc-ambar-pet",
+      "productName": "Heaven 50 cc Ambar PET",
+      "variantId": "67583543",
+      "variantName": "Spray premium negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a471adfc37ac517490da5b4242cc585dcc1c146f7aed18e0a137a3ca89b7da3799432.jpg"
     },
     {
       "productSlug": "heaven-50-cc-cristal-pet",
@@ -10247,55 +11115,6 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/9bd748166c61e99d478be62fb9c64ed60365c8b40974d668defe5b6fd706ec1399432.jpeg"
     },
     {
-      "productSlug": "lyon-125-cc-blanco-con-tapa-difusora",
-      "productName": "Lyon 125 cc blanco con tapa difusora",
-      "variantId": "13714453",
-      "variantName": "Difusora aluminio",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/514bb1289e959957bd0f4c78c56b93432f843f1f892f7d5b90378c1ea814e0c799432.jpeg"
-    },
-    {
-      "productSlug": "lyon-125-cc-blanco-con-tapa-difusora",
-      "productName": "Lyon 125 cc blanco con tapa difusora",
-      "variantId": "13714454",
-      "variantName": "Difusora plastica negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/514bb1289e959957bd0f4c78c56b93432f843f1f892f7d5b90378c1ea814e0c799432.jpeg"
-    },
-    {
-      "productSlug": "lyon-125-cc-blanco-con-tapa-difusora",
-      "productName": "Lyon 125 cc blanco con tapa difusora",
-      "variantId": "13714455",
-      "variantName": "Difusora plastica blanca",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/514bb1289e959957bd0f4c78c56b93432f843f1f892f7d5b90378c1ea814e0c799432.jpeg"
-    },
-    {
-      "productSlug": "lyon-125-cc-blanco-con-tapa-difusora",
-      "productName": "Lyon 125 cc blanco con tapa difusora",
-      "variantId": "21916908",
-      "variantName": "Difusora plastica humo",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/514bb1289e959957bd0f4c78c56b93432f843f1f892f7d5b90378c1ea814e0c799432.jpeg"
-    },
-    {
-      "productSlug": "lyon-125-cc-blanco-con-tapa-difusora",
-      "productName": "Lyon 125 cc blanco con tapa difusora",
-      "variantId": "21916909",
-      "variantName": "Difusora plastica bronce",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/514bb1289e959957bd0f4c78c56b93432f843f1f892f7d5b90378c1ea814e0c799432.jpeg"
-    },
-    {
-      "productSlug": "lyon-125-cc-blanco-con-tapa-difusora",
-      "productName": "Lyon 125 cc blanco con tapa difusora",
-      "variantId": "21916910",
-      "variantName": "Difusora premium plata",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/514bb1289e959957bd0f4c78c56b93432f843f1f892f7d5b90378c1ea814e0c799432.jpeg"
-    },
-    {
-      "productSlug": "lyon-125-cc-blanco-con-tapa-difusora",
-      "productName": "Lyon 125 cc blanco con tapa difusora",
-      "variantId": "24114289",
-      "variantName": "Difusora premium oro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/514bb1289e959957bd0f4c78c56b93432f843f1f892f7d5b90378c1ea814e0c799432.jpeg"
-    },
-    {
       "productSlug": "lyon-125-cc-negro",
       "productName": "Lyon 125 cc Negro",
       "variantId": "31231633",
@@ -11848,6 +12667,62 @@
       "variantId": "22376902",
       "variantName": "Tapa ciega aluminio",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/22a00a8e77388fe2d241fd343e3e1b62e110c1533d73632bf14a6dc65d625da099432.jpg"
+    },
+    {
+      "productSlug": "lyon-125-cc-blanco-con-tapa-difusora",
+      "productName": "Omega 125 cc blanco con tapa difusora",
+      "variantId": "13714453",
+      "variantName": "Difusora aluminio plata",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/514bb1289e959957bd0f4c78c56b93432f843f1f892f7d5b90378c1ea814e0c799432.jpeg"
+    },
+    {
+      "productSlug": "lyon-125-cc-blanco-con-tapa-difusora",
+      "productName": "Omega 125 cc blanco con tapa difusora",
+      "variantId": "13714454",
+      "variantName": "Difusora plastica negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/514bb1289e959957bd0f4c78c56b93432f843f1f892f7d5b90378c1ea814e0c799432.jpeg"
+    },
+    {
+      "productSlug": "lyon-125-cc-blanco-con-tapa-difusora",
+      "productName": "Omega 125 cc blanco con tapa difusora",
+      "variantId": "13714455",
+      "variantName": "Difusora plastica blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/514bb1289e959957bd0f4c78c56b93432f843f1f892f7d5b90378c1ea814e0c799432.jpeg"
+    },
+    {
+      "productSlug": "lyon-125-cc-blanco-con-tapa-difusora",
+      "productName": "Omega 125 cc blanco con tapa difusora",
+      "variantId": "21916908",
+      "variantName": "Difusora plastica humo",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/514bb1289e959957bd0f4c78c56b93432f843f1f892f7d5b90378c1ea814e0c799432.jpeg"
+    },
+    {
+      "productSlug": "lyon-125-cc-blanco-con-tapa-difusora",
+      "productName": "Omega 125 cc blanco con tapa difusora",
+      "variantId": "21916909",
+      "variantName": "Difusora plastica bronce",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/514bb1289e959957bd0f4c78c56b93432f843f1f892f7d5b90378c1ea814e0c799432.jpeg"
+    },
+    {
+      "productSlug": "lyon-125-cc-blanco-con-tapa-difusora",
+      "productName": "Omega 125 cc blanco con tapa difusora",
+      "variantId": "21916910",
+      "variantName": "Difusora premium plata",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/514bb1289e959957bd0f4c78c56b93432f843f1f892f7d5b90378c1ea814e0c799432.jpeg"
+    },
+    {
+      "productSlug": "lyon-125-cc-blanco-con-tapa-difusora",
+      "productName": "Omega 125 cc blanco con tapa difusora",
+      "variantId": "24114289",
+      "variantName": "Difusora premium oro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/514bb1289e959957bd0f4c78c56b93432f843f1f892f7d5b90378c1ea814e0c799432.jpeg"
+    },
+    {
+      "productSlug": "lyon-125-cc-blanco-con-tapa-difusora",
+      "productName": "Omega 125 cc blanco con tapa difusora",
+      "variantId": "66019958",
+      "variantName": "Difusora aluminio oro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/514bb1289e959957bd0f4c78c56b93432f843f1f892f7d5b90378c1ea814e0c799432.jpeg"
     },
     {
       "productSlug": "omega-125-cc-cristal",
@@ -15245,6 +16120,48 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/85994ad6969458de9b1b6e312d2950eb5dd6ae339b352832776e6247076b225e99432.jpg"
     },
     {
+      "productSlug": "perfumina-textil-al-alcohol-por-12-litro",
+      "productName": "Perfumina Textil al Alcohol por 1/2 litro",
+      "variantId": "66911648",
+      "variantName": "Loto",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/85994ad6969458de9b1b6e312d2950eb5dd6ae339b352832776e6247076b225e99432.jpg"
+    },
+    {
+      "productSlug": "perfumina-textil-al-alcohol-por-12-litro",
+      "productName": "Perfumina Textil al Alcohol por 1/2 litro",
+      "variantId": "66911649",
+      "variantName": "Verbena",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/85994ad6969458de9b1b6e312d2950eb5dd6ae339b352832776e6247076b225e99432.jpg"
+    },
+    {
+      "productSlug": "perfumina-textil-al-alcohol-por-12-litro",
+      "productName": "Perfumina Textil al Alcohol por 1/2 litro",
+      "variantId": "66911650",
+      "variantName": "Vainilla Coco",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/85994ad6969458de9b1b6e312d2950eb5dd6ae339b352832776e6247076b225e99432.jpg"
+    },
+    {
+      "productSlug": "perfumina-textil-al-alcohol-por-12-litro",
+      "productName": "Perfumina Textil al Alcohol por 1/2 litro",
+      "variantId": "66911651",
+      "variantName": "Fresia Guayaba",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/85994ad6969458de9b1b6e312d2950eb5dd6ae339b352832776e6247076b225e99432.jpg"
+    },
+    {
+      "productSlug": "perfumina-textil-al-alcohol-por-12-litro",
+      "productName": "Perfumina Textil al Alcohol por 1/2 litro",
+      "variantId": "66911652",
+      "variantName": "Dia 65",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/85994ad6969458de9b1b6e312d2950eb5dd6ae339b352832776e6247076b225e99432.jpg"
+    },
+    {
+      "productSlug": "perfumina-textil-al-alcohol-por-12-litro",
+      "productName": "Perfumina Textil al Alcohol por 1/2 litro",
+      "variantId": "69204635",
+      "variantName": "Brisas de Verano",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/85994ad6969458de9b1b6e312d2950eb5dd6ae339b352832776e6247076b225e99432.jpg"
+    },
+    {
       "productSlug": "petaca-vidrio-200-cc-con-tapa-difusora",
       "productName": "Petaca vidrio 200 cc con tapa difusora",
       "variantId": "38241262",
@@ -17842,6 +18759,167 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7983f051ee3a802530c6f7f833244a40ae37938ed43aa964899fe7b545280eb699432.jpeg"
     },
     {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "13342563",
+      "variantName": "Flip Top negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "13342564",
+      "variantName": "Gatillo mini negro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "13342565",
+      "variantName": "Spray natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "13342566",
+      "variantName": "Tapa ciega negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "13342567",
+      "variantName": "Crema premium blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "17682270",
+      "variantName": "Crema negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "17682271",
+      "variantName": "Flip Top natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "17682272",
+      "variantName": "Spray blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "17682273",
+      "variantName": "Spray negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "17682274",
+      "variantName": "Tapa ciega blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "17682275",
+      "variantName": "Tapa ciega natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "17682276",
+      "variantName": "Crema Oro pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "17682277",
+      "variantName": "Crema Plata pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "17682278",
+      "variantName": "Crema Oro pico negro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "17682279",
+      "variantName": "Crema Plata pico negro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "17682280",
+      "variantName": "Spray Oro pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "17682281",
+      "variantName": "Spray Plata pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "17682282",
+      "variantName": "Spray Oro pico negro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "17682283",
+      "variantName": "Spray Plata pico negro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "17682284",
+      "variantName": "Disk Top negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "18154806",
+      "variantName": "Gatillo mini natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "22490166",
+      "variantName": "Crema blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
+      "productSlug": "sevilla-200-cc-cristal",
+      "productName": "Sevilla 200 cc Cristal",
+      "variantId": "22490167",
+      "variantName": "Tapa ciega aluminio",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3a72b1f43c9143559c0053364260cea1c82fad86ed783137abd8023a16426cbb99432.jpg"
+    },
+    {
       "productSlug": "sevilla-500-cc-cristal",
       "productName": "Sevilla 500 cc Cristal",
       "variantId": "13342803",
@@ -19481,7 +20559,7 @@
     },
     {
       "productSlug": "varilla-de-ratan-natural-23cm-para-difusor-aromatico",
-      "productName": "Varilla de Ratán natural 23cm para difusor aromático",
+      "productName": "Varilla de Ratán natural 23cm x 3mm para difusor aromático",
       "variantId": "23389523",
       "variantName": "Presentación única",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/73108a5749d6f2b820eb81e88330e81a66e8b8d004ebac9c614e4564d7aaca6c99432.jpg"
@@ -19499,6 +20577,13 @@
       "variantId": "35075912",
       "variantName": "Presentación única",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3244ddf7e9760c1b61cc53b756a16059809a6da3ca54d5028700ab0b7bad66bc99432.jpg"
+    },
+    {
+      "productSlug": "varilla-sintetica-23cm-para-difusor-aromatico",
+      "productName": "Varilla Sintética 23cm para difusor aromático",
+      "variantId": "66538378",
+      "variantName": "Presentación única",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/fc81fec0be9c4989ae9520af0915b51126036daeff52461640f14c3b2e57abae99432.jpg"
     },
     {
       "productSlug": "vasija-diamante-yeso",
@@ -19555,6 +20640,146 @@
       "variantId": "49390027",
       "variantName": "Presentación única",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/d2b3d568bf7eaf3a57a60e2706bd4432d7f3ba86b00f9a7f4553d57300f2de0899432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "66538779",
+      "variantName": "Flip Top natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "66538780",
+      "variantName": "Gatillo mini negro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "66538781",
+      "variantName": "Tapa ciega blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "66538782",
+      "variantName": "Spray negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "66538783",
+      "variantName": "Crema blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "66538784",
+      "variantName": "Flip Top negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "66538785",
+      "variantName": "Spray blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "66538786",
+      "variantName": "Spray natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "66538787",
+      "variantName": "Tapa ciega negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "66538788",
+      "variantName": "Tapa ciega natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "66538789",
+      "variantName": "Crema Oro pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "66538790",
+      "variantName": "Crema Plata pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "66538791",
+      "variantName": "Spray Oro pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "66538792",
+      "variantName": "Spray Plata pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "66538793",
+      "variantName": "Disk Top negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "66538794",
+      "variantName": "Gatillo mini natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "66538795",
+      "variantName": "Crema negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "66538796",
+      "variantName": "Tapa ciega aluminio",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "66538797",
+      "variantName": "Gatillo mini blanco",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-ambar",
+      "productName": "Venecia 125 cc Ambar",
+      "variantId": "67546579",
+      "variantName": "Disk top natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/957e3d30c2c69d11939e5e21d515c89dbfa2fbaf615423321527da30b87a41a299432.jpg"
     },
     {
       "productSlug": "venecia-125-cc-fume",
@@ -19686,7 +20911,7 @@
       "productSlug": "venecia-125-cc-fume",
       "productName": "Venecia 125 cc Fumé",
       "variantId": "23450920",
-      "variantName": "Disk Top",
+      "variantName": "Disk top natural",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/c027b47543102055e2335006d1ab1ed19f58c8afe9e279ae23b3bc1c82af551d99432.jpg"
     },
     {
@@ -19708,6 +20933,13 @@
       "productName": "Venecia 125 cc Fumé",
       "variantId": "23450923",
       "variantName": "Tapa ciega aluminio",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/c027b47543102055e2335006d1ab1ed19f58c8afe9e279ae23b3bc1c82af551d99432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-fume",
+      "productName": "Venecia 125 cc Fumé",
+      "variantId": "o23450921",
+      "variantName": "Gatillo mini blanco",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/c027b47543102055e2335006d1ab1ed19f58c8afe9e279ae23b3bc1c82af551d99432.jpg"
     },
     {
@@ -19896,7 +21128,7 @@
       "productSlug": "venecia-125-cc-marron",
       "productName": "Venecia 125 cc Marron",
       "variantId": "49610980",
-      "variantName": "Disk Top",
+      "variantName": "Disk Top natural",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/d856ebfa5764dd9bf1afd04a1714440fe3542ffb5d4b909f18ff67f7618a80d199432.jpg"
     },
     {
@@ -19919,6 +21151,139 @@
       "variantId": "49610983",
       "variantName": "Tapa ciega aluminio",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/d856ebfa5764dd9bf1afd04a1714440fe3542ffb5d4b909f18ff67f7618a80d199432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-marron",
+      "productName": "Venecia 125 cc Marron",
+      "variantId": "o49610976",
+      "variantName": "Disk Top negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/d856ebfa5764dd9bf1afd04a1714440fe3542ffb5d4b909f18ff67f7618a80d199432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-marron",
+      "productName": "Venecia 125 cc Marron",
+      "variantId": "o49610981",
+      "variantName": "Gatillo mini blanco",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/d856ebfa5764dd9bf1afd04a1714440fe3542ffb5d4b909f18ff67f7618a80d199432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-marron-con-tapa-difusora",
+      "productName": "Venecia 125 cc marron con tapa difusora",
+      "variantId": "66089753",
+      "variantName": "Difusora aluminio plata",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/199e1c6c70fd4c9d4b9fb09cd6bf8468ef1369c6d88cd8cf619df48ae0f4041099432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-marron-con-tapa-difusora",
+      "productName": "Venecia 125 cc marron con tapa difusora",
+      "variantId": "66089754",
+      "variantName": "Difusora plastica gris",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/199e1c6c70fd4c9d4b9fb09cd6bf8468ef1369c6d88cd8cf619df48ae0f4041099432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-marron-con-tapa-difusora",
+      "productName": "Venecia 125 cc marron con tapa difusora",
+      "variantId": "66089755",
+      "variantName": "Difusora plastica negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/199e1c6c70fd4c9d4b9fb09cd6bf8468ef1369c6d88cd8cf619df48ae0f4041099432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-marron-con-tapa-difusora",
+      "productName": "Venecia 125 cc marron con tapa difusora",
+      "variantId": "66089756",
+      "variantName": "Difusora plastica marfil",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/199e1c6c70fd4c9d4b9fb09cd6bf8468ef1369c6d88cd8cf619df48ae0f4041099432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-marron-con-tapa-difusora",
+      "productName": "Venecia 125 cc marron con tapa difusora",
+      "variantId": "66089757",
+      "variantName": "Difusora premium oro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/199e1c6c70fd4c9d4b9fb09cd6bf8468ef1369c6d88cd8cf619df48ae0f4041099432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-marron-con-tapa-difusora",
+      "productName": "Venecia 125 cc marron con tapa difusora",
+      "variantId": "66089758",
+      "variantName": "Difusora premium plata",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/199e1c6c70fd4c9d4b9fb09cd6bf8468ef1369c6d88cd8cf619df48ae0f4041099432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-marron-con-tapa-difusora",
+      "productName": "Venecia 125 cc marron con tapa difusora",
+      "variantId": "66089759",
+      "variantName": "Difusora plastica bronce",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/199e1c6c70fd4c9d4b9fb09cd6bf8468ef1369c6d88cd8cf619df48ae0f4041099432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-cc-marron-con-tapa-difusora",
+      "productName": "Venecia 125 cc marron con tapa difusora",
+      "variantId": "66089760",
+      "variantName": "Difusora aluminio oro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/199e1c6c70fd4c9d4b9fb09cd6bf8468ef1369c6d88cd8cf619df48ae0f4041099432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-ml-ambar-con-tapa-difusora",
+      "productName": "Venecia 125 ml Ambar con tapa difusora",
+      "variantId": "67142416",
+      "variantName": "Difusora aluminio plata",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/8fcd655577f5772836d07b1c75a36e1cb7762e7d807aa4a4d29db4a91b0155e199432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-ml-ambar-con-tapa-difusora",
+      "productName": "Venecia 125 ml Ambar con tapa difusora",
+      "variantId": "67142417",
+      "variantName": "Difusora plastica gris",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/8fcd655577f5772836d07b1c75a36e1cb7762e7d807aa4a4d29db4a91b0155e199432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-ml-ambar-con-tapa-difusora",
+      "productName": "Venecia 125 ml Ambar con tapa difusora",
+      "variantId": "67142418",
+      "variantName": "Difusora plastica negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/8fcd655577f5772836d07b1c75a36e1cb7762e7d807aa4a4d29db4a91b0155e199432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-ml-ambar-con-tapa-difusora",
+      "productName": "Venecia 125 ml Ambar con tapa difusora",
+      "variantId": "67142419",
+      "variantName": "Difusora plastica marfil",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/8fcd655577f5772836d07b1c75a36e1cb7762e7d807aa4a4d29db4a91b0155e199432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-ml-ambar-con-tapa-difusora",
+      "productName": "Venecia 125 ml Ambar con tapa difusora",
+      "variantId": "67142420",
+      "variantName": "Difusora premium oro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/8fcd655577f5772836d07b1c75a36e1cb7762e7d807aa4a4d29db4a91b0155e199432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-ml-ambar-con-tapa-difusora",
+      "productName": "Venecia 125 ml Ambar con tapa difusora",
+      "variantId": "67142421",
+      "variantName": "Difusora premium plata",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/8fcd655577f5772836d07b1c75a36e1cb7762e7d807aa4a4d29db4a91b0155e199432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-ml-ambar-con-tapa-difusora",
+      "productName": "Venecia 125 ml Ambar con tapa difusora",
+      "variantId": "67142422",
+      "variantName": "Difusora plastica bronce",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/8fcd655577f5772836d07b1c75a36e1cb7762e7d807aa4a4d29db4a91b0155e199432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-ml-ambar-con-tapa-difusora",
+      "productName": "Venecia 125 ml Ambar con tapa difusora",
+      "variantId": "67142423",
+      "variantName": "Difusora aluminio oro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/8fcd655577f5772836d07b1c75a36e1cb7762e7d807aa4a4d29db4a91b0155e199432.jpg"
+    },
+    {
+      "productSlug": "venecia-125-ml-ambar-con-tapa-difusora",
+      "productName": "Venecia 125 ml Ambar con tapa difusora",
+      "variantId": "67545920",
+      "variantName": "Madera cónica",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/8fcd655577f5772836d07b1c75a36e1cb7762e7d807aa4a4d29db4a91b0155e199432.jpg"
     },
     {
       "productSlug": "venecia-250-cc-fume",
@@ -20204,7 +21569,7 @@
       "productSlug": "venecia-250-cc-marron",
       "productName": "Venecia 250 cc Marron",
       "variantId": "49611310",
-      "variantName": "Disk Top",
+      "variantName": "Disk Top natural",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/47f07244701af8705f602cc6e042c412f7f1c8e0725b6652a1dd56eca0fe27b799432.jpg"
     },
     {
@@ -20227,6 +21592,405 @@
       "variantId": "49611313",
       "variantName": "Tapa ciega aluminio",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/47f07244701af8705f602cc6e042c412f7f1c8e0725b6652a1dd56eca0fe27b799432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-cc-marron",
+      "productName": "Venecia 250 cc Marron",
+      "variantId": "o49611306",
+      "variantName": "Disk Top negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/47f07244701af8705f602cc6e042c412f7f1c8e0725b6652a1dd56eca0fe27b799432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-cc-marron",
+      "productName": "Venecia 250 cc Marron",
+      "variantId": "o49611311",
+      "variantName": "Gatillo mini blanco",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/47f07244701af8705f602cc6e042c412f7f1c8e0725b6652a1dd56eca0fe27b799432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-ambar",
+      "productName": "Venecia 250 ml Ambar",
+      "variantId": "66681414",
+      "variantName": "Flip Top negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2eefb059f3abcae728ce4c6e9dcf93d8a3958c9527fd7ee318515e41b7ec653a99432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-ambar",
+      "productName": "Venecia 250 ml Ambar",
+      "variantId": "66681415",
+      "variantName": "Gatillo mini negro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2eefb059f3abcae728ce4c6e9dcf93d8a3958c9527fd7ee318515e41b7ec653a99432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-ambar",
+      "productName": "Venecia 250 ml Ambar",
+      "variantId": "66681416",
+      "variantName": "Spray natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2eefb059f3abcae728ce4c6e9dcf93d8a3958c9527fd7ee318515e41b7ec653a99432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-ambar",
+      "productName": "Venecia 250 ml Ambar",
+      "variantId": "66681417",
+      "variantName": "Tapa ciega negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2eefb059f3abcae728ce4c6e9dcf93d8a3958c9527fd7ee318515e41b7ec653a99432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-ambar",
+      "productName": "Venecia 250 ml Ambar",
+      "variantId": "66681418",
+      "variantName": "Crema negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2eefb059f3abcae728ce4c6e9dcf93d8a3958c9527fd7ee318515e41b7ec653a99432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-ambar",
+      "productName": "Venecia 250 ml Ambar",
+      "variantId": "66681419",
+      "variantName": "Flip Top natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2eefb059f3abcae728ce4c6e9dcf93d8a3958c9527fd7ee318515e41b7ec653a99432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-ambar",
+      "productName": "Venecia 250 ml Ambar",
+      "variantId": "66681420",
+      "variantName": "Spray blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2eefb059f3abcae728ce4c6e9dcf93d8a3958c9527fd7ee318515e41b7ec653a99432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-ambar",
+      "productName": "Venecia 250 ml Ambar",
+      "variantId": "66681421",
+      "variantName": "Spray negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2eefb059f3abcae728ce4c6e9dcf93d8a3958c9527fd7ee318515e41b7ec653a99432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-ambar",
+      "productName": "Venecia 250 ml Ambar",
+      "variantId": "66681422",
+      "variantName": "Tapa ciega blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2eefb059f3abcae728ce4c6e9dcf93d8a3958c9527fd7ee318515e41b7ec653a99432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-ambar",
+      "productName": "Venecia 250 ml Ambar",
+      "variantId": "66681423",
+      "variantName": "Tapa ciega natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2eefb059f3abcae728ce4c6e9dcf93d8a3958c9527fd7ee318515e41b7ec653a99432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-ambar",
+      "productName": "Venecia 250 ml Ambar",
+      "variantId": "66681424",
+      "variantName": "Crema Oro pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2eefb059f3abcae728ce4c6e9dcf93d8a3958c9527fd7ee318515e41b7ec653a99432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-ambar",
+      "productName": "Venecia 250 ml Ambar",
+      "variantId": "66681425",
+      "variantName": "Crema Plata pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2eefb059f3abcae728ce4c6e9dcf93d8a3958c9527fd7ee318515e41b7ec653a99432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-ambar",
+      "productName": "Venecia 250 ml Ambar",
+      "variantId": "66681426",
+      "variantName": "Spray Oro pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2eefb059f3abcae728ce4c6e9dcf93d8a3958c9527fd7ee318515e41b7ec653a99432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-ambar",
+      "productName": "Venecia 250 ml Ambar",
+      "variantId": "66681427",
+      "variantName": "Spray Plata pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2eefb059f3abcae728ce4c6e9dcf93d8a3958c9527fd7ee318515e41b7ec653a99432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-ambar",
+      "productName": "Venecia 250 ml Ambar",
+      "variantId": "66681428",
+      "variantName": "Gatillo mini natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2eefb059f3abcae728ce4c6e9dcf93d8a3958c9527fd7ee318515e41b7ec653a99432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-ambar",
+      "productName": "Venecia 250 ml Ambar",
+      "variantId": "66681429",
+      "variantName": "Crema blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2eefb059f3abcae728ce4c6e9dcf93d8a3958c9527fd7ee318515e41b7ec653a99432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-ambar",
+      "productName": "Venecia 250 ml Ambar",
+      "variantId": "66681430",
+      "variantName": "Tapa ciega aluminio",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2eefb059f3abcae728ce4c6e9dcf93d8a3958c9527fd7ee318515e41b7ec653a99432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-ambar",
+      "productName": "Venecia 250 ml Ambar",
+      "variantId": "66681431",
+      "variantName": "Disk top negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2eefb059f3abcae728ce4c6e9dcf93d8a3958c9527fd7ee318515e41b7ec653a99432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-ambar",
+      "productName": "Venecia 250 ml Ambar",
+      "variantId": "66681432",
+      "variantName": "Disk top natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2eefb059f3abcae728ce4c6e9dcf93d8a3958c9527fd7ee318515e41b7ec653a99432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-fume-con-tapa-difusora",
+      "productName": "Venecia 250 ml Fume con tapa difusora",
+      "variantId": "66230161",
+      "variantName": "Difusora aluminio plata",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/1eb9a9ac4e20fabd2bfef795b60d06d0f49909e0eb56ab3ead8a740605b06da899432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-fume-con-tapa-difusora",
+      "productName": "Venecia 250 ml Fume con tapa difusora",
+      "variantId": "66230162",
+      "variantName": "Difusora plastica gris",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/1eb9a9ac4e20fabd2bfef795b60d06d0f49909e0eb56ab3ead8a740605b06da899432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-fume-con-tapa-difusora",
+      "productName": "Venecia 250 ml Fume con tapa difusora",
+      "variantId": "66230163",
+      "variantName": "Difusora plastica negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/1eb9a9ac4e20fabd2bfef795b60d06d0f49909e0eb56ab3ead8a740605b06da899432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-fume-con-tapa-difusora",
+      "productName": "Venecia 250 ml Fume con tapa difusora",
+      "variantId": "66230164",
+      "variantName": "Difusora plastica marfil",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/1eb9a9ac4e20fabd2bfef795b60d06d0f49909e0eb56ab3ead8a740605b06da899432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-fume-con-tapa-difusora",
+      "productName": "Venecia 250 ml Fume con tapa difusora",
+      "variantId": "66230165",
+      "variantName": "Difusora premium oro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/1eb9a9ac4e20fabd2bfef795b60d06d0f49909e0eb56ab3ead8a740605b06da899432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-fume-con-tapa-difusora",
+      "productName": "Venecia 250 ml Fume con tapa difusora",
+      "variantId": "66230166",
+      "variantName": "Difusora premium plata",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/1eb9a9ac4e20fabd2bfef795b60d06d0f49909e0eb56ab3ead8a740605b06da899432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-fume-con-tapa-difusora",
+      "productName": "Venecia 250 ml Fume con tapa difusora",
+      "variantId": "66230167",
+      "variantName": "Difusora plastica bronce",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/1eb9a9ac4e20fabd2bfef795b60d06d0f49909e0eb56ab3ead8a740605b06da899432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-fume-con-tapa-difusora",
+      "productName": "Venecia 250 ml Fume con tapa difusora",
+      "variantId": "66230168",
+      "variantName": "Difusora aluminio oro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/1eb9a9ac4e20fabd2bfef795b60d06d0f49909e0eb56ab3ead8a740605b06da899432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-marron-con-tapa-difusora",
+      "productName": "Venecia 250 ml Marron con tapa difusora",
+      "variantId": "66230299",
+      "variantName": "Difusora aluminio plata",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/9e10541496a603ab7e1e018d84bc5f05c8308c33eb02632b9fa5a90f1e6ea18699432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-marron-con-tapa-difusora",
+      "productName": "Venecia 250 ml Marron con tapa difusora",
+      "variantId": "66230300",
+      "variantName": "Difusora plastica gris",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/9e10541496a603ab7e1e018d84bc5f05c8308c33eb02632b9fa5a90f1e6ea18699432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-marron-con-tapa-difusora",
+      "productName": "Venecia 250 ml Marron con tapa difusora",
+      "variantId": "66230301",
+      "variantName": "Difusora plastica negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/9e10541496a603ab7e1e018d84bc5f05c8308c33eb02632b9fa5a90f1e6ea18699432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-marron-con-tapa-difusora",
+      "productName": "Venecia 250 ml Marron con tapa difusora",
+      "variantId": "66230302",
+      "variantName": "Difusora plastica marfil",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/9e10541496a603ab7e1e018d84bc5f05c8308c33eb02632b9fa5a90f1e6ea18699432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-marron-con-tapa-difusora",
+      "productName": "Venecia 250 ml Marron con tapa difusora",
+      "variantId": "66230303",
+      "variantName": "Difusora premium oro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/9e10541496a603ab7e1e018d84bc5f05c8308c33eb02632b9fa5a90f1e6ea18699432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-marron-con-tapa-difusora",
+      "productName": "Venecia 250 ml Marron con tapa difusora",
+      "variantId": "66230304",
+      "variantName": "Difusora premium plata",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/9e10541496a603ab7e1e018d84bc5f05c8308c33eb02632b9fa5a90f1e6ea18699432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-marron-con-tapa-difusora",
+      "productName": "Venecia 250 ml Marron con tapa difusora",
+      "variantId": "66230305",
+      "variantName": "Difusora plastica bronce",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/9e10541496a603ab7e1e018d84bc5f05c8308c33eb02632b9fa5a90f1e6ea18699432.jpg"
+    },
+    {
+      "productSlug": "venecia-250-ml-marron-con-tapa-difusora",
+      "productName": "Venecia 250 ml Marron con tapa difusora",
+      "variantId": "66230306",
+      "variantName": "Difusora aluminio oro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/9e10541496a603ab7e1e018d84bc5f05c8308c33eb02632b9fa5a90f1e6ea18699432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067589",
+      "variantName": "Flip Top negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067590",
+      "variantName": "Spray natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067591",
+      "variantName": "Crema negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067592",
+      "variantName": "Flip Top natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067593",
+      "variantName": "Spray negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067594",
+      "variantName": "Spray blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067595",
+      "variantName": "Crema  Oro pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067596",
+      "variantName": "Crema Plata pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067597",
+      "variantName": "Spray Oro pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067598",
+      "variantName": "Spray Plata pico natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067599",
+      "variantName": "Disk top negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067600",
+      "variantName": "Tapa ciega negra",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067601",
+      "variantName": "Tapa ciega natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067602",
+      "variantName": "Tapa ciega blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067603",
+      "variantName": "Gatillo mini negro",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067604",
+      "variantName": "Gatillo mini natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067605",
+      "variantName": "Crema blanca",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067606",
+      "variantName": "Tapa ciega aluminio",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067715",
+      "variantName": "Gatillo mini blanco",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
+    },
+    {
+      "productSlug": "venecia-300-cc-ambar",
+      "productName": "Venecia 300 cc Ambar",
+      "variantId": "67067716",
+      "variantName": "Disk top natural",
+      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/629877c311eb8d2ccdaf7ca964f2fd235c17a5f43c92707873b48ca9e63edbdb99432.jpg"
     },
     {
       "productSlug": "venecia-300-cc-cristal",
