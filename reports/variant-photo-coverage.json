@@ -1,7 +1,7 @@
 {
   "totalAccessoryVariants": 3361,
-  "completed": 129,
-  "remaining": 3232,
+  "completed": 132,
+  "remaining": 3229,
   "sourceLinked": 3081,
   "sourceSharedReferences": 2589,
   "missing": [
@@ -5800,20 +5800,6 @@
       "variantId": "60562917",
       "variantName": "Spray premium blanca",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/cf690fba5c9fd520e3aee16a472c0757eb3cc687f0a4ccb686c9dfec9e32539899432.jpg"
-    },
-    {
-      "productSlug": "frasco-esmalte-vidrio-6-cc",
-      "productName": "Frasco esmalte vidrio 6 cc",
-      "variantId": "17265971",
-      "variantName": "Negro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3f236cb468214814db7a238fb90e9a77eb3e83b4355bd458ca8a6df11c464a7499432.jpeg"
-    },
-    {
-      "productSlug": "frasco-esmalte-vidrio-6-cc",
-      "productName": "Frasco esmalte vidrio 6 cc",
-      "variantId": "17265972",
-      "variantName": "Blanco",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3f236cb468214814db7a238fb90e9a77eb3e83b4355bd458ca8a6df11c464a7499432.jpeg"
     },
     {
       "productSlug": "frasco-jarabe-250-cc-vidrio-ambar",
@@ -19317,13 +19303,6 @@
       "variantId": "27998550",
       "variantName": "Presentación única",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e4c7487b9586823c508a0f7f4f839bfcd43a44d25ceaa2fe0e12631fb0054b9b99432.jpg"
-    },
-    {
-      "productSlug": "tapa-disk-top-24",
-      "productName": "Tapa Disk Top 24",
-      "variantId": "48846492",
-      "variantName": "Negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/b9f95c545bd959487282c4098e3f5be1ea9b390296b08b7d0d907c94d5603ad799432.jpg"
     },
     {
       "productSlug": "tapa-disk-top-24",
