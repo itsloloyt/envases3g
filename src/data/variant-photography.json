@@ -230,5 +230,21 @@
   },
   "tapa-disk-top-24": {
     "48846492": "https://d22fxaf9t8d39k.cloudfront.net/8e92c09afe58d200da979d0e8448dda8e9697183eb7fb55f4da86893d1a5263c99432.jpeg"
+  },
+  "frasco-vidrio-mini-dulcero-28cc": {
+    "31205794": "https://d22fxaf9t8d39k.cloudfront.net/7fbb4de302a256e7dc4c1c50481c7e26dc1860cef2852377ea37e0f423413e1199432.jpg",
+    "31205795": "https://d22fxaf9t8d39k.cloudfront.net/fa94cce8f5887ae9cddc394a43fabef7dd90eebe1efc96ebf7fe78a4a868b3af99432.jpg"
+  },
+  "frasco-vidrio-mini-dulcero-40cc": {
+    "11687031": "https://d22fxaf9t8d39k.cloudfront.net/b41d38732bfc9d7a29e00a84114a730b1485c7e01b0f5782944a27c80ee85da499432.jpg",
+    "11687032": "https://d22fxaf9t8d39k.cloudfront.net/bd72d7cd126bb2ea1dcaa6cadd95629725f33ebbe3c263a87b6da544a3e566f699432.jpeg"
+  },
+  "frasco-vidrio-mini-hexagonal-40cc": {
+    "11741675": "https://d22fxaf9t8d39k.cloudfront.net/27c077a6d6390e7f8611df1e923e6410432dc3f1d2412f3f749beaa532b4bf4e99432.jpg",
+    "11741676": "https://d22fxaf9t8d39k.cloudfront.net/c5941de58c8d7fef210547f6dc28d98f9ea298c1bf407b1d40a954526956438099432.jpeg"
+  },
+  "frasco-vidrio-yogurt-200cc": {
+    "11687301": "https://d22fxaf9t8d39k.cloudfront.net/acdbeed073a75434f804d5dc7d0867b3f9cafba6ab5804d357ea23c1bb6799eb99432.jpg",
+    "11687302": "https://d22fxaf9t8d39k.cloudfront.net/70a5055583bd93193f505d8d01f558dbe8155edcce47f2b535e49c381052c45899432.jpeg"
   }
 }

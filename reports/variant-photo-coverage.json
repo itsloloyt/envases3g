@@ -1,9 +1,9 @@
 {
   "totalAccessoryVariants": 3361,
-  "completed": 132,
-  "remaining": 3229,
+  "completed": 140,
+  "remaining": 3221,
   "sourceLinked": 3081,
-  "sourceSharedReferences": 2589,
+  "sourceSharedReferences": 2585,
   "missing": [
     {
       "productSlug": "aceite-aromatico-premium-puro",
@@ -7148,20 +7148,6 @@
     {
       "productSlug": "frasco-vidrio-mini-dulcero-28cc",
       "productName": "Frasco vidrio Mini Dulcero 28cc",
-      "variantId": "31205794",
-      "variantName": "Sin tapa",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7fbb4de302a256e7dc4c1c50481c7e26dc1860cef2852377ea37e0f423413e1199432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-mini-dulcero-28cc",
-      "productName": "Frasco vidrio Mini Dulcero 28cc",
-      "variantId": "31205795",
-      "variantName": "Tapa axial 38 dorada",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7fbb4de302a256e7dc4c1c50481c7e26dc1860cef2852377ea37e0f423413e1199432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-mini-dulcero-28cc",
-      "productName": "Frasco vidrio Mini Dulcero 28cc",
       "variantId": "50193641",
       "variantName": "Tapa axial 38 blanca",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7fbb4de302a256e7dc4c1c50481c7e26dc1860cef2852377ea37e0f423413e1199432.jpg"
@@ -7176,20 +7162,6 @@
     {
       "productSlug": "frasco-vidrio-mini-dulcero-40cc",
       "productName": "Frasco vidrio Mini Dulcero 40cc",
-      "variantId": "11687031",
-      "variantName": "Sin tapa",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/b41d38732bfc9d7a29e00a84114a730b1485c7e01b0f5782944a27c80ee85da499432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-mini-dulcero-40cc",
-      "productName": "Frasco vidrio Mini Dulcero 40cc",
-      "variantId": "11687032",
-      "variantName": "Tapa axial 38 dorada",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/b41d38732bfc9d7a29e00a84114a730b1485c7e01b0f5782944a27c80ee85da499432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-mini-dulcero-40cc",
-      "productName": "Frasco vidrio Mini Dulcero 40cc",
       "variantId": "50193674",
       "variantName": "Tapa axial 38 blanca",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/b41d38732bfc9d7a29e00a84114a730b1485c7e01b0f5782944a27c80ee85da499432.jpg"
@@ -7200,20 +7172,6 @@
       "variantId": "50193675",
       "variantName": "Tapa axial 38 negra",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/b41d38732bfc9d7a29e00a84114a730b1485c7e01b0f5782944a27c80ee85da499432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-mini-hexagonal-40cc",
-      "productName": "Frasco vidrio mini Hexagonal 40cc",
-      "variantId": "11741675",
-      "variantName": "Sin tapa",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/27c077a6d6390e7f8611df1e923e6410432dc3f1d2412f3f749beaa532b4bf4e99432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-mini-hexagonal-40cc",
-      "productName": "Frasco vidrio mini Hexagonal 40cc",
-      "variantId": "11741676",
-      "variantName": "Tapa axial 38 dorada",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/27c077a6d6390e7f8611df1e923e6410432dc3f1d2412f3f749beaa532b4bf4e99432.jpg"
     },
     {
       "productSlug": "frasco-vidrio-mini-hexagonal-40cc",
@@ -7291,20 +7249,6 @@
       "variantId": "26795198",
       "variantName": "Presentación única",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/9e12d1585f59d117fc8c86750d222647743b866788b0795840f9130a2d259be599432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-yogurt-200cc",
-      "productName": "Frasco vidrio Yogurt 200cc",
-      "variantId": "11687301",
-      "variantName": "Sin tapa",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/acdbeed073a75434f804d5dc7d0867b3f9cafba6ab5804d357ea23c1bb6799eb99432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-yogurt-200cc",
-      "productName": "Frasco vidrio Yogurt 200cc",
-      "variantId": "11687302",
-      "variantName": "Tapa plástica blanca",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/acdbeed073a75434f804d5dc7d0867b3f9cafba6ab5804d357ea23c1bb6799eb99432.jpg"
     },
     {
       "productSlug": "frasco-vidrio-yogurt-200cc",
