@@ -1,7 +1,7 @@
 {
   "totalAccessoryVariants": 3361,
-  "completed": 140,
-  "remaining": 3221,
+  "completed": 144,
+  "remaining": 3217,
   "sourceLinked": 3081,
   "sourceSharedReferences": 2585,
   "missing": [
@@ -5660,34 +5660,6 @@
       "variantId": "23392046",
       "variantName": "Difusora aluminio plata",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/ed6d3c384e5e0871f7b5d58587cfacfbf8e5315aa7bae7c73778cb1673ceebaa99432.jpg"
-    },
-    {
-      "productSlug": "frasco-comprimido-vidrio-50-cc-con-tapa-difusora-de-aluminio",
-      "productName": "Frasco comprimido vidrio 50 cc con tapa difusora de aluminio",
-      "variantId": "24700980",
-      "variantName": "Difusora aluminio oro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/b6d63ce54e340516af63318d45820e0e6033892a8d5c41ff6c733e680689ab1699432.jpg"
-    },
-    {
-      "productSlug": "frasco-comprimido-vidrio-50-cc-con-tapa-difusora-de-aluminio",
-      "productName": "Frasco comprimido vidrio 50 cc con tapa difusora de aluminio",
-      "variantId": "24700981",
-      "variantName": "Difusora aluminio plata",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/b6d63ce54e340516af63318d45820e0e6033892a8d5c41ff6c733e680689ab1699432.jpg"
-    },
-    {
-      "productSlug": "frasco-comprimido-vidrio-70-cc-con-tapa-difusora-de-aluminio",
-      "productName": "Frasco comprimido vidrio 70 cc con tapa difusora de aluminio",
-      "variantId": "24701097",
-      "variantName": "Difusora aluminio oro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e5ac1d47bdb717a50e1869603a287f6765b00ef0cfe1c2fb5cb4d3abe4fdcb3599432.jpg"
-    },
-    {
-      "productSlug": "frasco-comprimido-vidrio-70-cc-con-tapa-difusora-de-aluminio",
-      "productName": "Frasco comprimido vidrio 70 cc con tapa difusora de aluminio",
-      "variantId": "24701098",
-      "variantName": "Difusora aluminio plata",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e5ac1d47bdb717a50e1869603a287f6765b00ef0cfe1c2fb5cb4d3abe4fdcb3599432.jpg"
     },
     {
       "productSlug": "frasco-de-vidrio-round-30-ml-ambar",
