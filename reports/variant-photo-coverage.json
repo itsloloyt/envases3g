@@ -1,7 +1,7 @@
 {
   "totalAccessoryVariants": 3361,
-  "completed": 144,
-  "remaining": 3217,
+  "completed": 153,
+  "remaining": 3208,
   "sourceLinked": 3081,
   "sourceSharedReferences": 2585,
   "missing": [
@@ -7248,13 +7248,6 @@
       "productName": "Gatillo Mini Trigger R 24",
       "variantId": "25565083",
       "variantName": "Natural",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/be55087f70f3f3b5e16de037cfcf5e3d366e54105e8a0503602b1fb26e3696c299432.jpg"
-    },
-    {
-      "productSlug": "gatillo-mini-trigger-r-24",
-      "productName": "Gatillo Mini Trigger R 24",
-      "variantId": "25565084",
-      "variantName": "Negro",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/be55087f70f3f3b5e16de037cfcf5e3d366e54105e8a0503602b1fb26e3696c299432.jpg"
     },
     {
@@ -19039,20 +19032,6 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/8f89d414743355727c75ea3bdcc36997cb3fd4cfab8bd74d0411546379e6274e99432.jpg"
     },
     {
-      "productSlug": "tapa-axial-110-mm",
-      "productName": "Tapa Axial 110 mm",
-      "variantId": "24813733",
-      "variantName": "Dorada",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/80dc7650bbf0384592c78d28aba53b24bc21c33415b4cbac612a932371c7c31d99432.jpg"
-    },
-    {
-      "productSlug": "tapa-axial-110-mm",
-      "productName": "Tapa Axial 110 mm",
-      "variantId": "24813734",
-      "variantName": "Blanca",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/80dc7650bbf0384592c78d28aba53b24bc21c33415b4cbac612a932371c7c31d99432.jpg"
-    },
-    {
       "productSlug": "tapa-axial-38mm",
       "productName": "Tapa Axial 38mm",
       "variantId": "35810300",
@@ -19086,27 +19065,6 @@
       "variantId": "12182468",
       "variantName": "Presentación única",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/2a6e2b78fd8b32b21fe92b030506ca1f524cf1d308a93c5c8805970c511a61e699432.jpg"
-    },
-    {
-      "productSlug": "tapa-axial-63-mm",
-      "productName": "Tapa Axial 63 mm",
-      "variantId": "12182527",
-      "variantName": "Dorada",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/ef59ee22f083ff8b00a727bd6603b3e81e22476cae6ed273b1bd1a947541392599432.jpg"
-    },
-    {
-      "productSlug": "tapa-axial-63-mm",
-      "productName": "Tapa Axial 63 mm",
-      "variantId": "12182528",
-      "variantName": "Blanca",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/ef59ee22f083ff8b00a727bd6603b3e81e22476cae6ed273b1bd1a947541392599432.jpg"
-    },
-    {
-      "productSlug": "tapa-axial-63-mm",
-      "productName": "Tapa Axial 63 mm",
-      "variantId": "15683547",
-      "variantName": "Negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/ef59ee22f083ff8b00a727bd6603b3e81e22476cae6ed273b1bd1a947541392599432.jpg"
     },
     {
       "productSlug": "tapa-axial-70-mm-dorada",
@@ -19272,29 +19230,8 @@
     {
       "productSlug": "tapas-difusoras-metalicas-r24",
       "productName": "Tapas Difusoras Metálicas  R.24",
-      "variantId": "20418064",
-      "variantName": "Aluminio opaco plata",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/af2669e5d8c8b9652d966d5573ea038cb95f9c3e55c7fade9799e7a825c498cb99432.jpg"
-    },
-    {
-      "productSlug": "tapas-difusoras-metalicas-r24",
-      "productName": "Tapas Difusoras Metálicas  R.24",
       "variantId": "20418065",
       "variantName": "Aluminio opaco oro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/af2669e5d8c8b9652d966d5573ea038cb95f9c3e55c7fade9799e7a825c498cb99432.jpg"
-    },
-    {
-      "productSlug": "tapas-difusoras-metalicas-r24",
-      "productName": "Tapas Difusoras Metálicas  R.24",
-      "variantId": "23992216",
-      "variantName": "Enfundada premium plata",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/af2669e5d8c8b9652d966d5573ea038cb95f9c3e55c7fade9799e7a825c498cb99432.jpg"
-    },
-    {
-      "productSlug": "tapas-difusoras-metalicas-r24",
-      "productName": "Tapas Difusoras Metálicas  R.24",
-      "variantId": "48845636",
-      "variantName": "Enfundada premium oro",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/af2669e5d8c8b9652d966d5573ea038cb95f9c3e55c7fade9799e7a825c498cb99432.jpg"
     },
     {
