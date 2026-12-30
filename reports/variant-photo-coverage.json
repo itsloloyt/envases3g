@@ -1,7 +1,7 @@
 {
   "totalAccessoryVariants": 3361,
-  "completed": 153,
-  "remaining": 3208,
+  "completed": 172,
+  "remaining": 3189,
   "sourceLinked": 3081,
   "sourceSharedReferences": 2585,
   "missing": [
@@ -6581,27 +6581,6 @@
     {
       "productSlug": "frasco-vidrio-almendra-290cc",
       "productName": "Frasco vidrio Almendra 290cc",
-      "variantId": "11686274",
-      "variantName": "Tapa axial 63 dorada",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/df4d0932e3a8b17ec418261d3f55b55e3a255cf8d0127acfada71ba4b6595b1b99432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-almendra-290cc",
-      "productName": "Frasco vidrio Almendra 290cc",
-      "variantId": "11686275",
-      "variantName": "Tapa axial 63 blanca",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/df4d0932e3a8b17ec418261d3f55b55e3a255cf8d0127acfada71ba4b6595b1b99432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-almendra-290cc",
-      "productName": "Frasco vidrio Almendra 290cc",
-      "variantId": "15683388",
-      "variantName": "Tapa axial 63 negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/df4d0932e3a8b17ec418261d3f55b55e3a255cf8d0127acfada71ba4b6595b1b99432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-almendra-290cc",
-      "productName": "Frasco vidrio Almendra 290cc",
       "variantId": "55458874",
       "variantName": "PACK 10 UNID S/TAPA",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/df4d0932e3a8b17ec418261d3f55b55e3a255cf8d0127acfada71ba4b6595b1b99432.jpg"
@@ -6922,27 +6901,6 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/70b24b652f97aa8c4bee839a344278c50ccc6dce247c460b69a49d25d6880c2199432.jpg"
     },
     {
-      "productSlug": "frasco-vidrio-dulcero-360cc",
-      "productName": "Frasco vidrio dulcero 360cc",
-      "variantId": "11686870",
-      "variantName": "Tapa axial 63 dorada",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/70b24b652f97aa8c4bee839a344278c50ccc6dce247c460b69a49d25d6880c2199432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-dulcero-360cc",
-      "productName": "Frasco vidrio dulcero 360cc",
-      "variantId": "11686871",
-      "variantName": "Tapa axial 63 blanca",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/70b24b652f97aa8c4bee839a344278c50ccc6dce247c460b69a49d25d6880c2199432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-dulcero-360cc",
-      "productName": "Frasco vidrio dulcero 360cc",
-      "variantId": "15683462",
-      "variantName": "Tapa axial 63 negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/70b24b652f97aa8c4bee839a344278c50ccc6dce247c460b69a49d25d6880c2199432.jpg"
-    },
-    {
       "productSlug": "frasco-vidrio-gigante-1500cc",
       "productName": "Frasco vidrio Gigante 1500cc",
       "variantId": "11741361",
@@ -7020,27 +6978,6 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/f89c53d3028c2fde22f0c3110ddfba8acc8f58d1e9da2109d6ca3c2409294b7299432.jpg"
     },
     {
-      "productSlug": "frasco-vidrio-hexagonal-190-cc",
-      "productName": "Frasco vidrio Hexagonal 190 cc",
-      "variantId": "20440744",
-      "variantName": "Tapa axial 63 dorada",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/f89c53d3028c2fde22f0c3110ddfba8acc8f58d1e9da2109d6ca3c2409294b7299432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-hexagonal-190-cc",
-      "productName": "Frasco vidrio Hexagonal 190 cc",
-      "variantId": "20440745",
-      "variantName": "Tapa axial 63 blanca",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/f89c53d3028c2fde22f0c3110ddfba8acc8f58d1e9da2109d6ca3c2409294b7299432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-hexagonal-190-cc",
-      "productName": "Frasco vidrio Hexagonal 190 cc",
-      "variantId": "20440746",
-      "variantName": "Tapa axial 63 negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/f89c53d3028c2fde22f0c3110ddfba8acc8f58d1e9da2109d6ca3c2409294b7299432.jpg"
-    },
-    {
       "productSlug": "frasco-vidrio-jarabe-100cc-ambar",
       "productName": "Frasco vidrio Jarabe 100cc Ambar",
       "variantId": "11742416",
@@ -7048,59 +6985,10 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/0aa53786fa0d943669f6d4ed2cfd71ce3fdb6f9b1c8c07da10b719518372c59299432.jpeg"
     },
     {
-      "productSlug": "frasco-vidrio-jarabe-100cc-ambar",
-      "productName": "Frasco vidrio Jarabe 100cc Ambar",
-      "variantId": "11742417",
-      "variantName": "Tapa negra c/precinto",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/0aa53786fa0d943669f6d4ed2cfd71ce3fdb6f9b1c8c07da10b719518372c59299432.jpeg"
-    },
-    {
-      "productSlug": "frasco-vidrio-jarabe-100cc-ambar",
-      "productName": "Frasco vidrio Jarabe 100cc Ambar",
-      "variantId": "11742418",
-      "variantName": "Pipeta completa",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/0aa53786fa0d943669f6d4ed2cfd71ce3fdb6f9b1c8c07da10b719518372c59299432.jpeg"
-    },
-    {
-      "productSlug": "frasco-vidrio-jarabe-100cc-ambar",
-      "productName": "Frasco vidrio Jarabe 100cc Ambar",
-      "variantId": "11742419",
-      "variantName": "Crema negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/0aa53786fa0d943669f6d4ed2cfd71ce3fdb6f9b1c8c07da10b719518372c59299432.jpeg"
-    },
-    {
-      "productSlug": "frasco-vidrio-jarabe-100cc-ambar",
-      "productName": "Frasco vidrio Jarabe 100cc Ambar",
-      "variantId": "13091787",
-      "variantName": "Spray negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/0aa53786fa0d943669f6d4ed2cfd71ce3fdb6f9b1c8c07da10b719518372c59299432.jpeg"
-    },
-    {
-      "productSlug": "frasco-vidrio-jarabe-500-cc-ambar",
-      "productName": "Frasco vidrio Jarabe 500 cc Ámbar",
-      "variantId": "12762780",
-      "variantName": "Tapa ciega negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3d8bf23a872d0d30f1f01fad36be33fb4975dcecc8feee05a2e2d8d25fda675299432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-jarabe-500-cc-ambar",
-      "productName": "Frasco vidrio Jarabe 500 cc Ámbar",
-      "variantId": "12762781",
-      "variantName": "Crema negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3d8bf23a872d0d30f1f01fad36be33fb4975dcecc8feee05a2e2d8d25fda675299432.jpg"
-    },
-    {
       "productSlug": "frasco-vidrio-jarabe-500-cc-ambar",
       "productName": "Frasco vidrio Jarabe 500 cc Ámbar",
       "variantId": "12762782",
       "variantName": "Gatillo negro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3d8bf23a872d0d30f1f01fad36be33fb4975dcecc8feee05a2e2d8d25fda675299432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-jarabe-500-cc-ambar",
-      "productName": "Frasco vidrio Jarabe 500 cc Ámbar",
-      "variantId": "12762783",
-      "variantName": "Spray negra",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3d8bf23a872d0d30f1f01fad36be33fb4975dcecc8feee05a2e2d8d25fda675299432.jpg"
     },
     {
@@ -7164,27 +7052,6 @@
       "productName": "Frasco vidrio Morronero 200cc",
       "variantId": "11687104",
       "variantName": "Sin tapa",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/de4602afebac32367eda10178e51d18178c73ac1a28e1882541716d120d470bf99432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-morronero-200cc",
-      "productName": "Frasco vidrio Morronero 200cc",
-      "variantId": "11687105",
-      "variantName": "Tapa axial 63 dorada",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/de4602afebac32367eda10178e51d18178c73ac1a28e1882541716d120d470bf99432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-morronero-200cc",
-      "productName": "Frasco vidrio Morronero 200cc",
-      "variantId": "11687106",
-      "variantName": "Tapa axial 63 blanca",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/de4602afebac32367eda10178e51d18178c73ac1a28e1882541716d120d470bf99432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-morronero-200cc",
-      "productName": "Frasco vidrio Morronero 200cc",
-      "variantId": "15683479",
-      "variantName": "Tapa axial 63 negra",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/de4602afebac32367eda10178e51d18178c73ac1a28e1882541716d120d470bf99432.jpg"
     },
     {
