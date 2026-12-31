@@ -1,7 +1,7 @@
 {
   "totalAccessoryVariants": 3361,
-  "completed": 172,
-  "remaining": 3189,
+  "completed": 192,
+  "remaining": 3169,
   "sourceLinked": 3081,
   "sourceSharedReferences": 2585,
   "missing": [
@@ -5193,66 +5193,10 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e1f142215671d341ea0aff248c36404ca7abd43b769b91a7a20d1e477c631bfc99432.jpg"
     },
     {
-      "productSlug": "frasco-apollo-125-ml-cristal",
-      "productName": "Frasco Apollo 125 ml vidrio cristal",
-      "variantId": "62837411",
-      "variantName": "Crema negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e1f142215671d341ea0aff248c36404ca7abd43b769b91a7a20d1e477c631bfc99432.jpg"
-    },
-    {
-      "productSlug": "frasco-apollo-125-ml-cristal",
-      "productName": "Frasco Apollo 125 ml vidrio cristal",
-      "variantId": "62837412",
-      "variantName": "Crema natural",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e1f142215671d341ea0aff248c36404ca7abd43b769b91a7a20d1e477c631bfc99432.jpg"
-    },
-    {
-      "productSlug": "frasco-apollo-125-ml-cristal",
-      "productName": "Frasco Apollo 125 ml vidrio cristal",
-      "variantId": "62837413",
-      "variantName": "Spray negro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e1f142215671d341ea0aff248c36404ca7abd43b769b91a7a20d1e477c631bfc99432.jpg"
-    },
-    {
-      "productSlug": "frasco-apollo-125-ml-cristal",
-      "productName": "Frasco Apollo 125 ml vidrio cristal",
-      "variantId": "62837414",
-      "variantName": "Spray natural",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/e1f142215671d341ea0aff248c36404ca7abd43b769b91a7a20d1e477c631bfc99432.jpg"
-    },
-    {
       "productSlug": "frasco-apollo-125-ml-satinado",
       "productName": "Frasco Apollo 125 ml vidrio Satinado",
       "variantId": "54205371",
       "variantName": "Frasco Solo",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/ec5c9c01efeb8d6f98071c8e948bc5c5783eba4f42ffa3af2a44e05bb68aa15199432.jpg"
-    },
-    {
-      "productSlug": "frasco-apollo-125-ml-satinado",
-      "productName": "Frasco Apollo 125 ml vidrio Satinado",
-      "variantId": "54205372",
-      "variantName": "Crema negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/ec5c9c01efeb8d6f98071c8e948bc5c5783eba4f42ffa3af2a44e05bb68aa15199432.jpg"
-    },
-    {
-      "productSlug": "frasco-apollo-125-ml-satinado",
-      "productName": "Frasco Apollo 125 ml vidrio Satinado",
-      "variantId": "54205373",
-      "variantName": "Crema natural",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/ec5c9c01efeb8d6f98071c8e948bc5c5783eba4f42ffa3af2a44e05bb68aa15199432.jpg"
-    },
-    {
-      "productSlug": "frasco-apollo-125-ml-satinado",
-      "productName": "Frasco Apollo 125 ml vidrio Satinado",
-      "variantId": "54205374",
-      "variantName": "Spray negro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/ec5c9c01efeb8d6f98071c8e948bc5c5783eba4f42ffa3af2a44e05bb68aa15199432.jpg"
-    },
-    {
-      "productSlug": "frasco-apollo-125-ml-satinado",
-      "productName": "Frasco Apollo 125 ml vidrio Satinado",
-      "variantId": "54205375",
-      "variantName": "Spray natural",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/ec5c9c01efeb8d6f98071c8e948bc5c5783eba4f42ffa3af2a44e05bb68aa15199432.jpg"
     },
     {
@@ -5338,90 +5282,6 @@
       "variantId": "67910075",
       "variantName": "Gatillo mini negro",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3c79d7e143f527a6f4972c98ea7169182d9ab17d091571abe9834df24310232899432.jpg"
-    },
-    {
-      "productSlug": "frasco-apollo-vidrio-125-ml-cristal-con-tapa-difusora",
-      "productName": "Frasco Apollo vidrio 125 ml cristal con tapa difusora",
-      "variantId": "58625652",
-      "variantName": "Aluminio oro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a62e645515d7dd697937083cab444f75a8a975753a9cd468b4ace70518888b1599432.jpg"
-    },
-    {
-      "productSlug": "frasco-apollo-vidrio-125-ml-cristal-con-tapa-difusora",
-      "productName": "Frasco Apollo vidrio 125 ml cristal con tapa difusora",
-      "variantId": "58625653",
-      "variantName": "Aluminio plata",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a62e645515d7dd697937083cab444f75a8a975753a9cd468b4ace70518888b1599432.jpg"
-    },
-    {
-      "productSlug": "frasco-apollo-vidrio-125-ml-cristal-con-tapa-difusora",
-      "productName": "Frasco Apollo vidrio 125 ml cristal con tapa difusora",
-      "variantId": "58625654",
-      "variantName": "Brillo negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a62e645515d7dd697937083cab444f75a8a975753a9cd468b4ace70518888b1599432.jpg"
-    },
-    {
-      "productSlug": "frasco-apollo-vidrio-125-ml-cristal-con-tapa-difusora",
-      "productName": "Frasco Apollo vidrio 125 ml cristal con tapa difusora",
-      "variantId": "58625655",
-      "variantName": "Brillo plata",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a62e645515d7dd697937083cab444f75a8a975753a9cd468b4ace70518888b1599432.jpg"
-    },
-    {
-      "productSlug": "frasco-apollo-vidrio-125-ml-cristal-con-tapa-difusora",
-      "productName": "Frasco Apollo vidrio 125 ml cristal con tapa difusora",
-      "variantId": "58625656",
-      "variantName": "Brillo oro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a62e645515d7dd697937083cab444f75a8a975753a9cd468b4ace70518888b1599432.jpg"
-    },
-    {
-      "productSlug": "frasco-apollo-vidrio-125-ml-cristal-con-tapa-difusora",
-      "productName": "Frasco Apollo vidrio 125 ml cristal con tapa difusora",
-      "variantId": "58625657",
-      "variantName": "Madera cónica",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/a62e645515d7dd697937083cab444f75a8a975753a9cd468b4ace70518888b1599432.jpg"
-    },
-    {
-      "productSlug": "frasco-apollo-vidrio-125-ml-satinado-con-tapa-difusora",
-      "productName": "Frasco Apollo vidrio 125 ml Satinado con tapa difusora",
-      "variantId": "54206447",
-      "variantName": "Aluminio oro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/b54bd81775eddb64070fc8a25dbb8c860c360fe06fc56715cc530936fe669b2c99432.jpg"
-    },
-    {
-      "productSlug": "frasco-apollo-vidrio-125-ml-satinado-con-tapa-difusora",
-      "productName": "Frasco Apollo vidrio 125 ml Satinado con tapa difusora",
-      "variantId": "54206448",
-      "variantName": "Aluminio plata",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/b54bd81775eddb64070fc8a25dbb8c860c360fe06fc56715cc530936fe669b2c99432.jpg"
-    },
-    {
-      "productSlug": "frasco-apollo-vidrio-125-ml-satinado-con-tapa-difusora",
-      "productName": "Frasco Apollo vidrio 125 ml Satinado con tapa difusora",
-      "variantId": "54206449",
-      "variantName": "Brillo negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/b54bd81775eddb64070fc8a25dbb8c860c360fe06fc56715cc530936fe669b2c99432.jpg"
-    },
-    {
-      "productSlug": "frasco-apollo-vidrio-125-ml-satinado-con-tapa-difusora",
-      "productName": "Frasco Apollo vidrio 125 ml Satinado con tapa difusora",
-      "variantId": "58625322",
-      "variantName": "Brillo plata",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/b54bd81775eddb64070fc8a25dbb8c860c360fe06fc56715cc530936fe669b2c99432.jpg"
-    },
-    {
-      "productSlug": "frasco-apollo-vidrio-125-ml-satinado-con-tapa-difusora",
-      "productName": "Frasco Apollo vidrio 125 ml Satinado con tapa difusora",
-      "variantId": "58625323",
-      "variantName": "Brillo oro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/b54bd81775eddb64070fc8a25dbb8c860c360fe06fc56715cc530936fe669b2c99432.jpg"
-    },
-    {
-      "productSlug": "frasco-apollo-vidrio-125-ml-satinado-con-tapa-difusora",
-      "productName": "Frasco Apollo vidrio 125 ml Satinado con tapa difusora",
-      "variantId": "58625324",
-      "variantName": "Madera cónica",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/b54bd81775eddb64070fc8a25dbb8c860c360fe06fc56715cc530936fe669b2c99432.jpg"
     },
     {
       "productSlug": "frasco-apollo-vidrio-200-ml-ambar-con-tapa-difusora",
