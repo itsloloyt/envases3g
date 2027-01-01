@@ -1,9 +1,9 @@
 {
   "totalAccessoryVariants": 3361,
-  "completed": 192,
-  "remaining": 3169,
+  "completed": 205,
+  "remaining": 3156,
   "sourceLinked": 3081,
-  "sourceSharedReferences": 2585,
+  "sourceSharedReferences": 2584,
   "missing": [
     {
       "productSlug": "aceite-aromatico-premium-puro",
@@ -6516,13 +6516,6 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3cf305132c7f77aedade85f347e2b3f143153a92d6c27caf94a830e24cdf42fd99432.jpg"
     },
     {
-      "productSlug": "frasco-vidrio-comprimido-ambar-30cc",
-      "productName": "Frasco vidrio comprimido ambar 30cc",
-      "variantId": "24338162",
-      "variantName": "Tapa ciega aluminio",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/3cf305132c7f77aedade85f347e2b3f143153a92d6c27caf94a830e24cdf42fd99432.jpg"
-    },
-    {
       "productSlug": "frasco-vidrio-comprimido-ambar-50cc",
       "productName": "Frasco vidrio comprimido ámbar 50cc",
       "variantId": "24338467",
@@ -6565,13 +6558,6 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7849672776c5de8c28c7589dff9092817b29c932f7734b874e9563499a59be7599432.jpg"
     },
     {
-      "productSlug": "frasco-vidrio-comprimido-ambar-50cc",
-      "productName": "Frasco vidrio comprimido ámbar 50cc",
-      "variantId": "24338473",
-      "variantName": "Tapa ciega aluminio",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/7849672776c5de8c28c7589dff9092817b29c932f7734b874e9563499a59be7599432.jpg"
-    },
-    {
       "productSlug": "frasco-vidrio-comprimido-ambar-70cc",
       "productName": "Frasco vidrio comprimido ámbar 70cc",
       "variantId": "24338665",
@@ -6611,13 +6597,6 @@
       "productName": "Frasco vidrio comprimido ámbar 70cc",
       "variantId": "24338670",
       "variantName": "Difusora aluminio plata",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/9f1f294fc4da28425e389d5c5181de51109d5aafbf1e7424a3f2490a16f4c8ef99432.jpg"
-    },
-    {
-      "productSlug": "frasco-vidrio-comprimido-ambar-70cc",
-      "productName": "Frasco vidrio comprimido ámbar 70cc",
-      "variantId": "24338671",
-      "variantName": "Tapa ciega aluminio",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/9f1f294fc4da28425e389d5c5181de51109d5aafbf1e7424a3f2490a16f4c8ef99432.jpg"
     },
     {
@@ -19916,41 +19895,6 @@
     {
       "productSlug": "valvula-crema-rosca-24",
       "productName": "Valvula crema  Rosca 24",
-      "variantId": "12183092",
-      "variantName": "Negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/4e1a0df805534c15a9ddecb871712bd673dad050074ed80eaec6473f1d27309899432.jpg"
-    },
-    {
-      "productSlug": "valvula-crema-rosca-24",
-      "productName": "Valvula crema  Rosca 24",
-      "variantId": "12183093",
-      "variantName": "Blanca",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/4e1a0df805534c15a9ddecb871712bd673dad050074ed80eaec6473f1d27309899432.jpg"
-    },
-    {
-      "productSlug": "valvula-crema-rosca-24",
-      "productName": "Valvula crema  Rosca 24",
-      "variantId": "25340752",
-      "variantName": "Premium blanca",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/4e1a0df805534c15a9ddecb871712bd673dad050074ed80eaec6473f1d27309899432.jpg"
-    },
-    {
-      "productSlug": "valvula-crema-rosca-24",
-      "productName": "Valvula crema  Rosca 24",
-      "variantId": "25340753",
-      "variantName": "Plata pico negro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/4e1a0df805534c15a9ddecb871712bd673dad050074ed80eaec6473f1d27309899432.jpg"
-    },
-    {
-      "productSlug": "valvula-crema-rosca-24",
-      "productName": "Valvula crema  Rosca 24",
-      "variantId": "25340754",
-      "variantName": "Oro pico natural",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/4e1a0df805534c15a9ddecb871712bd673dad050074ed80eaec6473f1d27309899432.jpg"
-    },
-    {
-      "productSlug": "valvula-crema-rosca-24",
-      "productName": "Valvula crema  Rosca 24",
       "variantId": "25340755",
       "variantName": "Plata pico natural",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/4e1a0df805534c15a9ddecb871712bd673dad050074ed80eaec6473f1d27309899432.jpg"
@@ -20049,13 +19993,6 @@
     {
       "productSlug": "valvula-spray-rosca-24",
       "productName": "Valvula Spray Rosca 24",
-      "variantId": "12182813",
-      "variantName": "Negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/883420da206bd6a38f0c070f99d5906b91bec1baef0150aa74aaa31bf48da7ca99432.jpg"
-    },
-    {
-      "productSlug": "valvula-spray-rosca-24",
-      "productName": "Valvula Spray Rosca 24",
       "variantId": "12182814",
       "variantName": "Natural",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/883420da206bd6a38f0c070f99d5906b91bec1baef0150aa74aaa31bf48da7ca99432.jpg"
@@ -20065,34 +20002,6 @@
       "productName": "Valvula Spray Rosca 24",
       "variantId": "13401888",
       "variantName": "Blanca",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/883420da206bd6a38f0c070f99d5906b91bec1baef0150aa74aaa31bf48da7ca99432.jpg"
-    },
-    {
-      "productSlug": "valvula-spray-rosca-24",
-      "productName": "Valvula Spray Rosca 24",
-      "variantId": "25413622",
-      "variantName": "Oro pico negro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/883420da206bd6a38f0c070f99d5906b91bec1baef0150aa74aaa31bf48da7ca99432.jpg"
-    },
-    {
-      "productSlug": "valvula-spray-rosca-24",
-      "productName": "Valvula Spray Rosca 24",
-      "variantId": "25413623",
-      "variantName": "Oro pico natural",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/883420da206bd6a38f0c070f99d5906b91bec1baef0150aa74aaa31bf48da7ca99432.jpg"
-    },
-    {
-      "productSlug": "valvula-spray-rosca-24",
-      "productName": "Valvula Spray Rosca 24",
-      "variantId": "25413624",
-      "variantName": "Plata pico negro",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/883420da206bd6a38f0c070f99d5906b91bec1baef0150aa74aaa31bf48da7ca99432.jpg"
-    },
-    {
-      "productSlug": "valvula-spray-rosca-24",
-      "productName": "Valvula Spray Rosca 24",
-      "variantId": "25413625",
-      "variantName": "Plata pico natural",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/883420da206bd6a38f0c070f99d5906b91bec1baef0150aa74aaa31bf48da7ca99432.jpg"
     },
     {
