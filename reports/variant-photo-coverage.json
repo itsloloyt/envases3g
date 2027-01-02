@@ -1,9 +1,9 @@
 {
   "totalAccessoryVariants": 3361,
-  "completed": 205,
-  "remaining": 3156,
+  "completed": 217,
+  "remaining": 3144,
   "sourceLinked": 3081,
-  "sourceSharedReferences": 2584,
+  "sourceSharedReferences": 2583,
   "missing": [
     {
       "productSlug": "aceite-aromatico-premium-puro",
@@ -18815,34 +18815,6 @@
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/9705bef47051d8357fbe701652c3598fba76f1196304b4c1d38ad42ab52a689999432.jpg"
     },
     {
-      "productSlug": "tapa-ciega-rosca-24",
-      "productName": "Tapa ciega rosca 24",
-      "variantId": "12183272",
-      "variantName": "Natural",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/f97b8774a4baa27455af4fc591fd94f0ec0753153045c97f18ad5ef4a97dd38199432.jpg"
-    },
-    {
-      "productSlug": "tapa-ciega-rosca-24",
-      "productName": "Tapa ciega rosca 24",
-      "variantId": "12183273",
-      "variantName": "Negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/f97b8774a4baa27455af4fc591fd94f0ec0753153045c97f18ad5ef4a97dd38199432.jpg"
-    },
-    {
-      "productSlug": "tapa-ciega-rosca-24",
-      "productName": "Tapa ciega rosca 24",
-      "variantId": "12183274",
-      "variantName": "Blanca",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/f97b8774a4baa27455af4fc591fd94f0ec0753153045c97f18ad5ef4a97dd38199432.jpg"
-    },
-    {
-      "productSlug": "tapa-ciega-rosca-24",
-      "productName": "Tapa ciega rosca 24",
-      "variantId": "24815573",
-      "variantName": "Aluminio plata",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/f97b8774a4baa27455af4fc591fd94f0ec0753153045c97f18ad5ef4a97dd38199432.jpg"
-    },
-    {
       "productSlug": "tapa-con-inserto-blanca-o-negra-rosca-24",
       "productName": "Tapa con inserto blanca o negra Rosca 24",
       "variantId": "47434046",
@@ -18939,41 +18911,6 @@
       "variantId": "20418065",
       "variantName": "Aluminio opaco oro",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/af2669e5d8c8b9652d966d5573ea038cb95f9c3e55c7fade9799e7a825c498cb99432.jpg"
-    },
-    {
-      "productSlug": "tapas-difusoras-plasticas-r24",
-      "productName": "Tapas Difusoras Plásticas R.24",
-      "variantId": "12183434",
-      "variantName": "Gris",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/4eee62395b0eaaf634034cdcfe44db2e68a9caefa2c5a2c12037d887b8b3ae4799432.jpg"
-    },
-    {
-      "productSlug": "tapas-difusoras-plasticas-r24",
-      "productName": "Tapas Difusoras Plásticas R.24",
-      "variantId": "12183435",
-      "variantName": "Negra",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/4eee62395b0eaaf634034cdcfe44db2e68a9caefa2c5a2c12037d887b8b3ae4799432.jpg"
-    },
-    {
-      "productSlug": "tapas-difusoras-plasticas-r24",
-      "productName": "Tapas Difusoras Plásticas R.24",
-      "variantId": "18771015",
-      "variantName": "Marfil",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/4eee62395b0eaaf634034cdcfe44db2e68a9caefa2c5a2c12037d887b8b3ae4799432.jpg"
-    },
-    {
-      "productSlug": "tapas-difusoras-plasticas-r24",
-      "productName": "Tapas Difusoras Plásticas R.24",
-      "variantId": "23391335",
-      "variantName": "Bronce",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/4eee62395b0eaaf634034cdcfe44db2e68a9caefa2c5a2c12037d887b8b3ae4799432.jpg"
-    },
-    {
-      "productSlug": "tapas-difusoras-plasticas-r24",
-      "productName": "Tapas Difusoras Plásticas R.24",
-      "variantId": "23391421",
-      "variantName": "Humo",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/4eee62395b0eaaf634034cdcfe44db2e68a9caefa2c5a2c12037d887b8b3ae4799432.jpg"
     },
     {
       "productSlug": "tapas-difusoras-plasticas-r24",
@@ -19909,29 +19846,8 @@
     {
       "productSlug": "valvula-crema-gota-gota-rosca-20",
       "productName": "Valvula Crema Gota Gota Rosca 20",
-      "variantId": "24337333",
-      "variantName": "Enfundada Oro natural",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/08864b5bb3f7773bc769aba8fae58c11ac755a3fdb4f4980e9458a3e3ee444a399432.jpg"
-    },
-    {
-      "productSlug": "valvula-crema-gota-gota-rosca-20",
-      "productName": "Valvula Crema Gota Gota Rosca 20",
       "variantId": "24337334",
       "variantName": "Enfundada Plata blanco",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/08864b5bb3f7773bc769aba8fae58c11ac755a3fdb4f4980e9458a3e3ee444a399432.jpg"
-    },
-    {
-      "productSlug": "valvula-crema-gota-gota-rosca-20",
-      "productName": "Valvula Crema Gota Gota Rosca 20",
-      "variantId": "25412060",
-      "variantName": "Negra lisa",
-      "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/08864b5bb3f7773bc769aba8fae58c11ac755a3fdb4f4980e9458a3e3ee444a399432.jpg"
-    },
-    {
-      "productSlug": "valvula-crema-gota-gota-rosca-20",
-      "productName": "Valvula Crema Gota Gota Rosca 20",
-      "variantId": "27551103",
-      "variantName": "Blanca lisa",
       "referenceImage": "https://d22fxaf9t8d39k.cloudfront.net/08864b5bb3f7773bc769aba8fae58c11ac755a3fdb4f4980e9458a3e3ee444a399432.jpg"
     },
     {
